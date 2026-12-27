@@ -15,3 +15,11 @@ runs/
 .vscode/
 
 mobileclip2_b.ts
+
+# Do not publish raw benchmark images, downloaded annotations or model files.
+dataset/
+evaluation/
+*.part
+*.ts
+!audit_exclusions.csv
+!benchmark_results/*.csv

@@ -1,0 +1,10 @@
+{
+  "objects": [
+    "mobile phone",
+    "book",
+    "coffee cup",
+    "eyeglasses"
+  ],
+  "confidence": 0.25,
+  "source": "calibration_sweep.csv"
+}

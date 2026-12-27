@@ -1,0 +1,7 @@
+Reference,Target,Confidence,Detections,Matched,Best_IoU
+009c6ebee7e06d25,dc0612340a2f2b06,0.08,0,False,0
+009c6ebee7e06d25,dc0612340a2f2b06,0.15,0,False,0
+009c6ebee7e06d25,dc0612340a2f2b06,0.25,0,False,0
+dc0612340a2f2b06,009c6ebee7e06d25,0.08,0,False,0
+dc0612340a2f2b06,009c6ebee7e06d25,0.15,0,False,0
+dc0612340a2f2b06,009c6ebee7e06d25,0.25,0,False,0

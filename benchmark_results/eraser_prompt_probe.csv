@@ -1,0 +1,25 @@
+Mode,ImageID,Confidence,Detections,Matched,Best_IoU
+broad,009c6ebee7e06d25,0.08,0,False,0
+broad,009c6ebee7e06d25,0.15,0,False,0
+broad,009c6ebee7e06d25,0.25,0,False,0
+broad,dc0612340a2f2b06,0.08,0,False,0
+broad,dc0612340a2f2b06,0.15,0,False,0
+broad,dc0612340a2f2b06,0.25,0,False,0
+eraser,009c6ebee7e06d25,0.08,0,False,0
+eraser,009c6ebee7e06d25,0.15,0,False,0
+eraser,009c6ebee7e06d25,0.25,0,False,0
+eraser,dc0612340a2f2b06,0.08,0,False,0
+eraser,dc0612340a2f2b06,0.15,0,False,0
+eraser,dc0612340a2f2b06,0.25,0,False,0
+rubber eraser,009c6ebee7e06d25,0.08,0,False,0
+rubber eraser,009c6ebee7e06d25,0.15,0,False,0
+rubber eraser,009c6ebee7e06d25,0.25,0,False,0
+rubber eraser,dc0612340a2f2b06,0.08,0,False,0
+rubber eraser,dc0612340a2f2b06,0.15,0,False,0
+rubber eraser,dc0612340a2f2b06,0.25,0,False,0
+stationery eraser,009c6ebee7e06d25,0.08,0,False,0
+stationery eraser,009c6ebee7e06d25,0.15,0,False,0
+stationery eraser,009c6ebee7e06d25,0.25,0,False,0
+stationery eraser,dc0612340a2f2b06,0.08,0,False,0
+stationery eraser,dc0612340a2f2b06,0.15,0,False,0
+stationery eraser,dc0612340a2f2b06,0.25,0,False,0

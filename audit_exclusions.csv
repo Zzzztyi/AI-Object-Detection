@@ -1,0 +1,23 @@
+Split,ImageID,Reason
+calibration,0a3873442ad329c2,Book box covers piano rather than score
+calibration,407f17aef1998eae,Individual labels cover groups of books
+calibration,82e02465a9c48fd0,Book boxes cover whole shelving and people
+calibration,99a5f2675d442461,Mobile phone box covers tablet
+calibration,c212b9d3de8ef008,Sports sunglasses rather than ordinary eyeglasses
+calibration,eb77016d821df570,Goggles rather than ordinary eyeglasses
+calibration,1172ad179f7d27c6,Ambiguous coffee vessel annotations
+holdout,3a29f0b33894d4a6,Book boxes cover entire bookshelves
+holdout,831ef1ed000ea182,Book boxes cover groups of books
+holdout,796bd28e09de2124,Sideways photograph with unverifiable tiny book annotation
+holdout,dacff59f9391a87b,Book box covers compact discs and packaging
+holdout,eebecaf5f2eca0c3,Overlapping sheet music boxes with ambiguous instances
+holdout,4b523b5b89444fcf,Magazine or publication type ambiguous
+holdout,3af9875f8db050b8,Dark eyewear under hat not verifiable as ordinary eyeglasses
+holdout,561f1cadde8c0725,Sunglasses rather than ordinary eyeglasses
+holdout,656abc78a9534c08,Printed photograph rather than live scene
+holdout,8f80cec055941ac8,Sunglasses rather than ordinary eyeglasses
+holdout,9f8550843e6f1ba6,Dark eyewear under hat not verifiable as ordinary eyeglasses
+holdout,bdb8487ccbb6d988,Sunglasses rather than ordinary eyeglasses
+holdout,f38fe9900e22b350,Sunglasses rather than ordinary eyeglasses
+holdout,288d0619abeb57ed,Composite phone interface mockup rather than physical phones
+holdout,e3f2995cf9135eaa,Composite phone interface mockup rather than physical phones

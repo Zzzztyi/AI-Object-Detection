@@ -1,0 +1,73 @@
+Split,ImageID,Classes
+calibration,0931a086102a933f,Glasses
+calibration,19611dcf54decdef,Coffee cup
+calibration,21269201fec8c14b,Glasses
+calibration,3a8c046b654f9027,Coffee cup
+calibration,3d370555f7a379c9,Glasses
+calibration,496f2bb90818bbb2,Mobile phone
+calibration,4b399e84b6285ebd,Glasses
+calibration,55d391da105421e9,Book
+calibration,5a1600c71cb5d944,Glasses
+calibration,6bcfd656708d25e2,Coffee cup
+calibration,6e64f997d2d451ee,Coffee cup
+calibration,7c4687a7d3662bdb,Glasses
+calibration,87b6e15d87a7d5da,Mobile phone
+calibration,8f1ea5e11dbc40e5,Coffee cup
+calibration,969d53d50722a485,Mobile phone
+calibration,98c8c856835c9c4e,Mobile phone
+calibration,a29559e95000e3a3,Mobile phone
+calibration,a358a9eb26b043d3,Coffee cup
+calibration,b8d6dcbc1ee43a28,Glasses
+calibration,c533c5cf9e9558b5,Coffee cup
+calibration,c80e081e169fd977,Book
+calibration,cd7f62ec61b117b6,Coffee cup
+calibration,e46c6bbaeea33716,Glasses
+calibration,e5147ab4313abb30,Glasses
+calibration,e61977ca00802af1,Coffee cup
+calibration,e8cb0ea3697ea480,Book
+holdout,043f3655deab6e7c,Mobile phone
+holdout,1649aecb5b6ad8cb,Coffee cup
+holdout,1aa3acb3e0b57865,Glasses
+holdout,1cd9ac0169ec7df0,Book
+holdout,204ddb40982865e6,Glasses
+holdout,25d107f1590c1772,Coffee cup
+holdout,4c255e74648107e7,Mobile phone
+holdout,53f1101f35de7efa,Coffee cup
+holdout,5deb90a9218564d0,Mobile phone
+holdout,6100e4d81194c50d,Coffee cup
+holdout,6c1cd7fdc967c0d5,Glasses
+holdout,6c905e3fd7aefe1b,Mobile phone
+holdout,6e9dcdbee43b0346,Book
+holdout,6f395c449c4b1ba4,Glasses
+holdout,7049936bc7534a2c,Coffee cup
+holdout,71899c2ad913de39,Mobile phone
+holdout,800ee74da18e4ed4,Coffee cup
+holdout,857b6398458a0474,Mobile phone
+holdout,88649716db499e3b,Coffee cup
+holdout,897b8f010cd0869e,Glasses
+holdout,8af0b106463da353,Mobile phone
+holdout,90ed579e04c8b872,Mobile phone
+holdout,91e09bc4c8db7631,Coffee cup
+holdout,964093a385a78af5,Mobile phone
+holdout,976649e55a61ced7,Coffee cup
+holdout,999aa811fa77a9fa,Mobile phone
+holdout,9e98e26668bd22a5,Mobile phone
+holdout,a174d75a4f2d3aa2,Glasses
+holdout,a459749f4e5769bd,Coffee cup
+holdout,a7935166240eb68b,Mobile phone
+holdout,b4dcf1d01b41a4e0,Coffee cup
+holdout,ba23af3f3e3d0563,Coffee cup
+holdout,ba3f8efc509e7787,Book
+holdout,ba965d3fd74e1e61,Book
+holdout,be1d215b6513ccbd,Coffee cup
+holdout,caec78807407ad5f,Book
+holdout,d2e270714f830a69,Coffee cup
+holdout,d4c9a417b5e7ba37,Coffee cup
+holdout,db124081108638ea,Book
+holdout,df85e966037f9ae8,Mobile phone
+holdout,e3847c796a5943b4,Coffee cup
+holdout,e823885c5fe5400a,Book
+holdout,ea1f6d8b3ad4a5dd,Glasses
+holdout,eb0c0d5554120ccd,Glasses
+holdout,f58dcd04e49ddbca,Mobile phone
+holdout,f9d76673400715e9,Glasses

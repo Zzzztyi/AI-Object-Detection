@@ -1,0 +1,9 @@
+Class,TP,FP,FN,Ignored,Precision,Recall,F1,Model,Confidence
+Mobile phone,12,1,7,0,0.9231,0.6316,0.75,broad webcam,0.25
+Book,6,1,3,1,0.8571,0.6667,0.75,broad webcam,0.25
+Coffee cup,18,6,1,4,0.75,0.9474,0.8372,broad webcam,0.25
+Glasses,5,0,6,0,1.0,0.4545,0.625,broad webcam,0.25
+Mobile phone,13,0,6,0,1.0,0.6842,0.8125,desk precision-first,0.45
+Book,6,1,3,0,0.8571,0.6667,0.75,desk precision-first,0.45
+Coffee cup,13,0,6,0,1.0,0.6842,0.8125,desk precision-first,0.45
+Glasses,0,0,11,0,,0.0,0.0,desk precision-first,0.45

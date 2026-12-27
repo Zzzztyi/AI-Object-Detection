@@ -1,0 +1,12 @@
+Class,TP,FP,FN,Ignored,Precision,Recall,F1,Model,Confidence
+Mobile phone,15,1,4,0,0.9375,0.7895,0.8571,YOLO11n,0.25
+Book,5,0,4,1,1.0,0.5556,0.7143,YOLO11n,0.25
+Coffee cup,16,1,3,1,0.9412,0.8421,0.8889,YOLO11n,0.25
+Mobile phone,15,1,4,0,0.9375,0.7895,0.8571,YOLOE default,0.25
+Book,6,1,3,1,0.8571,0.6667,0.75,YOLOE default,0.25
+Coffee cup,15,2,4,0,0.8824,0.7895,0.8333,YOLOE default,0.25
+Glasses,5,0,6,0,1.0,0.4545,0.625,YOLOE default,0.25
+Mobile phone,15,1,4,0,0.9375,0.7895,0.8571,YOLOE calibrated,0.25
+Book,6,1,3,1,0.8571,0.6667,0.75,YOLOE calibrated,0.25
+Coffee cup,15,2,4,0,0.8824,0.7895,0.8333,YOLOE calibrated,0.25
+Glasses,5,0,6,0,1.0,0.4545,0.625,YOLOE calibrated,0.25

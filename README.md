@@ -54,3 +54,24 @@ Run YOLOE with customizable object categories:
 Use + or - to adjust the confidence threshold, and Q to exit.
 
 The open-vocabulary model supports text-defined categories beyond the original COCO vocabulary. Recognition can still produce false positives and missed detections.
+
+## Evaluated detection modes
+
+The original broad vocabulary remains available. For a focused four-category mode covering phone, book, coffee cup and eyeglasses:
+
+    python webcam_open.py --profile desk
+
+For a precision-first version of the same four categories (fewer false positives, but more missed detections, including eyeglasses):
+
+    python webcam_open.py --profile desk-precise
+
+For explicit custom classes:
+
+    python webcam_open.py --objects "mobile phone,eyeglasses,hair comb,eraser" --confidence 0.25
+
+For a headless still-image test:
+
+    python webcam_open.py --profile desk --image bus.jpg --output detection_result.jpg
+
+The focused modes restrict the vocabulary; they do not retrain the model.
+See [BENCHMARK.md](BENCHMARK.md) for the reproducible dataset manifest, audit decisions, calibration and independent holdout metrics.

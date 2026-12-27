@@ -1,0 +1,11 @@
+{
+  "objects": [
+    "mobile phone",
+    "book",
+    "coffee cup",
+    "eyeglasses"
+  ],
+  "confidence": 0.45,
+  "source": "calibration_sweep.csv",
+  "objective": "precision >= 0.90 then maximize recall"
+}
