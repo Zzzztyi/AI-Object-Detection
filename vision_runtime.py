@@ -93,7 +93,7 @@ def color_for(label):
     digest=hashlib.sha256(label.encode()).digest()
     return tuple(70+v%166 for v in digest[:3])
 
-def annotate(frame,detections,*,dashboard=False,mode="",confidence=.25,fps=None,paused=False,smooth=False):
+def annotate(frame,detections,*,dashboard=False,mode="",confidence=.25,fps=None,paused=False,smooth=False,frame_age_ms=None,skipped=None):
     image=frame.copy();h,w=image.shape[:2]
     for d in detections:
         x1,y1,x2,y2=d.box
@@ -108,8 +108,10 @@ def annotate(frame,detections,*,dashboard=False,mode="",confidence=.25,fps=None,
         cv2.putText(image,label,(tx+3,ty-3),cv2.FONT_HERSHEY_SIMPLEX,.5,(12,12,12),1,cv2.LINE_AA)
     if dashboard:
         lines=[f"AI VISION  |  {mode.upper()}",
-               f"{len(detections)} objects   confidence {confidence:.2f}"+(f"   {fps:.1f} FPS" if fps else ""),
+               f"{len(detections)} objects   confidence {confidence:.2f}"+(f"   {fps:.1f} infer FPS" if fps else ""),
                "PAUSED" if paused else ("Smoothing on" if smooth else "Live")]
+        if frame_age_ms is not None and skipped is not None:
+            lines+=[f"Read-to-result {frame_age_ms:.0f} ms | skipped {skipped}"]
         counts=object_counts(detections)
         lines+=["  ".join(f"{name}: {n}" for name,n in counts.most_common(3))] if counts else ["No objects detected"]
         lines+=["Q quit  +/- threshold  P pause  S save  T smooth"]

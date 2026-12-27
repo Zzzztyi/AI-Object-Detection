@@ -52,6 +52,7 @@ with help_tab:
     st.code(command,language="bash")
     st.markdown("**Controls:** Q quit, + / - threshold, P pause, S save frame, T smoothing.")
     st.caption("The browser's camera control is for still snapshots. The desktop live detector reads video continuously.")
+    st.caption("For a live camera only, append --latest-frame to prefer the newest frame when inference falls behind. This may skip frames; standard recorded-video mode is unchanged.")
     if mode=="everyday":
         st.caption('Optional live target highlighting: append --find "手机". Press P to pause, then F for the separate text-prompt check.')
 

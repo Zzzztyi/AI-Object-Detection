@@ -23,7 +23,7 @@ class LiveTargetTests(unittest.TestCase):
         self.assertFalse(np.any(empty[18:70,12:60]))
     def test_paused_check_only_and_close_on_resume(self):
         frame=np.zeros((120,160,3),np.uint8);target=parse_query('mobile phone');native=Detection('cell phone',.8,(10,15,50,60));extra=Detection('mobile phone',.6,(90,10,125,45))
-        args=SimpleNamespace(mode='everyday',objects=None,confidence=.35,source='video.mp4',device='cpu',smooth=False,headless=False,output=None,csv=None,max_frames=0,capture_dir=Path('runs/captures'),target=target)
+        args=SimpleNamespace(mode='everyday',objects=None,confidence=.35,source='video.mp4',device='cpu',smooth=False,latest_frame=False,headless=False,output=None,csv=None,max_frames=0,capture_dir=Path('runs/captures'),target=target)
         capture=MagicMock();capture.isOpened.return_value=True;capture.read.side_effect=[(True,frame),(True,frame),(False,None)]
         base=MagicMock();base.detect.return_value=[native];text=MagicMock();text.detect.return_value=[extra]
         with patch.object(webcam_live,'parse_args',return_value=args),patch.object(webcam_live,'Detector',side_effect=[base,text]) as factory,patch.object(webcam_live.cv2,'VideoCapture',return_value=capture),patch.object(webcam_live.cv2,'imshow') as show,patch.object(webcam_live.cv2,'waitKey',side_effect=[ord('p'),ord('f'),ord('p'),ord('q')]),patch.object(webcam_live.cv2,'destroyWindow') as close,patch.object(webcam_live.cv2,'destroyAllWindows'):

@@ -1,11 +1,12 @@
 """Live webcam or recorded video detection with labels, counts, snapshots and CSV export."""
 from pathlib import Path
 from collections import deque
-from time import perf_counter
+from time import perf_counter,monotonic
 import argparse,csv
 import cv2
 from vision_runtime import MODES,settings,Detector,BoxSmoother,annotate
 from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets
+from latest_frame import LatestFrameReader
 def parse_args():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--mode',choices=list(MODES),default='everyday')
@@ -15,6 +16,7 @@ def parse_args():
     p.add_argument('--device',choices=['cpu','mps'],default=None)
     p.add_argument('--find',help='Optional current-view target; Everyday mode only (F checks a paused frame with text model)')
     p.add_argument('--smooth',action='store_true',help='Optional smoothing of high-overlap matches')
+    p.add_argument('--latest-frame',action='store_true',help='Camera only: prefer the newest available frame instead of processing a capture backlog')
     p.add_argument('--headless',action='store_true')
     p.add_argument('--output',type=Path,help='Write annotated MP4 video')
     p.add_argument('--csv',type=Path,help='Write per-frame detections')
@@ -25,6 +27,8 @@ def parse_args():
     if a.max_frames<0:p.error('max-frames must be nonnegative')
     if a.headless and a.source.isdigit() and not a.max_frames:p.error('headless camera requires --max-frames')
     if a.output and a.output.suffix.lower()!='.mp4':p.error('--output must be .mp4')
+    if a.latest_frame and not a.source.isdigit():p.error('--latest-frame requires a camera index; video files keep every frame')
+    if a.latest_frame and a.output:p.error('--latest-frame cannot write constant-rate video because it may skip frames')
     if a.find is not None:
         if a.mode!='everyday':p.error('--find requires Everyday mode')
         try:a.target=parse_query(a.find)
@@ -52,11 +56,18 @@ def main():
     a=parse_args();profile=settings(a.mode,a.objects)
     confidence=profile.confidence if a.confidence is None else a.confidence
     detector=Detector(profile,a.device)
-    capture=cv2.VideoCapture(int(a.source) if a.source.isdigit() else a.source)
-    if not capture.isOpened():
-        capture.release();raise RuntimeError('Cannot open source. Check camera permissions or video path.')
+    reader=None;capture=None
+    if a.latest_frame:
+        reader=LatestFrameReader(lambda:cv2.VideoCapture(int(a.source)))
+        try:reader.start()
+        except Exception:reader.close();raise
+    else:
+        capture=cv2.VideoCapture(int(a.source) if a.source.isdigit() else a.source)
+        if not capture.isOpened():
+            capture.release();raise RuntimeError('Cannot open source. Check camera permissions or video path.')
     smooth=a.smooth;smoother=BoxSmoother();fps_window=deque(maxlen=20)
     writer=log=None;frames=0;paused=False;view=None;frame=None;dets=[];text_model=None;check_open=False
+    source_sequence=0;skipped=0;frame_age_ms=None
     check_window="AI Vision | Paused-frame target check"
     def close_check():
         nonlocal check_open
@@ -71,14 +82,21 @@ def main():
             csv_writer.writerow(['Frame','Object','Confidence','XMin','YMin','XMax','YMax'])
         while True:
             if not paused:
-                ok,frame=capture.read()
-                if not ok:break
+                if reader is not None:
+                    newest=reader.read(source_sequence)
+                    if newest is None:break
+                    skipped+=max(0,newest.sequence-source_sequence-1)
+                    source_sequence=newest.sequence;frame=newest.image
+                else:
+                    ok,frame=capture.read()
+                    if not ok:break
                 t=perf_counter()
                 dets=detector.detect(frame,confidence)
                 if smooth:dets=smoother.update(dets)
                 fps_window.append(perf_counter()-t)
                 fps=len(fps_window)/max(sum(fps_window),1e-9)
-                view=target_overlay(annotate(frame,dets,dashboard=True,mode=a.mode,confidence=confidence,fps=fps,smooth=smooth),dets,a.target)
+                if reader is not None:frame_age_ms=1000*(monotonic()-newest.received_at)
+                view=target_overlay(annotate(frame,dets,dashboard=True,mode=a.mode,confidence=confidence,fps=fps,smooth=smooth,frame_age_ms=frame_age_ms,skipped=skipped if reader is not None else None),dets,a.target)
                 frames+=1
                 if a.output:
                     if writer is None:
@@ -123,10 +141,13 @@ def main():
                 if not cv2.imwrite(str(dest),view):raise RuntimeError('Cannot save capture')
                 print(f'Saved {dest}',flush=True)
     finally:
-        capture.release()
+        if reader is not None:
+            if not reader.close():print('Camera read did not stop promptly; the capture worker will release the device when the backend returns.',flush=True)
+        elif capture is not None:capture.release()
         if writer is not None:writer.release()
         if log is not None:log.close()
         if not a.headless:close_check();cv2.destroyAllWindows()
     if frames==0:raise RuntimeError('No video frames were read')
     print(f'Processed {frames} frames',flush=True)
+    if reader is not None:print(f'Latest-frame mode skipped {skipped} delivered frames before processing; CSV frame numbers count processed frames.',flush=True)
 if __name__=='__main__':main()

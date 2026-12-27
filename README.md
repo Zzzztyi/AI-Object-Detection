@@ -51,7 +51,13 @@ To highlight a requested object in the current live scene while keeping all broa
 
 Press **P** to pause the current frame, then **F** for a single optional text-prompt check in a separate window. The text candidates are unconfirmed and never enter the broad scene CSV; resume to close the check window. The normal live loop uses only the broad model.
 
-Controls: Q quits, + / - adjust confidence, P pauses, S saves a snapshot, T toggles optional smoothing. The overlay shows instantaneous rolling inference-plus-pipeline processing speed and current visible object counts. Smoothing matches only same-label, high-overlap boxes and never retains detections that are missing from the current frame.
+Controls: Q quits, + / - adjust confidence, P pauses, S saves a snapshot, T toggles optional smoothing. The overlay shows rolling inference processing throughput (not the camera frame rate) and current visible object counts. Smoothing matches only same-label, high-overlap boxes and never retains detections that are missing from the current frame.
+
+For a live camera where processing is slower than the capture rate, optionally prefer fresh frames instead of processing a backlog:
+
+    python webcam_live.py --latest-frame
+
+This uses one latest-only frame slot and may skip frames. The overlay reports capture-read-completion to inference-result latency and skipped delivered frames (not sensor-to-screen latency or the camera FPS). P freezes the displayed image while the camera continues to refresh the local slot; no frames are saved unless requested. CSV frame numbers still count analyzed frames. This mode is camera-only, does not support constant-rate MP4 export, and leaves the standard recorded-video path unchanged. See [LATEST_FRAME_BENCHMARK.md](LATEST_FRAME_BENCHMARK.md) for the controlled simulation and replay checks. Real Mac camera latency is not yet measured.
 
 For the original COCO model, run:
 
