@@ -34,3 +34,23 @@ This project uses pretrained weights rather than a custom-trained model. Results
 
 ## Credits
 Object detection is powered by [Ultralytics YOLO](https://github.com/ultralytics/ultralytics), licensed under AGPL-3.0.
+
+## Live Webcam Detection
+
+Run the original YOLO11n webcam detector:
+
+    python webcam.py
+
+## Open-Vocabulary Detection
+
+Install the additional text encoder dependency:
+
+    pip install https://github.com/ultralytics/CLIP/archive/refs/heads/main.zip
+
+Run YOLOE with customizable object categories:
+
+    python webcam_open.py
+
+Use + or - to adjust the confidence threshold, and Q to exit.
+
+The open-vocabulary model supports text-defined categories beyond the original COCO vocabulary. Recognition can still produce false positives and missed detections.

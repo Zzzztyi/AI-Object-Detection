@@ -13,3 +13,5 @@ runs/
 .agents/
 .codex/
 .vscode/
+
+mobileclip2_b.ts
