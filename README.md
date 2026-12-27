@@ -8,8 +8,6 @@ A local computer-vision application for images and real-time video, built with P
 - Multiple selectable detector profiles, including a configurable open vocabulary
 - Annotated image and video export
 - Adjustable confidence threshold
-- Bounding box visualization
-- Object counting and confidence scores
 - CSV export of counts and detection coordinates
 - Command-line and web interfaces
 
@@ -25,7 +23,7 @@ A local computer-vision application for images and real-time video, built with P
 
 Upload a JPG or PNG image, or take a still camera snapshot. Choose a detector profile and confidence threshold in the sidebar. The dashboard offers counts, detection coordinates, and annotated image downloads. Browser camera snapshots are not continuous live video.
 
-## Command-line example
+## Legacy command-line example (COCO)
 
     curl -L https://ultralytics.com/images/bus.jpg -o bus.jpg
     python detect.py --source bus.jpg --conf 0.25
@@ -72,7 +70,7 @@ The open-vocabulary model supports text-defined categories beyond the original C
 
 ## Evaluated detection modes
 
-The original broad vocabulary remains available. For a focused four-category mode covering phone, book, coffee cup and eyeglasses:
+Everyday remains the recommended general-purpose default. The following older, focused open-vocabulary modes remain available for specific scenes. For a focused four-category mode covering phone, book, coffee cup and eyeglasses:
 
     python webcam_open.py --profile desk
 
@@ -89,28 +87,8 @@ For a headless still-image test:
     python webcam_open.py --profile desk --image bus.jpg --output detection_result.jpg
 
 The focused modes restrict the vocabulary; they do not retrain the model.
-See [BENCHMARK.md](BENCHMARK.md) for the reproducible dataset manifest, audit decisions, calibration and independent holdout metrics.
-
-## Experimental two-class transfer learning (v4)
-
-This project now contains a completed YOLO11n transfer-learning experiment on a curated subset of official Objects365 v2, with train-only crops and separate validation and test patches. See [STATIONERY_EXPERIMENT.md](STATIONERY_EXPERIMENT.md) for the training history, methodology, quantitative test results, and limitations.
-
-**The specialist is experimental and did not outperform the threshold-selected broad YOLOE baseline on independent-test F1. Keep the v3 general detector as the recommended default.**
-
-To try the experimental trained checkpoint:
-
-    python webcam_stationery.py
-
-For an optional heuristic broad YOLOE overlay:
-
-    python webcam_stationery.py --hybrid
-
-For a headless still-image test:
-
-    python webcam_stationery.py --image bus.jpg --output stationery_result.jpg
-
-The 0.10 default specialist confidence was set on validation only. Both modes are prototypes, not a validated production fix for comb or eraser.
+See [BENCHMARK.md](BENCHMARK.md) for the earlier focused benchmark and its limitations.
 
 ## Broader everyday-object evaluation
 
-See [EVERYDAY_BENCHMARK.md](EVERYDAY_BENCHMARK.md) for the 258-photo, 31-category audited pilot, frozen model selection, independent holdout results, and limitations. The previous four-object benchmark remains in BENCHMARK.md.
+See [EVERYDAY_BENCHMARK.md](EVERYDAY_BENCHMARK.md) for the 258-photo, 31-category audited pilot, frozen model selection, independent holdout results, and limitations. The previous focused benchmark remains available in [BENCHMARK.md](BENCHMARK.md). Unreleased experiments are not part of the application.
