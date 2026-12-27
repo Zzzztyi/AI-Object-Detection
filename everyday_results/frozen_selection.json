@@ -1,0 +1,16 @@
+{
+  "type": "direct",
+  "name": "objects365_s",
+  "threshold": 0.35,
+  "extra_threshold": null,
+  "full_f1": 0.6497975708502024,
+  "full_recall": 0.6033834586466166,
+  "full_precision_proxy": 0.7039473684210527,
+  "shared_f1": 0.6490566037735849,
+  "shared_precision_proxy": 0.6861702127659575,
+  "extra_recall": 0.5575221238938053,
+  "coverage": 29,
+  "median_seconds": 0.3295747060001304,
+  "pass_development": true,
+  "passed": true
+}

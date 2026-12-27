@@ -1,0 +1,17 @@
+Model,Class,EligibleFrames,MatchedFrames
+everyday,laptop,17,17
+everyday,screen,16,16
+everyday,cell phone,11,0
+everyday,keyboard,16,16
+everyday,computer mouse,17,17
+everyday,headphones,17,0
+everyday,table,17,17
+everyday,TOTAL,111,83
+coco,laptop,17,17
+coco,screen,16,16
+coco,cell phone,11,6
+coco,keyboard,16,16
+coco,computer mouse,17,17
+coco,headphones,17,0
+coco,table,17,0
+coco,TOTAL,111,72

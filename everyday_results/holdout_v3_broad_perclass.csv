@@ -1,0 +1,32 @@
+class,TP,Unmatched,FN
+apple,0,0,8
+backpack,0,0,7
+banana,0,0,7
+book,4,27,4
+bottle,28,27,18
+bowl,0,0,26
+cell phone,3,0,10
+chair,17,20,9
+clock,0,0,5
+computer mouse,12,6,4
+couch,0,0,15
+cup,34,19,14
+fork,0,0,14
+glasses,2,0,10
+headphones,0,0,7
+key,0,0,3
+keyboard,11,9,9
+laptop,14,10,1
+microwave,0,0,9
+pen or pencil,6,10,9
+plate,0,0,46
+potted plant,0,0,7
+refrigerator,8,3,4
+remote control,0,0,18
+screen,0,0,17
+spoon,0,0,16
+table,0,0,49
+toothbrush,0,0,20
+umbrella,0,0,8
+vase,0,0,8
+wallet,0,0,13

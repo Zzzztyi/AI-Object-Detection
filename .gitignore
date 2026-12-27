@@ -23,3 +23,22 @@ evaluation/
 *.ts
 !audit_exclusions.csv
 !benchmark_results/*.csv
+stationery_runs/
+!stationery_audit_exclusions.csv
+!stationery_results/*.csv
+
+# Keep raw recordings, full predictions and training outputs private.
+*.mp4
+closeup_runs/
+stationery_runs/
+everyday_results/*.json
+!everyday_results/frozen_selection.json
+everyday_results/unmatched_audit/
+!everyday_results/development_manifest.csv
+!everyday_results/holdout_manifest.csv
+!everyday_results/development_selection.csv
+!everyday_results/holdout_provisional_summary.csv
+!everyday_results/unmatched_sample_summary.csv
+!everyday_results/holdout_*_perclass.csv
+!everyday_audit_exclusions.csv
+!everyday_results/replay_summary.csv

@@ -1,0 +1,41 @@
+Split,ImageID,Reason
+development,o365_1147329,Jar used as vase and uncertain plant taxonomy
+development,o365_1157511,Overlapping cropped plate boxes with uncertain boundaries
+development,o365_1162263,Chair and couch labeling ambiguous
+development,o365_1163313,Projection screen labeled television or monitor
+development,o365_1165419,Miniature cocktail umbrellas not everyday umbrellas
+development,o365_1166407,Composite product display rather than everyday scene
+development,o365_1169844,Hearing protection rather than headphones
+development,o365_1173474,Reflection duplicate of sofa
+development,o365_1184844,Heavily cropped overlapping fruit with ambiguous boundaries
+development,o365_1198162,Ambiguous umbrella and key labels in crowded market
+development,o365_1205451,Dining table boxes appear inconsistent
+development,o365_1218732,Mirror reflection with ambiguous labels
+development,o365_1219134,Green fruit labeled banana and overlapping annotations
+development,o365_1344912,Bento tray labeled plate with ambiguous surrounding annotations
+development,o365_1357474,Chair and couch boxes ambiguous
+development,o365_1359722,Unclear refrigerator box in market scene
+development,o365_1366527,Overlapping duplicate bowl boxes
+development,o365_1464888,Overlapping crowded pen labels with ambiguous boundaries
+development,o365_1468872,Unclear umbrella label
+development,o365_1495815,Ambiguous overlapping plate labels
+development,o365_1498561,Giant chair sculpture rather than usable household chair
+holdout,o365_1380205,Hearing protection rather than headphones
+holdout,o365_1381946,Cake decorations depicting cosmetics and stationery
+holdout,o365_1384893,Mirror duplicates potted plant
+holdout,o365_1394401,Artwork or staged still life with ambiguous labels
+holdout,o365_1416888,Ambiguous overlapping pen labels in display case
+holdout,o365_1418680,Mirror reflection of backpack
+holdout,o365_1621551,Aquarium mislabeled as television
+holdout,o365_1633925,Miniature product display with ambiguous stationery
+holdout,o365_1646765,Food packaging depicting plates
+holdout,o365_1655319,Mirror reflection of phone
+holdout,o365_1703456,Ambiguous packaging or stationery labeled books
+holdout,o365_1712588,Vehicle seats labeled chairs
+holdout,o365_1715000,Unrepresentative staged animal media scene
+holdout,o365_1731653,Ambiguous banana box on other fruit
+holdout,o365_1732327,Toy kitchen with replica objects
+holdout,o365_1947884,Hearing protection rather than headphones
+holdout,o365_1956772,Ambiguous overlapping pens in crowded container
+holdout,o365_1969055,Billiard table labeled desk
+holdout,o365_1972961,Ambiguous electronics labeled phone
