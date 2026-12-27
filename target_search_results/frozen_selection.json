@@ -1,0 +1,25 @@
+{
+  "candidate": {
+    "mode": "query_only",
+    "base_threshold": 0.35,
+    "extra_threshold": 0.45,
+    "overlap": 0.35
+  },
+  "development_gate": "Dev: +3 or more matches, precision proxy no more than .02 below reference, F1 improvement, no more than one extra source-negative hit. Same thresholds and metrics for fresh holdout.",
+  "holdout_gate_passed": true,
+  "median_scene_seconds": 0.3032023340019805,
+  "median_extra_seconds": 0.5070533340003749,
+  "model_weights": {
+    "everyday": "yolo26s-objv1-150.pt",
+    "text": "yoloe-26s-seg.pt"
+  },
+  "sha256": {
+    "yolo26s-objv1-150.pt": "9d879c1bf2f79703d0b6175220fb113c6d8b700d61d30fcf4e37a664911933f0",
+    "yoloe-26s-seg.pt": "48f24206bc8680d60cbbfa296b0140da849669b9515058b72f5a945142df0654",
+    "mobileclip2_b.ts": "35d7f213e4d75f38514e4656ad3cb91158bd33e3805d8ac349f23b186f66982f"
+  },
+  "clip_archive": {
+    "url": "https://github.com/ultralytics/CLIP/archive/refs/heads/main.zip",
+    "sha256": "a11c1ca6898dbe9e4d9c4c86958031f3ce6b574681773d7abeb776273e9e45d9"
+  }
+}

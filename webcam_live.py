@@ -5,6 +5,7 @@ from time import perf_counter
 import argparse,csv
 import cv2
 from vision_runtime import MODES,settings,Detector,BoxSmoother,annotate
+from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets
 def parse_args():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--mode',choices=list(MODES),default='everyday')
@@ -12,6 +13,7 @@ def parse_args():
     p.add_argument('--source',default='0',help='Camera index or local video path')
     p.add_argument('--confidence',type=float,default=None)
     p.add_argument('--device',choices=['cpu','mps'],default=None)
+    p.add_argument('--find',help='Optional current-view target; Everyday mode only (F checks a paused frame with text model)')
     p.add_argument('--smooth',action='store_true',help='Optional smoothing of high-overlap matches')
     p.add_argument('--headless',action='store_true')
     p.add_argument('--output',type=Path,help='Write annotated MP4 video')
@@ -23,7 +25,29 @@ def parse_args():
     if a.max_frames<0:p.error('max-frames must be nonnegative')
     if a.headless and a.source.isdigit() and not a.max_frames:p.error('headless camera requires --max-frames')
     if a.output and a.output.suffix.lower()!='.mp4':p.error('--output must be .mp4')
+    if a.find is not None:
+        if a.mode!='everyday':p.error('--find requires Everyday mode')
+        try:a.target=parse_query(a.find)
+        except ValueError as exc:p.error(str(exc))
+    else:a.target=None
     return a
+def target_overlay(view,detections,query):
+    """Draw only current scene matches; never modify or persist the detection list."""
+    if query is None:return view
+    matches=scene_targets(detections,query)
+    h,w=view.shape[:2]
+    for e in matches:
+        x,y,X,Y=e.detection.box
+        a=(max(0,min(w-1,round(x))),max(0,min(h-1,round(y))))
+        b=(max(0,min(w-1,round(X))),max(0,min(h-1,round(Y))))
+        cv2.rectangle(view,a,b,(0,244,255),3)
+    label=f"TARGET: {query.prompt} | {len(matches)} scene match(es) | Pause, F: check"
+    scale=.48 if w<800 else .6
+    tw,th=cv2.getTextSize(label,cv2.FONT_HERSHEY_SIMPLEX,scale,1)[0]
+    cv2.rectangle(view,(0,max(0,h-th-15)),(min(w-1,tw+14),h-1),(20,25,27),-1)
+    cv2.putText(view,label,(6,max(th,h-7)),cv2.FONT_HERSHEY_SIMPLEX,scale,(0,244,255),1,cv2.LINE_AA)
+    return view
+
 def main():
     a=parse_args();profile=settings(a.mode,a.objects)
     confidence=profile.confidence if a.confidence is None else a.confidence
@@ -32,7 +56,14 @@ def main():
     if not capture.isOpened():
         capture.release();raise RuntimeError('Cannot open source. Check camera permissions or video path.')
     smooth=a.smooth;smoother=BoxSmoother();fps_window=deque(maxlen=20)
-    writer=log=None;frames=0;paused=False;view=None;frame=None;dets=[]
+    writer=log=None;frames=0;paused=False;view=None;frame=None;dets=[];text_model=None;check_open=False
+    check_window="AI Vision | Paused-frame target check"
+    def close_check():
+        nonlocal check_open
+        if check_open:
+            try:cv2.destroyWindow(check_window)
+            except cv2.error:pass
+            check_open=False
     try:
         if a.csv:
             a.csv.parent.mkdir(parents=True,exist_ok=True)
@@ -47,7 +78,7 @@ def main():
                 if smooth:dets=smoother.update(dets)
                 fps_window.append(perf_counter()-t)
                 fps=len(fps_window)/max(sum(fps_window),1e-9)
-                view=annotate(frame,dets,dashboard=True,mode=a.mode,confidence=confidence,fps=fps,smooth=smooth)
+                view=target_overlay(annotate(frame,dets,dashboard=True,mode=a.mode,confidence=confidence,fps=fps,smooth=smooth),dets,a.target)
                 frames+=1
                 if a.output:
                     if writer is None:
@@ -61,13 +92,29 @@ def main():
                     for d in dets:csv_writer.writerow([frames,d.label,f'{d.confidence:.4f}',*map(lambda x:round(x,2),d.box)])
                 if a.max_frames and frames>=a.max_frames:break
             if a.headless:continue
-            if paused:view=annotate(frame,dets,dashboard=True,mode=a.mode,confidence=confidence,paused=True,smooth=smooth)
+            if paused:view=target_overlay(annotate(frame,dets,dashboard=True,mode=a.mode,confidence=confidence,paused=True,smooth=smooth),dets,a.target)
             cv2.imshow('AI Vision | Everyday Detection',view)
             key=cv2.waitKey(1 if not paused else 40)&0xff
             if key==ord('q'):break
-            elif key in (ord('+'),ord('=')):confidence=min(.95,round(confidence+.05,2));smoother.reset()
-            elif key==ord('-'):confidence=max(.05,round(confidence-.05,2));smoother.reset()
-            elif key==ord('p'):paused=not paused
+            elif key in (ord('+'),ord('='),ord('-')):
+                confidence=max(.05,min(.95,round(confidence+(-.05 if key==ord('-') else .05),2)))
+                smoother.reset();close_check()
+                if paused:dets=detector.detect(frame,confidence)
+            elif key==ord('p'):
+                paused=not paused
+                if not paused:close_check()
+            elif key==ord('f') and a.target is not None:
+                if not paused:print('Pause the current frame with P before checking the target.',flush=True)
+                else:
+                    try:
+                        if text_model is None:text_model=Detector(prompt_settings(a.target),a.device)
+                        evidence=add_text_candidates(scene_targets(dets,a.target),text_model.detect(frame),a.target)
+                        check=annotate(frame,display_targets(evidence))
+                        label=f"Paused-frame check: {len(evidence)} result(s); text candidates unconfirmed"
+                        cv2.putText(check,label,(8,20),cv2.FONT_HERSHEY_SIMPLEX,.46,(0,244,255),1,cv2.LINE_AA)
+                        cv2.imshow(check_window,check);check_open=True
+                        print(label,flush=True)
+                    except Exception as exc:print(f'Optional target check could not run: {exc}. Broad scene remains available.',flush=True)
             elif key==ord('t'):smooth=not smooth;smoother.reset()
             elif key==ord('s') and view is not None:
                 from datetime import datetime
@@ -79,7 +126,7 @@ def main():
         capture.release()
         if writer is not None:writer.release()
         if log is not None:log.close()
-        if not a.headless:cv2.destroyAllWindows()
+        if not a.headless:close_check();cv2.destroyAllWindows()
     if frames==0:raise RuntimeError('No video frames were read')
     print(f'Processed {frames} frames',flush=True)
 if __name__=='__main__':main()

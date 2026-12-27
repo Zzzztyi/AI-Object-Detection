@@ -6,6 +6,7 @@ A local computer-vision application for images and real-time video, built with P
 - Image upload and optional camera snapshots
 - Live webcam and recorded-video recognition with labels, confidence scores, frame counts, and optional box smoothing
 - Multiple selectable detector profiles, including a configurable open vocabulary
+- Optional current-image target search combining broad scene matches with separate text-prompt candidates
 - Annotated image and video export
 - Adjustable confidence threshold
 - CSV export of counts and detection coordinates
@@ -22,6 +23,8 @@ A local computer-vision application for images and real-time video, built with P
     python -m streamlit run app.py
 
 Upload a JPG or PNG image, or take a still camera snapshot. Choose a detector profile and confidence threshold in the sidebar. The dashboard offers counts, detection coordinates, and annotated image downloads. Browser camera snapshots are not continuous live video.
+
+In Everyday mode, expand **Find an object in this image** to enter one target such as `mobile phone`, `eyeglasses`, or `手机`. Scene matches retain the current full-image detections; the optional text-model pass proposes additional distinct candidates without changing the original counts. Install the CLIP dependency below for the extra pass. No match means no prediction passed the threshold, not proof that the item is absent. See [TARGET_SEARCH_BENCHMARK.md](TARGET_SEARCH_BENCHMARK.md) for tested results and limitations.
 
 ## Legacy command-line example (COCO)
 
@@ -41,6 +44,12 @@ Object detection is powered by [Ultralytics YOLO](https://github.com/ultralytics
 Launch the upgraded live desktop detector (default: Everyday):
 
     python webcam_live.py
+
+To highlight a requested object in the current live scene while keeping all broad detections and exports:
+
+    python webcam_live.py --find "手机"
+
+Press **P** to pause the current frame, then **F** for a single optional text-prompt check in a separate window. The text candidates are unconfirmed and never enter the broad scene CSV; resume to close the check window. The normal live loop uses only the broad model.
 
 Controls: Q quits, + / - adjust confidence, P pauses, S saves a snapshot, T toggles optional smoothing. The overlay shows instantaneous rolling inference-plus-pipeline processing speed and current visible object counts. Smoothing matches only same-label, high-overlap boxes and never retains detections that are missing from the current frame.
 

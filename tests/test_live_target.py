@@ -1,0 +1,33 @@
+import unittest
+from unittest.mock import MagicMock,patch
+from types import SimpleNamespace
+from pathlib import Path
+import numpy as np
+import webcam_live
+from vision_runtime import Detection
+from target_search import parse_query
+
+class LiveTargetTests(unittest.TestCase):
+    def test_cli_validates_target_mode(self):
+        with patch('sys.argv',['webcam_live.py','--find','手机','--source','recording.mp4']):
+            a=webcam_live.parse_args();self.assertEqual(a.target.prompt,'mobile phone')
+        with patch('sys.argv',['webcam_live.py','--mode','coco','--find','手机']),self.assertRaises(SystemExit):webcam_live.parse_args()
+
+    def test_current_frame_overlay_does_not_change_detections(self):
+        q=parse_query('手机');box=Detection('cell phone',.8,(15,20,55,65));ds=[box]
+        base=np.zeros((100,120,3),np.uint8)
+        output=webcam_live.target_overlay(base.copy(),ds,q)
+        self.assertEqual(ds,[box]);self.assertTrue(np.any(output!=base))
+        # Empty current frame must not keep the previous box; only the status line remains.
+        empty=webcam_live.target_overlay(base.copy(),[],q)
+        self.assertFalse(np.any(empty[18:70,12:60]))
+    def test_paused_check_only_and_close_on_resume(self):
+        frame=np.zeros((120,160,3),np.uint8);target=parse_query('mobile phone');native=Detection('cell phone',.8,(10,15,50,60));extra=Detection('mobile phone',.6,(90,10,125,45))
+        args=SimpleNamespace(mode='everyday',objects=None,confidence=.35,source='video.mp4',device='cpu',smooth=False,headless=False,output=None,csv=None,max_frames=0,capture_dir=Path('runs/captures'),target=target)
+        capture=MagicMock();capture.isOpened.return_value=True;capture.read.side_effect=[(True,frame),(True,frame),(False,None)]
+        base=MagicMock();base.detect.return_value=[native];text=MagicMock();text.detect.return_value=[extra]
+        with patch.object(webcam_live,'parse_args',return_value=args),patch.object(webcam_live,'Detector',side_effect=[base,text]) as factory,patch.object(webcam_live.cv2,'VideoCapture',return_value=capture),patch.object(webcam_live.cv2,'imshow') as show,patch.object(webcam_live.cv2,'waitKey',side_effect=[ord('p'),ord('f'),ord('p'),ord('q')]),patch.object(webcam_live.cv2,'destroyWindow') as close,patch.object(webcam_live.cv2,'destroyAllWindows'):
+            webcam_live.main()
+        self.assertEqual(factory.call_count,2);self.assertEqual(base.detect.call_count,2);text.detect.assert_called_once();self.assertIs(text.detect.call_args.args[0],frame)
+        self.assertIn('AI Vision | Paused-frame target check',[c.args[0] for c in show.call_args_list]);close.assert_called_once_with('AI Vision | Paused-frame target check');capture.release.assert_called_once()
+if __name__=='__main__':unittest.main()

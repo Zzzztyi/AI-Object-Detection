@@ -1,16 +1,22 @@
 """Interactive local image recognition dashboard. Live video: webcam_live.py."""
 import threading
+from time import perf_counter
 import cv2
 import numpy as np
 import pandas as pd
 import streamlit as st
 from PIL import Image,ImageOps
 from vision_runtime import MODES,settings,Detector,annotate,object_counts
+from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets
 
 st.set_page_config(page_title="AI Vision | Object Detection",page_icon="🔍",layout="wide")
 @st.cache_resource
 def load_model(mode,objects,device):
     return Detector(settings(mode,objects),device),threading.Lock()
+
+@st.cache_resource(max_entries=2)
+def load_target(query,device):
+    return Detector(prompt_settings(query),device),threading.Lock()
 
 st.title("AI Vision")
 st.caption("Everyday object detection • Local inference • Multiple recognition modes")
@@ -46,6 +52,8 @@ with help_tab:
     st.code(command,language="bash")
     st.markdown("**Controls:** Q quit, + / - threshold, P pause, S save frame, T smoothing.")
     st.caption("The browser's camera control is for still snapshots. The desktop live detector reads video continuously.")
+    if mode=="everyday":
+        st.caption('Optional live target highlighting: append --find "手机". Press P to pause, then F for the separate text-prompt check.')
 
 with image_tab:
     source=st.radio("Image source",["Upload an image","Camera snapshot"],horizontal=True)
@@ -90,3 +98,33 @@ with image_tab:
         ok,encoded=cv2.imencode(".png",annotated)
         if ok:st.download_button("Download annotated image",data=encoded.tobytes(),file_name="annotated.png",mime="image/png")
         st.caption("Confidence is a model score, not a guarantee of correctness. Detection can miss objects or misclassify similar items.")
+
+        if mode=="everyday":
+            with st.expander("Find an object in this image (optional)"):
+                st.markdown("Search the current view without replacing the full scene. Enter an object name or short English phrase. Common Chinese names such as 手机 and 眼镜 also work.")
+                with st.form("target_search_form"):
+                    target_input=st.text_input("Object to find",placeholder="mobile phone, eyeglasses, hair comb… (one at a time)")
+                    extra=st.checkbox("Also check with a text-prompt detector",value=True,help="One extra model pass. Text candidates may be incorrect; the full scene counts remain unchanged.")
+                    submitted=st.form_submit_button("Find in current image")
+                if submitted:
+                    try:
+                        q=parse_query(target_input)
+                        evidence=scene_targets(detections,q)
+                        if extra:
+                            start=perf_counter()
+                            try:
+                                with st.spinner("Checking the requested target…"):
+                                    other,other_lock=load_target(q,device_arg)
+                                    with other_lock:additional=other.detect(frame)
+                                evidence=add_text_candidates(evidence,additional,q)
+                                st.caption(f"Text-model check: {perf_counter()-start:.2f} s including any model initialization. Candidate confidence is not a correctness probability.")
+                            except Exception as exc:
+                                st.warning(f"The optional text-model check could not run: {exc}. The broad scene results are still available.")
+                        if evidence:
+                            st.image(annotate(frame,display_targets(evidence)),channels="BGR",caption=f"Target search: {q.prompt}",width="stretch")
+                            st.dataframe(pd.DataFrame([{"Object":e.detection.label,"Evidence":e.source,"Model score":round(e.detection.confidence,3)} for e in evidence]),hide_index=True)
+                        else:
+                            st.info("No target passed the search threshold in this image. The object may still be present.")
+                        st.caption("Scene matches and additional text candidates are displayed separately; the original scene counts and downloads are unchanged. Custom phrases may be missed or misclassified.")
+                    except ValueError as exc:st.error(str(exc))
+                    except Exception as exc:st.error(f"Target search could not run: {exc}")
