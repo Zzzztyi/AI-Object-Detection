@@ -8,6 +8,7 @@ import streamlit as st
 from PIL import Image,ImageOps
 from vision_runtime import MODES,settings,Detector,annotate,object_counts,high_accuracy_settings
 from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets
+from snapshot_cache import SnapshotCache,snapshot_key
 
 st.set_page_config(page_title="AI Vision | Object Detection",page_icon="🔍",layout="wide")
 @st.cache_resource
@@ -65,19 +66,28 @@ with image_tab:
     source=st.radio("Image source",["Upload an image","Camera snapshot"],horizontal=True)
     uploaded=st.file_uploader("Upload a JPG or PNG",type=["jpg","jpeg","png"]) if source=="Upload an image" else st.camera_input("Take a photo")
     if uploaded is None:
+        st.session_state.pop("_current_scene_cache",None)
         st.info("Add an image to run detection. Images are processed by the selected model on this computer.")
     else:
         try:
             with Image.open(uploaded) as original:
                 rgb=np.array(ImageOps.exif_transpose(original).convert("RGB"))
         except (OSError,ValueError,Image.DecompressionBombError):
+            st.session_state.pop("_current_scene_cache",None)
             st.error("Could not decode this image.");st.stop()
         frame=cv2.cvtColor(rgb,cv2.COLOR_RGB2BGR)
         try:
             with st.spinner("Running object detection…"):
                 model,lock=load_model(mode,custom,device_arg)
-                with lock:detections=model.detect(frame,confidence)
+                if "_current_scene_cache" not in st.session_state:
+                    st.session_state["_current_scene_cache"]=SnapshotCache()
+                cache=st.session_state["_current_scene_cache"]
+                key=snapshot_key(uploaded.getvalue(),source,profile,confidence,device_arg,model)
+                def infer_current():
+                    with lock:return model.detect(frame,confidence)
+                detections=cache.detect(key,infer_current)
         except Exception as exc:
+            st.session_state.pop("_current_scene_cache",None)
             st.error(f"Detection could not run: {exc}")
             st.info("Check model weights and selected device. For open vocabulary, the additional Ultralytics CLIP package is required.")
             st.stop()

@@ -23,7 +23,7 @@ A local computer-vision application for images and real-time video, built with P
 
     python -m streamlit run app.py
 
-Upload a JPG or PNG image, or take a still camera snapshot. Choose a detector profile and confidence threshold in the sidebar. The dashboard offers counts, detection coordinates, and annotated image downloads. Browser camera snapshots are not continuous live video.
+Upload a JPG or PNG image, or take a still camera snapshot. Choose a detector profile and confidence threshold in the sidebar. The dashboard offers counts, detection coordinates, and annotated image downloads. Browser camera snapshots are not continuous live video. The web dashboard reuses only the current image’s detection results within that UI session when the model, threshold, device and image are unchanged; removing or changing the image clears/replaces the result. No image bytes or result history are stored by this cache. A real Streamlit integration check with the pretrained models reduced repeated native inference calls from four to one across the same image rerun, target search and larger-model recheck, with identical scene metrics/tables; this is an inference-call count, not a Mac speed measurement.
 
 In Everyday mode, expand **Find an object in this image** to enter one target such as `mobile phone`, `eyeglasses`, or `手机`. Scene matches retain the current full-image detections; the optional text-model pass proposes additional distinct candidates without changing the original counts. Install the CLIP dependency below for the extra pass. No match means no prediction passed the threshold, not proof that the item is absent. See [TARGET_SEARCH_BENCHMARK.md](TARGET_SEARCH_BENCHMARK.md) for tested results and limitations.
 
