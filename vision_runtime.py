@@ -39,6 +39,10 @@ def settings(mode:str,objects:str|None=None)->Settings:
     profile=json.loads((PROJECT/"benchmark_results"/file).read_text())
     return Settings("yoloe-26s-seg.pt",tuple(profile["objects"]),float(profile["confidence"]))
 
+def high_accuracy_settings()->Settings:
+    """Frozen optional current-frame model; never changes the live default."""
+    return Settings("yolo26l-objv1-150.pt",confidence=.45)
+
 class Detector:
     def __init__(self,profile:Settings,device:str|None=None):
         from ultralytics import YOLO,YOLOE
@@ -114,6 +118,7 @@ def annotate(frame,detections,*,dashboard=False,mode="",confidence=.25,fps=None,
             lines+=[f"Read-to-result {frame_age_ms:.0f} ms | skipped {skipped}"]
         counts=object_counts(detections)
         lines+=["  ".join(f"{name}: {n}" for name,n in counts.most_common(3))] if counts else ["No objects detected"]
+        if mode=="everyday":lines+=["P pause, D larger-model recheck"]
         lines+=["Q quit  +/- threshold  P pause  S save  T smooth"]
         scale=.47 if w<800 else .59;lh=20 if w<800 else 25
         # Only cover as much of the image as required by text.

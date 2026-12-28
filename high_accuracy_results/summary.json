@@ -1,0 +1,525 @@
+{
+  "eligible_photos": 156,
+  "verified_negative_photos": 10,
+  "config": {
+    "purpose": "Optional higher-accuracy current-frame inspection; never replaces the fast default or silently modifies scene detections",
+    "selection_evidence": "Existing published Everyday development results, previously screened native l/.45: recall .667293, proxy precision .785398, F1 proxy .721545, 30 categories, median CPU .891s. Published s/.35: recall .603383, proxy precision .703947, F1 proxy .649798, 29 categories, median CPU .330s. Large failed the prior default realtime speed gate; only consider an optional inspection.",
+    "base": {
+      "weight": "yolo26s-objv1-150.pt",
+      "sha256": "9d879c1bf2f79703d0b6175220fb113c6d8b700d61d30fcf4e37a664911933f0",
+      "confidence": 0.35,
+      "imgsz": 640
+    },
+    "candidate": {
+      "weight": "yolo26l-objv1-150.pt",
+      "sha256": "9979d8da65b081857af3a049fb3dc40dc66a341e03a99700433400aa9be17800",
+      "confidence": 0.45,
+      "imgsz": 640
+    },
+    "fresh_patches": [
+      29,
+      31
+    ],
+    "reference_protocol": "Source-only category-stratified random sample, independent archives not used in previous documented pilots; SHA and dHash within current sample, public previous manifest SHA exclusion. Prior private image hashes lost to overnight workspace reset, so cross-prior perceptual duplicate checks cannot be claimed. Audit before inference. All selected source reference boxes, physical objects only; exclude ambiguous source annotations with reason. Predictions matched one-to-one with same exact native label, IoU>=.5. Unmatched predictions for assessed target labels are proxies, not exhaustive false positives. Detections overlapping same-label pre-audit exclusion by IoU>=.5 are ignored. Negative photos manually confirmed visible-target absence. Pretraining overlap unknown.",
+    "gate": {
+      "minimum_eligible_images": 110,
+      "minimum_reference_boxes": 220,
+      "minimum_reference_classes": 25,
+      "minimum_match_gain": 15,
+      "minimum_relative_match_gain": 0.08,
+      "maximum_precision_proxy_drop": 0.02,
+      "minimum_f1_proxy_gain": 0.03,
+      "minimum_category_coverage_delta": 0,
+      "max_loss_per_class_if_truth_ge6_base_ge3": 2,
+      "maximum_new_verified_negative_hit_images": 1,
+      "maximum_candidate_cpu_median_seconds": 2.5
+    }
+  },
+  "base": {
+    "all_predictions": 1499,
+    "truth": 466,
+    "matched": 300,
+    "excluded_reference_overlap": 57,
+    "unmatched_proxy": 245,
+    "precision_proxy": 0.5504587155963303,
+    "recall": 0.6437768240343348,
+    "f1_proxy": 0.5934718100890208,
+    "categories_matched": 40,
+    "categories_assessed": 45,
+    "macro_recall": 0.5203385178618932,
+    "negative_hit_images": 1,
+    "median_seconds": 0.07279896049999479,
+    "p90_seconds": 0.09473585700004605,
+    "per_class": {
+      "apple": {
+        "truth": 12,
+        "matched": 7,
+        "unmatched": 17
+      },
+      "backpack": {
+        "truth": 3,
+        "matched": 1,
+        "unmatched": 1
+      },
+      "banana": {
+        "truth": 9,
+        "matched": 1,
+        "unmatched": 18
+      },
+      "book": {
+        "unmatched": 17,
+        "truth": 15,
+        "matched": 6
+      },
+      "bottle": {
+        "unmatched": 15,
+        "truth": 18,
+        "matched": 13
+      },
+      "bowl": {
+        "truth": 32,
+        "unmatched": 15,
+        "matched": 24
+      },
+      "bracelet": {
+        "unmatched": 2,
+        "truth": 5,
+        "matched": 3
+      },
+      "calculator": {
+        "truth": 7,
+        "matched": 1
+      },
+      "cell phone": {
+        "truth": 18,
+        "unmatched": 13,
+        "matched": 13
+      },
+      "chair": {
+        "truth": 16,
+        "matched": 15,
+        "unmatched": 27
+      },
+      "clock": {
+        "truth": 7,
+        "matched": 4,
+        "unmatched": 2
+      },
+      "comb": {
+        "truth": 2
+      },
+      "computer box": {
+        "truth": 11,
+        "matched": 6,
+        "unmatched": 1
+      },
+      "couch": {
+        "truth": 2,
+        "matched": 2
+      },
+      "cup": {
+        "unmatched": 11,
+        "truth": 23,
+        "matched": 20
+      },
+      "desk": {
+        "truth": 24,
+        "matched": 23,
+        "unmatched": 15
+      },
+      "eraser": {
+        "truth": 1
+      },
+      "fork": {
+        "truth": 10,
+        "matched": 4,
+        "unmatched": 3
+      },
+      "glasses": {
+        "unmatched": 2,
+        "truth": 8,
+        "matched": 4
+      },
+      "hat": {
+        "truth": 4,
+        "matched": 3
+      },
+      "head phone": {
+        "truth": 3,
+        "matched": 1
+      },
+      "kettle": {
+        "truth": 3,
+        "unmatched": 1
+      },
+      "key": {
+        "truth": 3
+      },
+      "keyboard": {
+        "unmatched": 6,
+        "truth": 22,
+        "matched": 16
+      },
+      "lamp": {
+        "unmatched": 12,
+        "truth": 20,
+        "matched": 12
+      },
+      "laptop": {
+        "unmatched": 3,
+        "truth": 18,
+        "matched": 16
+      },
+      "leather shoes": {
+        "truth": 4,
+        "matched": 1
+      },
+      "microwave": {
+        "truth": 10,
+        "matched": 7,
+        "unmatched": 2
+      },
+      "mouse": {
+        "truth": 18,
+        "matched": 15,
+        "unmatched": 1
+      },
+      "pen/pencil": {
+        "truth": 16,
+        "unmatched": 18,
+        "matched": 8
+      },
+      "pencil case": {
+        "truth": 3
+      },
+      "plate": {
+        "truth": 31,
+        "matched": 28,
+        "unmatched": 20
+      },
+      "potted plant": {
+        "unmatched": 3,
+        "truth": 5,
+        "matched": 1
+      },
+      "refrigerator": {
+        "truth": 8,
+        "matched": 6
+      },
+      "remote": {
+        "unmatched": 5,
+        "truth": 6,
+        "matched": 2
+      },
+      "scissors": {
+        "truth": 8,
+        "matched": 1,
+        "unmatched": 1
+      },
+      "sneakers": {
+        "truth": 11,
+        "matched": 10,
+        "unmatched": 4
+      },
+      "spoon": {
+        "truth": 5,
+        "matched": 3,
+        "unmatched": 1
+      },
+      "telephone": {
+        "truth": 8,
+        "matched": 4
+      },
+      "tissue": {
+        "truth": 8,
+        "matched": 3
+      },
+      "toothbrush": {
+        "truth": 11,
+        "matched": 3,
+        "unmatched": 5
+      },
+      "umbrella": {
+        "truth": 3,
+        "matched": 1,
+        "unmatched": 2
+      },
+      "vase": {
+        "unmatched": 2,
+        "truth": 5,
+        "matched": 4
+      },
+      "watch": {
+        "truth": 4,
+        "matched": 3
+      },
+      "wine glass": {
+        "truth": 6,
+        "matched": 5
+      }
+    }
+  },
+  "candidate": {
+    "all_predictions": 1463,
+    "truth": 466,
+    "matched": 331,
+    "excluded_reference_overlap": 69,
+    "unmatched_proxy": 183,
+    "precision_proxy": 0.6439688715953308,
+    "recall": 0.7103004291845494,
+    "f1_proxy": 0.6755102040816328,
+    "categories_matched": 40,
+    "categories_assessed": 45,
+    "macro_recall": 0.592083502268168,
+    "negative_hit_images": 2,
+    "median_seconds": 0.22252306999996563,
+    "p90_seconds": 0.27949062299990146,
+    "per_class": {
+      "apple": {
+        "truth": 12,
+        "matched": 7,
+        "unmatched": 8
+      },
+      "backpack": {
+        "truth": 3,
+        "matched": 1,
+        "unmatched": 2
+      },
+      "banana": {
+        "truth": 9,
+        "matched": 3,
+        "unmatched": 12
+      },
+      "book": {
+        "unmatched": 15,
+        "truth": 15,
+        "matched": 7
+      },
+      "bottle": {
+        "unmatched": 14,
+        "truth": 18,
+        "matched": 16
+      },
+      "bowl": {
+        "truth": 32,
+        "matched": 26,
+        "unmatched": 4
+      },
+      "bracelet": {
+        "unmatched": 2,
+        "truth": 5,
+        "matched": 3
+      },
+      "calculator": {
+        "truth": 7
+      },
+      "cell phone": {
+        "truth": 18,
+        "matched": 12,
+        "unmatched": 4
+      },
+      "chair": {
+        "truth": 16,
+        "matched": 15,
+        "unmatched": 25
+      },
+      "clock": {
+        "truth": 7,
+        "matched": 6,
+        "unmatched": 2
+      },
+      "comb": {
+        "truth": 2
+      },
+      "computer box": {
+        "truth": 11,
+        "unmatched": 3,
+        "matched": 6
+      },
+      "couch": {
+        "truth": 2,
+        "matched": 2
+      },
+      "cup": {
+        "truth": 23,
+        "matched": 20,
+        "unmatched": 9
+      },
+      "desk": {
+        "truth": 24,
+        "matched": 24,
+        "unmatched": 13
+      },
+      "eraser": {
+        "truth": 1
+      },
+      "fork": {
+        "truth": 10,
+        "matched": 6,
+        "unmatched": 2
+      },
+      "glasses": {
+        "truth": 8,
+        "matched": 5
+      },
+      "hat": {
+        "truth": 4,
+        "matched": 3
+      },
+      "head phone": {
+        "truth": 3,
+        "matched": 2
+      },
+      "kettle": {
+        "truth": 3,
+        "matched": 1
+      },
+      "key": {
+        "truth": 3
+      },
+      "keyboard": {
+        "truth": 22,
+        "unmatched": 4,
+        "matched": 18
+      },
+      "lamp": {
+        "unmatched": 9,
+        "truth": 20,
+        "matched": 13
+      },
+      "laptop": {
+        "unmatched": 1,
+        "truth": 18,
+        "matched": 18
+      },
+      "leather shoes": {
+        "truth": 4,
+        "matched": 1,
+        "unmatched": 1
+      },
+      "microwave": {
+        "truth": 10,
+        "matched": 8,
+        "unmatched": 1
+      },
+      "mouse": {
+        "truth": 18,
+        "matched": 16
+      },
+      "pen/pencil": {
+        "truth": 16,
+        "matched": 10,
+        "unmatched": 23
+      },
+      "pencil case": {
+        "truth": 3
+      },
+      "plate": {
+        "truth": 31,
+        "matched": 29,
+        "unmatched": 14
+      },
+      "potted plant": {
+        "unmatched": 3,
+        "truth": 5,
+        "matched": 3
+      },
+      "refrigerator": {
+        "truth": 8,
+        "matched": 6
+      },
+      "remote": {
+        "unmatched": 3,
+        "truth": 6,
+        "matched": 2
+      },
+      "scissors": {
+        "truth": 8,
+        "matched": 3,
+        "unmatched": 2
+      },
+      "sneakers": {
+        "truth": 11,
+        "matched": 9,
+        "unmatched": 2
+      },
+      "spoon": {
+        "truth": 5,
+        "matched": 2,
+        "unmatched": 2
+      },
+      "telephone": {
+        "truth": 8,
+        "matched": 6
+      },
+      "tissue": {
+        "truth": 8,
+        "matched": 4
+      },
+      "toothbrush": {
+        "truth": 11,
+        "matched": 4
+      },
+      "umbrella": {
+        "truth": 3,
+        "matched": 1,
+        "unmatched": 2
+      },
+      "vase": {
+        "truth": 5,
+        "matched": 5
+      },
+      "watch": {
+        "truth": 4,
+        "matched": 3,
+        "unmatched": 1
+      },
+      "wine glass": {
+        "truth": 6,
+        "matched": 5
+      }
+    }
+  },
+  "new_matches": 46,
+  "lost_matches": 15,
+  "class_drops": {
+    "apple": 0,
+    "book": -1,
+    "bottle": -3,
+    "bowl": -2,
+    "cell phone": 1,
+    "chair": 0,
+    "clock": -2,
+    "computer box": 0,
+    "cup": 0,
+    "desk": -1,
+    "fork": -2,
+    "glasses": -1,
+    "keyboard": -2,
+    "lamp": -1,
+    "laptop": -2,
+    "microwave": -1,
+    "mouse": -1,
+    "pen/pencil": -2,
+    "plate": -1,
+    "refrigerator": 0,
+    "sneakers": 1,
+    "telephone": -2,
+    "tissue": -1,
+    "toothbrush": -1,
+    "wine glass": 0
+  },
+  "gate_checks": {
+    "eligible_images": true,
+    "reference_boxes": true,
+    "classes": true,
+    "match_gain": true,
+    "precision_proxy": true,
+    "f1_proxy": true,
+    "category_coverage": true,
+    "no_category_collapse": true,
+    "negative_hit_images": true,
+    "candidate_cpu_latency": true
+  },
+  "passed": true
+}

@@ -4,7 +4,7 @@ from collections import deque
 from time import perf_counter,monotonic
 import argparse,csv
 import cv2
-from vision_runtime import MODES,settings,Detector,BoxSmoother,annotate
+from vision_runtime import MODES,settings,Detector,BoxSmoother,annotate,high_accuracy_settings
 from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets
 from latest_frame import LatestFrameReader
 def parse_args():
@@ -35,7 +35,7 @@ def parse_args():
         except ValueError as exc:p.error(str(exc))
     else:a.target=None
     return a
-def target_overlay(view,detections,query):
+def target_overlay(view,detections,query,*,detail=False):
     """Draw only current scene matches; never modify or persist the detection list."""
     if query is None:return view
     matches=scene_targets(detections,query)
@@ -45,7 +45,7 @@ def target_overlay(view,detections,query):
         a=(max(0,min(w-1,round(x))),max(0,min(h-1,round(y))))
         b=(max(0,min(w-1,round(X))),max(0,min(h-1,round(Y))))
         cv2.rectangle(view,a,b,(0,244,255),3)
-    label=f"TARGET: {query.prompt} | {len(matches)} scene match(es) | Pause, F: check"
+    label=(f"TARGET: {query.prompt} | {len(matches)} larger-model match(es)" if detail else f"TARGET: {query.prompt} | {len(matches)} scene match(es) | Pause, F: check")
     scale=.48 if w<800 else .6
     tw,th=cv2.getTextSize(label,cv2.FONT_HERSHEY_SIMPLEX,scale,1)[0]
     cv2.rectangle(view,(0,max(0,h-th-15)),(min(w-1,tw+14),h-1),(20,25,27),-1)
@@ -66,15 +66,20 @@ def main():
         if not capture.isOpened():
             capture.release();raise RuntimeError('Cannot open source. Check camera permissions or video path.')
     smooth=a.smooth;smoother=BoxSmoother();fps_window=deque(maxlen=20)
-    writer=log=None;frames=0;paused=False;view=None;frame=None;dets=[];text_model=None;check_open=False
+    writer=log=None;frames=0;paused=False;view=None;frame=None;dets=[];text_model=None;detail_model=None;check_open=False;detail_open=False
     source_sequence=0;skipped=0;frame_age_ms=None
     check_window="AI Vision | Paused-frame target check"
+    detail_window="AI Vision | Paused-frame larger-model recheck"
     def close_check():
-        nonlocal check_open
+        nonlocal check_open,detail_open
         if check_open:
             try:cv2.destroyWindow(check_window)
             except cv2.error:pass
             check_open=False
+        if detail_open:
+            try:cv2.destroyWindow(detail_window)
+            except cv2.error:pass
+            detail_open=False
     try:
         if a.csv:
             a.csv.parent.mkdir(parents=True,exist_ok=True)
@@ -121,6 +126,18 @@ def main():
             elif key==ord('p'):
                 paused=not paused
                 if not paused:close_check()
+            elif key==ord('d') and a.mode=='everyday':
+                if not paused:print('Pause the current frame with P before the larger-model recheck.',flush=True)
+                else:
+                    try:
+                        start=perf_counter()
+                        if detail_model is None:detail_model=Detector(high_accuracy_settings(),a.device)
+                        review=detail_model.detect(frame)
+                        detail=target_overlay(annotate(frame,review,dashboard=True,mode='larger model recheck',confidence=high_accuracy_settings().confidence,paused=True),review,a.target,detail=True)
+                        close_check()
+                        cv2.imshow(detail_window,detail);detail_open=True
+                        print(f'Larger-model recheck: {len(review)} independent predictions in {perf_counter()-start:.2f}s; original scene and export unchanged.',flush=True)
+                    except Exception as exc:print(f'Optional larger-model recheck could not run: {exc}. Broad scene remains available.',flush=True)
             elif key==ord('f') and a.target is not None:
                 if not paused:print('Pause the current frame with P before checking the target.',flush=True)
                 else:
@@ -130,7 +147,7 @@ def main():
                         check=annotate(frame,display_targets(evidence))
                         label=f"Paused-frame check: {len(evidence)} result(s); text candidates unconfirmed"
                         cv2.putText(check,label,(8,20),cv2.FONT_HERSHEY_SIMPLEX,.46,(0,244,255),1,cv2.LINE_AA)
-                        cv2.imshow(check_window,check);check_open=True
+                        close_check();cv2.imshow(check_window,check);check_open=True
                         print(label,flush=True)
                     except Exception as exc:print(f'Optional target check could not run: {exc}. Broad scene remains available.',flush=True)
             elif key==ord('t'):smooth=not smooth;smoother.reset()

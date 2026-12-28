@@ -7,6 +7,7 @@ A local computer-vision application for images and real-time video, built with P
 - Live webcam and recorded-video recognition with labels, confidence scores, frame counts, and optional box smoothing
 - Multiple selectable detector profiles, including a configurable open vocabulary
 - Optional current-image target search combining broad scene matches with separate text-prompt candidates
+- Optional larger-model inspection of the current image or paused live frame, without slowing the normal detector
 - Annotated image and video export
 - Adjustable confidence threshold
 - CSV export of counts and detection coordinates
@@ -25,6 +26,8 @@ A local computer-vision application for images and real-time video, built with P
 Upload a JPG or PNG image, or take a still camera snapshot. Choose a detector profile and confidence threshold in the sidebar. The dashboard offers counts, detection coordinates, and annotated image downloads. Browser camera snapshots are not continuous live video.
 
 In Everyday mode, expand **Find an object in this image** to enter one target such as `mobile phone`, `eyeglasses`, or `手机`. Scene matches retain the current full-image detections; the optional text-model pass proposes additional distinct candidates without changing the original counts. Install the CLIP dependency below for the extra pass. No match means no prediction passed the threshold, not proof that the item is absent. See [TARGET_SEARCH_BENCHMARK.md](TARGET_SEARCH_BENCHMARK.md) for tested results and limitations.
+
+For a slower optional independent check in Everyday mode, expand **Higher-accuracy image recheck** and click **Recheck with larger model**. The original results and downloads are unchanged. See [HIGH_ACCURACY_BENCHMARK.md](HIGH_ACCURACY_BENCHMARK.md) for the 45-category comparison and remaining limitations.
 
 ## Legacy command-line example (COCO)
 
@@ -51,7 +54,9 @@ To highlight a requested object in the current live scene while keeping all broa
 
 Press **P** to pause the current frame, then **F** for a single optional text-prompt check in a separate window. The text candidates are unconfirmed and never enter the broad scene CSV; resume to close the check window. The normal live loop uses only the broad model.
 
-Controls: Q quits, + / - adjust confidence, P pauses, S saves a snapshot, T toggles optional smoothing. The overlay shows rolling inference processing throughput (not the camera frame rate) and current visible object counts. Smoothing matches only same-label, high-overlap boxes and never retains detections that are missing from the current frame.
+In Everyday mode, press **P** then **D** for the optional larger-model recheck, whether or not you entered a target. It runs on the same paused image and opens separate predictions at its fixed 0.45 threshold. The default live model and CSV are unchanged; press P again to close the review and resume. The first use may download a larger model.
+
+Controls: Q quits, + / - adjust confidence, P pauses, D checks a paused Everyday image, S saves a snapshot, T toggles optional smoothing. The overlay shows rolling inference processing throughput (not the camera frame rate) and current visible object counts. Smoothing matches only same-label, high-overlap boxes and never retains detections that are missing from the current frame.
 
 For a live camera where processing is slower than the capture rate, optionally prefer fresh frames instead of processing a backlog:
 

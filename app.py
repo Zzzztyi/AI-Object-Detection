@@ -6,13 +6,17 @@ import numpy as np
 import pandas as pd
 import streamlit as st
 from PIL import Image,ImageOps
-from vision_runtime import MODES,settings,Detector,annotate,object_counts
+from vision_runtime import MODES,settings,Detector,annotate,object_counts,high_accuracy_settings
 from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets
 
 st.set_page_config(page_title="AI Vision | Object Detection",page_icon="🔍",layout="wide")
 @st.cache_resource
 def load_model(mode,objects,device):
     return Detector(settings(mode,objects),device),threading.Lock()
+
+@st.cache_resource(max_entries=2)
+def load_high_accuracy(device):
+    return Detector(high_accuracy_settings(),device),threading.Lock()
 
 @st.cache_resource(max_entries=2)
 def load_target(query,device):
@@ -54,6 +58,7 @@ with help_tab:
     st.caption("The browser's camera control is for still snapshots. The desktop live detector reads video continuously.")
     st.caption("For a live camera only, append --latest-frame to prefer the newest frame when inference falls behind. This may skip frames; standard recorded-video mode is unchanged.")
     if mode=="everyday":
+        st.caption('Press P to pause, then D for an optional more accurate full-frame recheck. Press P again to resume the fast detector.')
         st.caption('Optional live target highlighting: append --find "手机". Press P to pause, then F for the separate text-prompt check.')
 
 with image_tab:
@@ -101,6 +106,20 @@ with image_tab:
         st.caption("Confidence is a model score, not a guarantee of correctness. Detection can miss objects or misclassify similar items.")
 
         if mode=="everyday":
+            with st.expander("Higher-accuracy image recheck (optional)"):
+                st.caption("Run the benchmark-selected larger model on this same image at its fixed 45% threshold. It is slower and can also miss or mislabel objects. Original results and downloads remain unchanged.")
+                if st.button("Recheck with larger model",key="high_accuracy_check"):
+                    start=perf_counter()
+                    try:
+                        with st.spinner("Running the larger model…"):
+                            other,other_lock=load_high_accuracy(device_arg)
+                            with other_lock:review=other.detect(frame)
+                        st.image(annotate(frame,review),channels="BGR",caption="Larger model · separate results",width="stretch")
+                        st.dataframe(pd.DataFrame([[d.label,round(d.confidence,3),*d.box] for d in review],columns=["Object","Confidence","x1","y1","x2","y2"]),hide_index=True)
+                        st.caption(f"Larger model: {len(review)} detections, {perf_counter()-start:.2f} s including any initialization. These are independent predictions, not confirmed corrections.")
+                        if not review:st.info("No objects passed the larger model threshold; objects may still be present.")
+                    except Exception as exc:
+                        st.warning(f"The optional larger-model recheck could not run: {exc}. Original results remain available.")
             with st.expander("Find an object in this image (optional)"):
                 st.markdown("Search the current view without replacing the full scene. Enter an object name or short English phrase. Common Chinese names such as 手机 and 眼镜 also work.")
                 with st.form("target_search_form"):
