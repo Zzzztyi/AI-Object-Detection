@@ -1,6 +1,7 @@
 import unittest
 from unittest.mock import Mock
 from vision_runtime import Detection,settings
+from target_search import parse_query,prompt_settings,deep_prompt_settings
 from snapshot_cache import SnapshotCache,snapshot_key
 
 class SnapshotCacheTests(unittest.TestCase):
@@ -36,5 +37,19 @@ class SnapshotCacheTests(unittest.TestCase):
     def test_independent_sessions(self):
         a=SnapshotCache();b=SnapshotCache();infer=Mock(return_value=[self.detection]);key=self.key()
         a.detect(key,infer);b.detect(key,infer);self.assertEqual(infer.call_count,2)
+
+    def test_equivalent_bilingual_prompt_reuses_cache_separate_from_deep_profile(self):
+        q=parse_query('计算器');equivalent=parse_query('calculator')
+        a=prompt_settings(q);b=prompt_settings(equivalent)
+        deep=deep_prompt_settings(q)
+        infer=Mock(return_value=[self.detection])
+        self.cache.detect(self.key(profile=a,confidence=a.confidence),infer)
+        self.cache.detect(self.key(profile=b,confidence=b.confidence),infer)
+        infer.assert_called_once()
+        self.cache.detect(self.key(profile=deep,confidence=deep.confidence),infer)
+        self.assertEqual(infer.call_count,2)
+        changed=prompt_settings(parse_query('mouse'))
+        self.cache.detect(self.key(profile=changed,confidence=changed.confidence),infer)
+        self.assertEqual(infer.call_count,3)
 
 if __name__=='__main__':unittest.main()

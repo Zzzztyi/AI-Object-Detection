@@ -85,7 +85,7 @@ In Everyday mode:
 | **Also recheck the exact object label with the larger model** | Separate exact-label native X target results; descriptive attributes are not inferred. |
 | **Search more deeply only if ordinary target search is empty** | Compare selected exact everyday names against lookalikes using YOLOE-X only when the ordinary text check has completed without a target candidate. |
 
-Same-image native inference is reused within the current UI session when image, model, threshold and device are unchanged. Changing or removing the image invalidates the cached result. The cache does not store photo bytes or a detection history. An actual dashboard rerun, target search and larger-model recheck on the same image reduced native inference calls from 4 to 1 with identical original scene tables and metrics.
+Same-image native and optional text inference are reused within the current UI session when image, model, inference settings and device are unchanged. Equivalent Chinese and English prompts share the same text result. Changing/removing the image, changing the canonical query, or a failed inference invalidates the appropriate cache. The caches do not store photo bytes or a detection history. Earlier actual dashboard checks reduced native inference calls from 4 to 1. In an actual four-submission calculator search with the deep option enabled, ordinary/deep text passes fell from 8 requested passes to 2 actual passes, with identical target/broad tables and metrics.
 
 ### Live webcam controls
 
@@ -99,7 +99,7 @@ Same-image native inference is reused within the current UI session when image, 
 | S | Save a requested frame |
 | T | Toggle optional same-label box smoothing |
 
-The normal live loop runs only the broad detector. Optional F/D review windows close on resume. The first D review may download YOLO26x (about 115 MiB), and the first deep F check may download YOLOE-X (about 164 MiB). The confidence display represents a model score, not a calibrated correctness probability.
+The normal live loop runs only the broad detector. Optional F/D review windows close on resume; repeated checks of the same paused frame reuse fixed-profile predictions and recompute the current scene matches. Every resume/new pause clears the optional review cache. In an actual six-frame recorded-video replay, five F presses resulted in two ordinary text and two conditional deep passes, and four D presses resulted in two native X passes across two distinct pauses. Repeated review images and standard CSV results were unchanged. This measures inference calls, not physical Mac latency. The first D review may download YOLO26x (about 115 MiB), and the first deep F check may download YOLOE-X (about 164 MiB). The confidence display represents a model score, not a calibrated correctness probability.
 
 For a live camera where capture outpaces inference:
 
@@ -140,7 +140,7 @@ Run the automated software checks:
 python -m unittest discover -s tests -v
 ```
 
-The latest software release passed 47 automated tests of exact-name search, scene preservation, caching and capture behavior, in addition to actual dashboard and recorded-video replay integration checks. Physical Mac-camera acceptance remains a separate step.
+The latest software release passed 51 automated tests of exact-name search, scene preservation, caching and capture behavior, in addition to actual dashboard and recorded-video replay integration checks. Physical Mac-camera acceptance remains a separate step.
 
 ## Project layout
 

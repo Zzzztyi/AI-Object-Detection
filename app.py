@@ -30,6 +30,31 @@ def load_deep_target(profile,device):
     return Detector(profile,device),threading.Lock()
 
 
+def clear_target_caches():
+    for key in ("_current_text_cache","_current_deep_text_cache","_current_target_context"):
+        st.session_state.pop(key,None)
+
+def clear_current_view():
+    for key in ("_current_scene_cache","_current_detail_cache","_current_detail_context"):
+        st.session_state.pop(key,None)
+    clear_target_caches()
+
+def current_text_prediction(frame,content,source,profile,device,*,deep=False):
+    """One result per canonical query/profile and current image, scoped to the UI session."""
+    slot="_current_deep_text_cache" if deep else "_current_text_cache"
+    try:
+        model,lock=(load_deep_target if deep else load_target)(profile,device)
+        if slot not in st.session_state:
+            st.session_state[slot]=SnapshotCache()
+        key=snapshot_key(content,source,profile,profile.confidence,device,model)
+        def infer():
+            with lock:return model.detect(frame)
+        return st.session_state[slot].detect(key,infer)
+    except Exception:
+        st.session_state.pop(slot,None)
+        raise
+
+
 def current_high_accuracy(frame,content,source,device):
     """Reuse a single independent current-image result for both review actions."""
     other,lock=load_high_accuracy(device)
@@ -84,23 +109,20 @@ with image_tab:
     source=st.radio("Image source",["Upload an image","Camera snapshot"],horizontal=True)
     uploaded=st.file_uploader("Upload a JPG or PNG",type=["jpg","jpeg","png"]) if source=="Upload an image" else st.camera_input("Take a photo")
     if uploaded is None:
-        st.session_state.pop("_current_scene_cache",None)
-        st.session_state.pop("_current_detail_cache",None)
-        st.session_state.pop("_current_detail_context",None)
+        clear_current_view()
         st.info("Add an image to run detection. Images are processed by the selected model on this computer.")
     else:
         try:
             with Image.open(uploaded) as original:
                 rgb=np.array(ImageOps.exif_transpose(original).convert("RGB"))
         except (OSError,ValueError,Image.DecompressionBombError):
-            st.session_state.pop("_current_scene_cache",None)
-            st.session_state.pop("_current_detail_cache",None)
-            st.session_state.pop("_current_detail_context",None)
+            clear_current_view()
             st.error("Could not decode this image.");st.stop()
         frame=cv2.cvtColor(rgb,cv2.COLOR_RGB2BGR)
         detail_context=(hashlib.sha256(uploaded.getvalue()).hexdigest(),source,mode,device_arg)
         if st.session_state.get("_current_detail_context")!=detail_context:
             st.session_state.pop("_current_detail_cache",None)
+            clear_target_caches()
             st.session_state["_current_detail_context"]=detail_context
         try:
             with st.spinner("Running object detection…"):
@@ -113,9 +135,7 @@ with image_tab:
                     with lock:return model.detect(frame,confidence)
                 detections=cache.detect(key,infer_current)
         except Exception as exc:
-            st.session_state.pop("_current_scene_cache",None)
-            st.session_state.pop("_current_detail_cache",None)
-            st.session_state.pop("_current_detail_context",None)
+            clear_current_view()
             st.error(f"Detection could not run: {exc}")
             st.info("Check model weights and selected device. For open vocabulary, the additional Ultralytics CLIP package is required.")
             st.stop()
@@ -170,6 +190,10 @@ with image_tab:
                 if submitted:
                     try:
                         q=parse_query(target_input)
+                        target_context=(detail_context,prompt_settings(q))
+                        if st.session_state.get("_current_target_context")!=target_context:
+                            clear_target_caches()
+                            st.session_state["_current_target_context"]=target_context
                         if any("\u4e00" <= ch <= "\u9fff" for ch in q.text):
                             st.caption(f"Chinese query: {q.text} → model prompt: {q.prompt}. Descriptive attributes are not independently verified.")
                         evidence=scene_targets(detections,q)
@@ -178,11 +202,10 @@ with image_tab:
                             start=perf_counter()
                             try:
                                 with st.spinner("Checking the requested target…"):
-                                    other,other_lock=load_target(prompt_settings(q),device_arg)
-                                    with other_lock:additional=other.detect(frame)
+                                    additional=current_text_prediction(frame,uploaded.getvalue(),source,prompt_settings(q),device_arg)
                                 evidence=add_text_candidates(evidence,additional,q)
                                 text_completed=True
-                                st.caption(f"Text-model check: {perf_counter()-start:.2f} s including any model initialization. Candidate confidence is not a correctness probability.")
+                                st.caption(f"Text-model check: {perf_counter()-start:.2f} s including any model initialization or cache lookup. Candidate confidence is not a correctness probability.")
                             except Exception as exc:
                                 st.warning(f"The optional text-model check could not run: {exc}. The broad scene results are still available.")
                         if deep and not extra:
@@ -193,10 +216,9 @@ with image_tab:
                             try:
                                 start=perf_counter()
                                 with st.spinner("Ordinary target search empty; checking with the deeper text model…"):
-                                    other,other_lock=load_deep_target(deep_prompt_settings(q),device_arg)
-                                    with other_lock:additional=other.detect(frame)
+                                    additional=current_text_prediction(frame,uploaded.getvalue(),source,deep_prompt_settings(q),device_arg,deep=True)
                                 evidence=add_deep_candidates(evidence,additional,q)
-                                st.caption(f"Deep text check: {len(evidence)} unconfirmed candidate(s), {perf_counter()-start:.2f} s including any initialization.")
+                                st.caption(f"Deep text check: {len(evidence)} unconfirmed candidate(s), {perf_counter()-start:.2f} s including any initialization or cache lookup.")
                             except Exception as exc:
                                 st.warning(f"The optional deep text check could not run: {exc}. The broad scene is still available.")
                         if evidence:
@@ -220,5 +242,7 @@ with image_tab:
                                 st.caption(f"Independent larger-model check: {len(detail_matches)} match(es), {perf_counter()-start:.2f} s including any initialization or cache lookup. This checks exact label aliases, not attributes. Ordinary search results remain unchanged.")
                             except Exception as exc:
                                 st.warning(f"The optional larger-model target check could not run: {exc}. Ordinary search results remain available.")
-                    except ValueError as exc:st.error(str(exc))
-                    except Exception as exc:st.error(f"Target search could not run: {exc}")
+                    except ValueError as exc:
+                        clear_target_caches();st.error(str(exc))
+                    except Exception as exc:
+                        clear_target_caches();st.error(f"Target search could not run: {exc}")

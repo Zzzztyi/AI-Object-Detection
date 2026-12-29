@@ -7,6 +7,7 @@ import cv2
 from vision_runtime import MODES,settings,Detector,BoxSmoother,annotate,high_accuracy_settings
 from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets,larger_model_targets,deep_prompt_settings,add_deep_candidates,deep_supported
 from latest_frame import LatestFrameReader
+from snapshot_cache import SnapshotCache,snapshot_key
 def parse_args():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--mode',choices=list(MODES),default='everyday')
@@ -70,6 +71,13 @@ def main():
     smooth=a.smooth;smoother=BoxSmoother();fps_window=deque(maxlen=20)
     writer=log=None;frames=0;paused=False;view=None;frame=None;dets=[];text_model=None;deep_model=None;detail_model=None;check_open=False;detail_open=False
     source_sequence=0;skipped=0;frame_age_ms=None
+    review_caches={name:SnapshotCache() for name in ("native_x","text_s","text_x")}
+    def clear_reviews():
+        for cache in review_caches.values():cache.clear()
+    def paused_predictions(slot,model,profile):
+        # Raw current pixels and frame identity: only computed for explicit paused checks.
+        key=snapshot_key(frame.tobytes(),f"Paused frame {frames} {frame.shape} {frame.dtype}",profile,profile.confidence,a.device,model)
+        return review_caches[slot].detect(key,lambda:model.detect(frame))
     check_window="AI Vision | Paused-frame target check"
     detail_window="AI Vision | Paused-frame larger-model recheck"
     def close_check():
@@ -127,6 +135,7 @@ def main():
                 if paused:dets=detector.detect(frame,confidence)
             elif key==ord('p'):
                 paused=not paused
+                clear_reviews()
                 if not paused:close_check()
             elif key==ord('d') and a.mode=='everyday':
                 if not paused:print('Pause the current frame with P before the larger-model recheck.',flush=True)
@@ -134,24 +143,24 @@ def main():
                     try:
                         start=perf_counter()
                         if detail_model is None:detail_model=Detector(high_accuracy_settings(),a.device)
-                        review=detail_model.detect(frame)
+                        review=paused_predictions("native_x",detail_model,high_accuracy_settings())
                         detail=target_overlay(annotate(frame,review,dashboard=True,mode='larger model recheck',confidence=high_accuracy_settings().confidence,paused=True),review,a.target,detail=True)
                         close_check()
                         cv2.imshow(detail_window,detail);detail_open=True
-                        print(f'Larger-model recheck: {len(review)} independent predictions in {perf_counter()-start:.2f}s; original scene and export unchanged.',flush=True)
+                        print(f'Larger-model recheck: {len(review)} independent predictions in {perf_counter()-start:.2f}s including any cache lookup; original scene and export unchanged.',flush=True)
                     except Exception as exc:print(f'Optional larger-model recheck could not run: {exc}. Broad scene remains available.',flush=True)
             elif key==ord('f') and a.target is not None:
                 if not paused:print('Pause the current frame with P before checking the target.',flush=True)
                 else:
                     try:
                         if text_model is None:text_model=Detector(prompt_settings(a.target),a.device)
-                        evidence=add_text_candidates(scene_targets(dets,a.target),text_model.detect(frame),a.target)
+                        evidence=add_text_candidates(scene_targets(dets,a.target),paused_predictions("text_s",text_model,prompt_settings(a.target)),a.target)
                         if getattr(a,'deep_search',False) and not evidence and not deep_supported(a.target):
                             print('Deep contrastive check supports selected exact object names only. Ordinary check remains available.',flush=True)
                         if getattr(a,'deep_search',False) and not evidence and deep_supported(a.target):
                             try:
                                 if deep_model is None:deep_model=Detector(deep_prompt_settings(a.target),a.device)
-                                evidence=add_deep_candidates(evidence,deep_model.detect(frame),a.target)
+                                evidence=add_deep_candidates(evidence,paused_predictions("text_x",deep_model,deep_prompt_settings(a.target)),a.target)
                                 print(f'Ordinary check empty; deep text check: {len(evidence)} unconfirmed candidate(s).',flush=True)
                             except Exception as exc:print(f'Optional deep text check could not run: {exc}. Broad scene remains available.',flush=True)
                         check=annotate(frame,display_targets(evidence))
@@ -168,6 +177,7 @@ def main():
                 if not cv2.imwrite(str(dest),view):raise RuntimeError('Cannot save capture')
                 print(f'Saved {dest}',flush=True)
     finally:
+        clear_reviews()
         if reader is not None:
             if not reader.close():print('Camera read did not stop promptly; the capture worker will release the device when the backend returns.',flush=True)
         elif capture is not None:capture.release()
