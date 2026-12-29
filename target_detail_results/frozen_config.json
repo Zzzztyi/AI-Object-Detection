@@ -1,0 +1,35 @@
+{
+  "candidate": [
+    "xonly",
+    0.45,
+    0
+  ],
+  "baseline": "existing S/.35 exact scene aliases + YOLOE prompt/.45 dedup IoU .35; candidate independent X/.45 exact aliases, not replace or augment baseline or broad scene. If integrated, optionally filter already-produced high-accuracy current-frame review only, preserving all other results. No inference on fresh before freeze.",
+  "manifest_sha256": "586fe044303c5b147a6102d1846fb535328d3dc3d112e4b53d07d950ef1d7d49",
+  "dev_manifest_sha256": "86ee4762e005cf861c5c095f1662363e0c8bb21fb9e3b0031be19cc2ddaf19fd",
+  "dev_metrics": {
+    "truth": 88,
+    "baseline": 39,
+    "x": 48,
+    "base_unmatched": 22,
+    "x_unmatched": 17,
+    "negative_hits_both": 1,
+    "new_types": 7
+  },
+  "gate": {
+    "min_references": 140,
+    "min_positive_categories": 12,
+    "min_negatives": 75,
+    "min_net_gain": 8,
+    "min_relative_gain": 0.1,
+    "min_f1_gain": 0.025,
+    "precision_proxy_drop_max": 0.0,
+    "new_negative_hits_max": 0,
+    "min_new_types": 5,
+    "max_dominant_gain_fraction": 0.5,
+    "max_per_category_net_loss": 3,
+    "significant_category_min_ref": 6,
+    "median_x_cpu_seconds_max": 2.5,
+    "manual_audit": "All changed matches and all new X unmatched boxes: no more than 2 verified wrong new X candidates, and no additional verified negative-query hits. No actual Mac performance claims. Ordinary target remains available."
+  }
+}

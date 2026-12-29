@@ -5,7 +5,7 @@ from time import perf_counter,monotonic
 import argparse,csv
 import cv2
 from vision_runtime import MODES,settings,Detector,BoxSmoother,annotate,high_accuracy_settings
-from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets
+from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets,larger_model_targets
 from latest_frame import LatestFrameReader
 def parse_args():
     p=argparse.ArgumentParser(description=__doc__)
@@ -38,7 +38,7 @@ def parse_args():
 def target_overlay(view,detections,query,*,detail=False):
     """Draw only current scene matches; never modify or persist the detection list."""
     if query is None:return view
-    matches=scene_targets(detections,query)
+    matches=larger_model_targets(detections,query) if detail else scene_targets(detections,query)
     h,w=view.shape[:2]
     for e in matches:
         x,y,X,Y=e.detection.box

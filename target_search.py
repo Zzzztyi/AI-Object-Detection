@@ -6,7 +6,7 @@ never automatically confirmed or inserted into broad scene detections.
 from __future__ import annotations
 from dataclasses import dataclass,replace
 import unicodedata
-from vision_runtime import Detection, Settings, iou
+from vision_runtime import Detection, Settings, high_accuracy_settings, iou
 
 NATIVE_THRESHOLD=.35
 TEXT_THRESHOLD=.45
@@ -65,6 +65,12 @@ def scene_targets(detections:list[Detection],query:TargetQuery,threshold=NATIVE_
     return [TargetEvidence(d,'Scene match') for d in detections if normalise(d.label) in query.aliases and d.confidence>=threshold]
 
 
+def larger_model_targets(detections:list[Detection],query:TargetQuery)->list[TargetEvidence]:
+    """Filter independent fixed-threshold review boxes by exact native aliases only."""
+    return [TargetEvidence(e.detection,'Larger-model match (unconfirmed)')
+            for e in scene_targets(detections,query,high_accuracy_settings().confidence)]
+
+
 def prompt_settings(query:TargetQuery)->Settings:
     return Settings('yoloe-26s-seg.pt',(query.prompt,),TEXT_THRESHOLD)
 
@@ -82,4 +88,5 @@ def add_text_candidates(scene:list[TargetEvidence],text_detections:list[Detectio
 
 
 def display_targets(evidence:list[TargetEvidence])->list[Detection]:
-    return [replace(e.detection,label=('Scene: ' if e.source=='Scene match' else 'Candidate: ')+e.detection.label) for e in evidence]
+    prefix={'Scene match':'Scene: ','Larger-model match (unconfirmed)':'Larger model: '}
+    return [replace(e.detection,label=prefix.get(e.source,'Candidate: ')+e.detection.label) for e in evidence]

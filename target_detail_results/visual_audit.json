@@ -1,0 +1,751 @@
+{
+  "all_37_reviewed": true,
+  "gain_count": 22,
+  "loss_count": 7,
+  "new_unmatched_count": 8,
+  "wrong_new_count": 2,
+  "ambiguous_new_count": 2,
+  "true_object_poor_localisation": 2,
+  "plausible_unmatched": 2,
+  "new_negative_hits": 0,
+  "audit_gate_pass": true,
+  "cases": [
+    {
+      "id": 1467662,
+      "query": "calculator",
+      "kind": "gain",
+      "truth": [
+        75.85644533760001,
+        583.7065430016,
+        201.3851928576,
+        671.2846680064
+      ],
+      "box": [
+        76.75953674316406,
+        587.06494140625,
+        198.6368408203125,
+        667.2828979492188
+      ],
+      "score": 0.7531788945198059,
+      "audit_idx": 0,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1476901,
+      "query": "calculator",
+      "kind": "gain",
+      "truth": [
+        488.026855424,
+        86.8708495872,
+        634.9916992512,
+        148.2673949952
+      ],
+      "box": [
+        489.8231506347656,
+        89.63825988769531,
+        631.5692138671875,
+        143.1717071533203
+      ],
+      "score": 0.7794430255889893,
+      "audit_idx": 1,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1949316,
+      "query": "globe",
+      "kind": "gain",
+      "truth": [
+        459.65893554999997,
+        209.66931153750002,
+        480.43261720000004,
+        245.9574585
+      ],
+      "box": [
+        460.256103515625,
+        210.32424926757812,
+        479.5361633300781,
+        244.6852264404297
+      ],
+      "score": 0.8339692950248718,
+      "audit_idx": 2,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1970504,
+      "query": "globe",
+      "kind": "gain",
+      "truth": [
+        703.1182861312,
+        562.6267090141,
+        837.8361816064,
+        683
+      ],
+      "box": [
+        703.2606201171875,
+        562.5525512695312,
+        837.4349365234375,
+        681.6209106445312
+      ],
+      "score": 0.5620492696762085,
+      "audit_idx": 3,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1978000,
+      "query": "globe",
+      "kind": "gain",
+      "truth": [
+        532.5836181402,
+        171.77484128609998,
+        617.0603027390999,
+        261.8996582397
+      ],
+      "box": [
+        533.7059326171875,
+        173.3043670654297,
+        615.9107055664062,
+        260.5521545410156
+      ],
+      "score": 0.7085106372833252,
+      "audit_idx": 4,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1467801,
+      "query": "headphones",
+      "kind": "gain",
+      "truth": [
+        110.2218628,
+        208.817688004,
+        235.1279907,
+        285.414062516
+      ],
+      "box": [
+        111.72046661376953,
+        208.79147338867188,
+        234.5673065185547,
+        283.9100341796875
+      ],
+      "score": 0.5496588349342346,
+      "audit_idx": 5,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1479562,
+      "query": "headphones",
+      "kind": "gain",
+      "truth": [
+        55.61901855,
+        0,
+        141.06121825,
+        208.08673095999998
+      ],
+      "box": [
+        65.89141082763672,
+        0.2326488494873047,
+        140.32907104492188,
+        207.37548828125
+      ],
+      "score": 0.8325431942939758,
+      "audit_idx": 6,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1971010,
+      "query": "headphones",
+      "kind": "gain",
+      "truth": [
+        76.17449949649999,
+        423.7604980257,
+        144.562133809,
+        463.44226076940004
+      ],
+      "box": [
+        79.28666687011719,
+        424.8572998046875,
+        162.21522521972656,
+        462.7148132324219
+      ],
+      "score": 0.6146408915519714,
+      "audit_idx": 7,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1464735,
+      "query": "mobile phone",
+      "kind": "new_unmatched",
+      "truth": null,
+      "box": [
+        1719.4189453125,
+        1620.0650634765625,
+        1953.9649658203125,
+        1955.9158935546875
+      ],
+      "score": 0.8621708750724792,
+      "audit_idx": 8,
+      "audit": "wrong",
+      "note": "Phone graphic on small lighter-like object, not a physical phone."
+    },
+    {
+      "id": 1464888,
+      "query": "pen or pencil",
+      "kind": "loss",
+      "truth": [
+        99.36547851600001,
+        491.80920411700004,
+        179.4918212352,
+        885.6711425975
+      ],
+      "box": [
+        102.66581726074219,
+        386.57122802734375,
+        183.04725646972656,
+        871.1937255859375
+      ],
+      "score": 0.5101821422576904,
+      "audit_idx": 9,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1492960,
+      "query": "pen or pencil",
+      "kind": "gain",
+      "truth": [
+        756.9135741952,
+        697.997070336,
+        865.633422848,
+        719.7410888448001
+      ],
+      "box": [
+        756.4840698242188,
+        697.9915771484375,
+        871.4934692382812,
+        718.3900146484375
+      ],
+      "score": 0.6953943967819214,
+      "audit_idx": 10,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1498032,
+      "query": "pen or pencil",
+      "kind": "gain",
+      "truth": [
+        709.5826415616,
+        295.3063964928,
+        944.2899170304,
+        346.02209472
+      ],
+      "box": [
+        711.9490966796875,
+        281.05010986328125,
+        1019.8475341796875,
+        344.70721435546875
+      ],
+      "score": 0.602624237537384,
+      "audit_idx": 11,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1498032,
+      "query": "pen or pencil",
+      "kind": "gain",
+      "truth": [
+        738.9653320704,
+        344.9582519808,
+        968.7202148352,
+        403.748413056
+      ],
+      "box": [
+        747.9733276367188,
+        343.79388427734375,
+        966.9656982421875,
+        393.0771484375
+      ],
+      "score": 0.5041757822036743,
+      "audit_idx": 12,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1498032,
+      "query": "pen or pencil",
+      "kind": "loss",
+      "truth": [
+        935.6085204992,
+        349.0126953216,
+        1024,
+        378.06994629120004
+      ],
+      "box": [
+        947.83154296875,
+        350.4378356933594,
+        1023.7229614257812,
+        379.8855895996094
+      ],
+      "score": 0.3977709412574768,
+      "audit_idx": 13,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1498757,
+      "query": "pen or pencil",
+      "kind": "gain",
+      "truth": [
+        319.4876709,
+        253.21948241249999,
+        373.3336792,
+        280.3561401375
+      ],
+      "box": [
+        319.7664794921875,
+        254.35667419433594,
+        371.7667236328125,
+        277.4588623046875
+      ],
+      "score": 0.6223405599594116,
+      "audit_idx": 14,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1956772,
+      "query": "pen or pencil",
+      "kind": "gain",
+      "truth": [
+        158.73986816,
+        683.4874267392,
+        870.7170410496,
+        721.7135010048
+      ],
+      "box": [
+        162.7886505126953,
+        685.0460205078125,
+        852.9788818359375,
+        722.4998779296875
+      ],
+      "score": 0.637870728969574,
+      "audit_idx": 15,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1956772,
+      "query": "pen or pencil",
+      "kind": "gain",
+      "truth": [
+        208.2631835648,
+        157.3311157248,
+        901.2148436992,
+        212.9220581376
+      ],
+      "box": [
+        213.7712860107422,
+        160.82113647460938,
+        792.4137573242188,
+        203.5447235107422
+      ],
+      "score": 0.4632839262485504,
+      "audit_idx": 16,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1956772,
+      "query": "pen or pencil",
+      "kind": "new_unmatched",
+      "truth": null,
+      "box": [
+        263.32861328125,
+        267.77105712890625,
+        799.55517578125,
+        314.3082580566406
+      ],
+      "score": 0.8026626706123352,
+      "audit_idx": 17,
+      "audit": "plausible_unmatched",
+      "note": "Actual pen in pencil case; no matched reference."
+    },
+    {
+      "id": 1966526,
+      "query": "pen or pencil",
+      "kind": "gain",
+      "truth": [
+        879.6721190912,
+        365.87359618,
+        924.90930176,
+        414.80358889250004
+      ],
+      "box": [
+        881.271484375,
+        365.55523681640625,
+        924.2371215820312,
+        410.7106018066406
+      ],
+      "score": 0.8388950824737549,
+      "audit_idx": 18,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1966526,
+      "query": "pen or pencil",
+      "kind": "new_unmatched",
+      "truth": null,
+      "box": [
+        676.2951049804688,
+        28.17884063720703,
+        722.3986206054688,
+        37.94129943847656
+      ],
+      "score": 0.4540083110332489,
+      "audit_idx": 19,
+      "audit": "ambiguous",
+      "note": "Tiny pale linear object on background cannot be verified."
+    },
+    {
+      "id": 1975325,
+      "query": "pencil case",
+      "kind": "loss",
+      "truth": [
+        276.5125714944,
+        225.0810890496,
+        513.9983906816,
+        286.7943412992
+      ],
+      "box": [
+        282.044677734375,
+        232.6991729736328,
+        481.68731689453125,
+        284.79156494140625
+      ],
+      "score": 0.5937921404838562,
+      "audit_idx": 20,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1483866,
+      "query": "remote control",
+      "kind": "gain",
+      "truth": [
+        416.1674804224,
+        486.77807615999996,
+        490.2100830208,
+        508.1992187136
+      ],
+      "box": [
+        416.661376953125,
+        486.08282470703125,
+        488.414306640625,
+        507.55078125
+      ],
+      "score": 0.6267476677894592,
+      "audit_idx": 21,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1491247,
+      "query": "remote control",
+      "kind": "gain",
+      "truth": [
+        767.2364502016,
+        533.340576204,
+        817.8588867584,
+        573.4615478472
+      ],
+      "box": [
+        766.221923828125,
+        533.2264404296875,
+        816.8663330078125,
+        574.5739135742188
+      ],
+      "score": 0.5807275772094727,
+      "audit_idx": 22,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1943154,
+      "query": "remote control",
+      "kind": "gain",
+      "truth": [
+        429.2844237824,
+        649.8455810304,
+        518.3114013696,
+        710.5555419648
+      ],
+      "box": [
+        431.6077575683594,
+        650.8634033203125,
+        517.5814208984375,
+        706.8768310546875
+      ],
+      "score": 0.9005010724067688,
+      "audit_idx": 23,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1943154,
+      "query": "remote control",
+      "kind": "gain",
+      "truth": [
+        464.0371093504,
+        650.060058624,
+        544.0541991936,
+        701.33105472
+      ],
+      "box": [
+        467.95489501953125,
+        650.4642333984375,
+        542.6394653320312,
+        697.0345458984375
+      ],
+      "score": 0.8086286187171936,
+      "audit_idx": 24,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1943154,
+      "query": "remote control",
+      "kind": "new_unmatched",
+      "truth": null,
+      "box": [
+        92.95347595214844,
+        516.1900634765625,
+        177.58506774902344,
+        532.5712890625
+      ],
+      "score": 0.6704306602478027,
+      "audit_idx": 25,
+      "audit": "plausible_unmatched",
+      "note": "Remote-shaped buttoned object on speaker top; likely unannotated remote."
+    },
+    {
+      "id": 1969724,
+      "query": "remote control",
+      "kind": "gain",
+      "truth": [
+        606.9615478784,
+        268.7838134784,
+        637.66345216,
+        306.55529786880004
+      ],
+      "box": [
+        609.193359375,
+        269.31414794921875,
+        637.0607299804688,
+        305.7294616699219
+      ],
+      "score": 0.8472275137901306,
+      "audit_idx": 26,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1974578,
+      "query": "remote control",
+      "kind": "new_unmatched",
+      "truth": null,
+      "box": [
+        733.6541137695312,
+        255.46913146972656,
+        833.9461059570312,
+        303.6028747558594
+      ],
+      "score": 0.46319031715393066,
+      "audit_idx": 27,
+      "audit": "poor_localisation",
+      "note": "Partially occluded remote; excluded from valid refs; prediction only covers part."
+    },
+    {
+      "id": 1953430,
+      "query": "tablet",
+      "kind": "new_unmatched",
+      "truth": null,
+      "box": [
+        219.80941772460938,
+        250.05679321289062,
+        308.47796630859375,
+        316.1400451660156
+      ],
+      "score": 0.8045794367790222,
+      "audit_idx": 28,
+      "audit": "ambiguous",
+      "note": "Small display leaning on desk; tablet vs monitor cannot be verified."
+    },
+    {
+      "id": 1977464,
+      "query": "tablet",
+      "kind": "loss",
+      "truth": [
+        312.97943115,
+        195.13494873749997,
+        387.1369629,
+        245.54089353749998
+      ],
+      "box": [
+        314.6245422363281,
+        195.9768524169922,
+        385.69189453125,
+        244.95809936523438
+      ],
+      "score": 0.45443597435951233,
+      "audit_idx": 29,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1957835,
+      "query": "toothbrush",
+      "kind": "gain",
+      "truth": [
+        198.600463872,
+        144.80468748680002,
+        364.9914550272,
+        680.9536132946
+      ],
+      "box": [
+        204.2931671142578,
+        164.4138641357422,
+        361.9308166503906,
+        681.2607421875
+      ],
+      "score": 0.9567583799362183,
+      "audit_idx": 30,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1957835,
+      "query": "toothbrush",
+      "kind": "new_unmatched",
+      "truth": null,
+      "box": [
+        237.52432250976562,
+        150.16990661621094,
+        326.00531005859375,
+        353.2098693847656
+      ],
+      "score": 0.6072028875350952,
+      "audit_idx": 31,
+      "audit": "wrong",
+      "note": "Duplicate localized only to bristles of a toothbrush already matched by candidate."
+    },
+    {
+      "id": 1967053,
+      "query": "toothbrush",
+      "kind": "loss",
+      "truth": [
+        203.6997069824,
+        246.8854369919,
+        225.870239232,
+        341.7098388413
+      ],
+      "box": [
+        204.23867797851562,
+        246.35679626464844,
+        229.56582641601562,
+        337.45147705078125
+      ],
+      "score": 0.36155736446380615,
+      "audit_idx": 32,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1967053,
+      "query": "toothbrush",
+      "kind": "loss",
+      "truth": [
+        161.2242432,
+        217.2410888886,
+        202.0264892416,
+        313.2646484542
+      ],
+      "box": [
+        167.7145538330078,
+        218.06216430664062,
+        205.5409698486328,
+        351.3213806152344
+      ],
+      "score": 0.4083145260810852,
+      "audit_idx": 33,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1967053,
+      "query": "toothbrush",
+      "kind": "new_unmatched",
+      "truth": null,
+      "box": [
+        204.206787109375,
+        247.1297149658203,
+        250.5983428955078,
+        391.16845703125
+      ],
+      "score": 0.5708573460578918,
+      "audit_idx": 34,
+      "audit": "poor_localisation",
+      "note": "Actual small toothbrush with poorly localized box including other objects."
+    },
+    {
+      "id": 1467567,
+      "query": "wristwatch",
+      "kind": "gain",
+      "truth": [
+        276.152587875,
+        388.89624025,
+        306.119995125,
+        415.48706055
+      ],
+      "box": [
+        276.0152282714844,
+        390.37567138671875,
+        304.6976013183594,
+        414.5596008300781
+      ],
+      "score": 0.8362137079238892,
+      "audit_idx": 35,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    },
+    {
+      "id": 1493817,
+      "query": "wristwatch",
+      "kind": "loss",
+      "truth": [
+        601.95413248,
+        41.8541615616,
+        634.6328173568,
+        69.9578305536
+      ],
+      "box": [
+        605.8580932617188,
+        41.07121658325195,
+        632.2999267578125,
+        60.4556770324707
+      ],
+      "score": 0.4928162693977356,
+      "audit_idx": 36,
+      "audit": "valid_changed_reference",
+      "note": "Visible target class consistent with source reference; remains counted under frozen IoU rule."
+    }
+  ]
+}

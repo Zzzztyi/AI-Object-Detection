@@ -1,6 +1,6 @@
 import unittest
 from vision_runtime import Detection
-from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets
+from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets,larger_model_targets
 
 class TargetSearchTests(unittest.TestCase):
     def test_known_aliases(self):
@@ -24,6 +24,15 @@ class TargetSearchTests(unittest.TestCase):
         q=parse_query('a small red stapler')
         self.assertEqual(scene_targets([Detection('stapler',.9,(1,1,20,20))],q),[])
         profile=prompt_settings(q);self.assertEqual(profile.names,('a small red stapler',));self.assertEqual(profile.confidence,.45)
+    def test_larger_model_check_exact_aliases_and_fixed_threshold(self):
+        q=parse_query('phone')
+        review=[Detection('cell phone',.7,(1,2,30,40)),Detection('mobile phone',.44,(40,40,60,60)),Detection('book',.99,(70,70,90,90))]
+        result=larger_model_targets(review,q)
+        self.assertEqual(len(review),3)
+        self.assertEqual(result[0].detection,review[0])
+        self.assertEqual(result[0].source,'Larger-model match (unconfirmed)')
+        self.assertEqual(display_targets(result)[0].label,'Larger model: cell phone')
+        self.assertEqual(larger_model_targets(review,parse_query('black phone')),[])
     def test_no_target_is_valid_empty_result(self):
         q=parse_query('eyeglasses');self.assertEqual(add_text_candidates([],[],q),[])
 if __name__=='__main__':unittest.main()

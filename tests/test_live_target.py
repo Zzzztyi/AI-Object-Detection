@@ -21,6 +21,15 @@ class LiveTargetTests(unittest.TestCase):
         # Empty current frame must not keep the previous box; only the status line remains.
         empty=webcam_live.target_overlay(base.copy(),[],q)
         self.assertFalse(np.any(empty[18:70,12:60]))
+    def test_higher_detail_overlay_uses_fixed_threshold_and_exact_aliases(self):
+        q=parse_query('手机');base=np.zeros((100,120,3),np.uint8)
+        low=Detection('cell phone',.44,(15,20,55,65))
+        high=Detection('cell phone',.45,(15,20,55,65))
+        region=(slice(18,70),slice(12,60))
+        self.assertFalse(np.any(webcam_live.target_overlay(base.copy(),[low],q,detail=True)[region]))
+        self.assertTrue(np.any(webcam_live.target_overlay(base.copy(),[high],q,detail=True)[region]))
+        self.assertFalse(np.any(webcam_live.target_overlay(base.copy(),[high],parse_query('black phone'),detail=True)[region]))
+
     def test_paused_check_only_and_close_on_resume(self):
         frame=np.zeros((120,160,3),np.uint8);target=parse_query('mobile phone');native=Detection('cell phone',.8,(10,15,50,60));extra=Detection('mobile phone',.6,(90,10,125,45))
         args=SimpleNamespace(mode='everyday',objects=None,confidence=.35,source='video.mp4',device='cpu',smooth=False,latest_frame=False,headless=False,output=None,csv=None,max_frames=0,capture_dir=Path('runs/captures'),target=target)
