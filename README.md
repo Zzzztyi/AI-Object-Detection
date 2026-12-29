@@ -117,6 +117,21 @@ python webcam_live.py --source input.mp4 --headless --output annotated.mp4 --csv
 
 CSV frame numbers count analyzed frames. Smoothing matches only same-label, high-overlap boxes and never retains boxes missing from the current frame.
 
+
+### Measure performance on your own computer
+
+A headless benchmark can produce a shareable performance report **without saving images or detections**. For example, with a Mac camera and Apple GPU:
+
+```bash
+python webcam_live.py --source 0 --device mps --headless --max-frames 120 --benchmark-warmup 5 --benchmark-json runs/mac_vision.json
+```
+
+If MPS is unavailable, use `--device cpu`. To measure latest-frame mode, repeat under the same conditions with `--latest-frame` and a different JSON path. The report refuses to overwrite an existing file and cannot be combined with video/CSV export or target-review controls. The `runs/` directory is ignored by Git.
+
+The report separates analyzed-frame wall-clock FPS (including frame reading and annotation) from detector/smoothing processing throughput, reports mean/P50/P95/max processing times, and provides all-frame and warm-frame summaries. Latest-frame mode also reports skipped delivered frames and backend-read-completion to inference-result age, **not** physical sensor-to-screen latency. Device is the detector backend's reported device; the report includes software versions and image dimensions without camera identifiers or source paths.
+
+The reporting path was exercised with real pretrained inference on a six-frame recorded file (six analyzed, one excluded from the warm summary), and with paced OpenCV file delivery simulating a camera (three analyzed, three skipped, release confirmed). Standard recorded-video CSV output remained byte-identical. These are functionality checks; actual Mac camera measurements must come from a run on that Mac.
+
 ## Evaluation evidence
 
 Each recognition comparison below uses its own frozen, audited holdout; the numbers are **one-to-one same-target source-box matches at IoU ≥ 0.50**, not pooled accuracy or official mAP. Source annotation coverage, sample selection and uncertainty are documented in the linked reports.
@@ -140,7 +155,7 @@ Run the automated software checks:
 python -m unittest discover -s tests -v
 ```
 
-The latest software release passed 51 automated tests of exact-name search, scene preservation, caching and capture behavior, in addition to actual dashboard and recorded-video replay integration checks. Physical Mac-camera acceptance remains a separate step.
+The latest software release passed 57 automated tests of exact-name search, scene preservation, caching and capture behavior, in addition to actual dashboard and recorded-video replay integration checks. Physical Mac-camera acceptance remains a separate step.
 
 ## Project layout
 
@@ -150,7 +165,7 @@ The latest software release passed 51 automated tests of exact-name search, scen
 | `webcam_live.py` | Live/recorded-video runtime, overlays and exports |
 | `vision_runtime.py` | Common detector profiles, boxes, annotation and smoothing |
 | `target_search.py`, `target_translation.py` | Exact aliases, text prompts, conservative candidate fusion and bounded bilingual input |
-| `latest_frame.py`, `snapshot_cache.py` | Camera freshness and current-image reuse |
+| `latest_frame.py`, `snapshot_cache.py`, `live_metrics.py` | Camera freshness, current-image reuse and opt-in performance measurements |
 | `tests/`, `benchmark_*.py`, `*_results/` | Software tests and reproducible evaluation evidence |
 
 ## Other detection modes

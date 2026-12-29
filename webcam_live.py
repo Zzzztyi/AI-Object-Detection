@@ -8,6 +8,7 @@ from vision_runtime import MODES,settings,Detector,BoxSmoother,annotate,high_acc
 from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets,larger_model_targets,deep_prompt_settings,add_deep_candidates,deep_supported
 from latest_frame import LatestFrameReader
 from snapshot_cache import SnapshotCache,snapshot_key
+from live_metrics import LiveMetrics,write_metrics
 def parse_args():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--mode',choices=list(MODES),default='everyday')
@@ -23,6 +24,8 @@ def parse_args():
     p.add_argument('--output',type=Path,help='Write annotated MP4 video')
     p.add_argument('--csv',type=Path,help='Write per-frame detections')
     p.add_argument('--max-frames',type=int,default=0)
+    p.add_argument('--benchmark-json',type=Path,help='Save a headless performance-only JSON report (no image/video export; refuses overwrite)')
+    p.add_argument('--benchmark-warmup',type=int,default=5,help='Initial analyzed frames excluded from warm summary (default 5, benchmark only)')
     p.add_argument('--capture-dir',type=Path,default=Path('runs/captures'))
     a=p.parse_args()
     if a.confidence is not None and not .05<=a.confidence<=.95:p.error('confidence must be .05-.95')
@@ -32,6 +35,14 @@ def parse_args():
     if a.latest_frame and not a.source.isdigit():p.error('--latest-frame requires a camera index; video files keep every frame')
     if a.latest_frame and a.output:p.error('--latest-frame cannot write constant-rate video because it may skip frames')
     if a.deep_search and a.find is None:p.error('--deep-search requires --find')
+    if a.benchmark_warmup<0:p.error('--benchmark-warmup must be nonnegative')
+    if a.benchmark_json is None and a.benchmark_warmup!=5:p.error('--benchmark-warmup requires --benchmark-json')
+    if a.benchmark_json is not None:
+        if not a.headless:p.error('--benchmark-json requires --headless')
+        if a.output or a.csv or a.find is not None:p.error('--benchmark-json does not combine with --output, --csv or --find')
+        if a.benchmark_json.suffix.lower()!='.json':p.error('--benchmark-json must end in .json')
+        if a.benchmark_json.exists():p.error('--benchmark-json refuses to overwrite an existing file')
+        if a.max_frames and a.max_frames<=a.benchmark_warmup:p.error('--max-frames must exceed --benchmark-warmup for a benchmark')
     if a.find is not None:
         if a.mode!='everyday':p.error('--find requires Everyday mode')
         try:a.target=parse_query(a.find)
@@ -59,6 +70,8 @@ def main():
     a=parse_args();profile=settings(a.mode,a.objects)
     confidence=profile.confidence if a.confidence is None else a.confidence
     detector=Detector(profile,a.device)
+    benchmark_path=getattr(a,'benchmark_json',None)
+    metrics=LiveMetrics(getattr(a,'benchmark_warmup',5)) if benchmark_path is not None else None
     reader=None;capture=None
     if a.latest_frame:
         reader=LatestFrameReader(lambda:cv2.VideoCapture(int(a.source)))
@@ -97,6 +110,7 @@ def main():
             csv_writer.writerow(['Frame','Object','Confidence','XMin','YMin','XMax','YMax'])
         while True:
             if not paused:
+                sample_start=perf_counter() if metrics is not None else None
                 if reader is not None:
                     newest=reader.read(source_sequence)
                     if newest is None:break
@@ -108,11 +122,14 @@ def main():
                 t=perf_counter()
                 dets=detector.detect(frame,confidence)
                 if smooth:dets=smoother.update(dets)
-                fps_window.append(perf_counter()-t)
+                processing_seconds=perf_counter()-t
+                fps_window.append(processing_seconds)
                 fps=len(fps_window)/max(sum(fps_window),1e-9)
                 if reader is not None:frame_age_ms=1000*(monotonic()-newest.received_at)
                 view=target_overlay(annotate(frame,dets,dashboard=True,mode=a.mode,confidence=confidence,fps=fps,smooth=smooth,frame_age_ms=frame_age_ms,skipped=skipped if reader is not None else None),dets,a.target)
                 frames+=1
+                if metrics is not None:
+                    metrics.record(sample_start,perf_counter(),processing_seconds,frame_age_ms,frame.shape[1],frame.shape[0])
                 if a.output:
                     if writer is None:
                         a.output.parent.mkdir(parents=True,exist_ok=True)
@@ -185,6 +202,20 @@ def main():
         if log is not None:log.close()
         if not a.headless:close_check();cv2.destroyAllWindows()
     if frames==0:raise RuntimeError('No video frames were read')
+    if metrics is not None:
+        backend=getattr(getattr(detector.model,'predictor',None),'device',None)
+        backend=str(backend) if backend is not None else None
+        if backend is not None and backend.split(':',1)[0] not in ('cpu','mps','cuda','xpu'):backend=None
+        report=metrics.report(source_kind='camera' if a.source.isdigit() else 'recorded_video',
+            latest_frame=reader is not None,skipped=skipped,model_weight=profile.weight,
+            requested_device=a.device,resolved_device=backend,confidence=confidence,
+            smoothing=smooth,max_frames=a.max_frames)
+        write_metrics(benchmark_path,report)
+        warm=report['warm_frames']
+        if warm['count'] and warm['analyzed_fps_wall'] is not None and warm['processing_fps'] is not None:
+            print(f"Benchmark report saved: {benchmark_path}; {warm['count']} warm analyzed frames, wall throughput {warm['analyzed_fps_wall']} FPS, processing throughput {warm['processing_fps']} FPS.",flush=True)
+        else:
+            print(f"Benchmark report saved: {benchmark_path}; no usable warm summary. See all-frame metrics.",flush=True)
     print(f'Processed {frames} frames',flush=True)
     if reader is not None:print(f'Latest-frame mode skipped {skipped} delivered frames before processing; CSV frame numbers count processed frames.',flush=True)
 if __name__=='__main__':main()
