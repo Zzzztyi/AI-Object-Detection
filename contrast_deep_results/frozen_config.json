@@ -1,0 +1,180 @@
+{
+  "candidate": "If ordinary S exact scene aliases + YOLOE-S full phrase yields no target results, on explicitly enabled deep search for a supported canonical object query only, call X text with [target]+fixed related confusers, fixed confidence .40, return exact target-label predictions only as unconfirmed candidates. Preserve all existing ordinary results and independent native X. No phrase broadening or visual identity claims. One competition pass, not dual pass; direct and agreement development totals were identical.",
+  "checkpoint_sha256": "d08d390a08f98195f7c87807839fe4ff93a5491645fef1bc3bf0700efafdd639",
+  "competition": {
+    "threshold": 0.4,
+    "agree_iou": 0.5,
+    "competitors": {
+      "calculator": [
+        "mobile phone",
+        "remote control",
+        "telephone",
+        "computer keyboard"
+      ],
+      "computer mouse": [
+        "remote control",
+        "mobile phone",
+        "computer trackpad",
+        "small electronic device"
+      ],
+      "eraser": [
+        "bar of soap",
+        "mobile phone",
+        "pencil sharpener",
+        "small rectangular box"
+      ],
+      "eyeglasses": [
+        "headphones",
+        "wristwatch",
+        "bracelet",
+        "drinking glass"
+      ],
+      "globe": [
+        "sports ball",
+        "basketball",
+        "spherical ornament",
+        "fruit"
+      ],
+      "hair comb": [
+        "hairbrush",
+        "toothbrush",
+        "pen or pencil",
+        "hair clip"
+      ],
+      "headphones": [
+        "earmuffs",
+        "eyeglasses",
+        "computer mouse",
+        "speaker"
+      ],
+      "key": [
+        "metal hook",
+        "scissors",
+        "screwdriver",
+        "padlock",
+        "metal clip"
+      ],
+      "mobile phone": [
+        "remote control",
+        "calculator",
+        "tablet",
+        "book",
+        "telephone"
+      ],
+      "pen or pencil": [
+        "toothbrush",
+        "screwdriver",
+        "hair comb",
+        "scissors"
+      ],
+      "pencil case": [
+        "eyeglasses case",
+        "wallet",
+        "handbag",
+        "book"
+      ],
+      "remote control": [
+        "mobile phone",
+        "calculator",
+        "telephone",
+        "computer mouse"
+      ],
+      "stapler": [
+        "tape dispenser",
+        "scissors",
+        "mobile phone",
+        "hole punch"
+      ],
+      "tablet": [
+        "laptop",
+        "computer monitor",
+        "mobile phone",
+        "book",
+        "digital photo frame"
+      ],
+      "toothbrush": [
+        "pen or pencil",
+        "hair comb",
+        "electric razor",
+        "paintbrush"
+      ],
+      "wristwatch": [
+        "bracelet",
+        "ring",
+        "wall clock",
+        "computer mouse"
+      ]
+    },
+    "policies": [
+      "contrast_only",
+      "contrast_agrees_with_single"
+    ],
+    "reference": "All three cohorts previously used for candidate analysis, development only."
+  },
+  "competition_config_sha256": "c923f5a11f947789d1d7dac01d513f63e0673dd6aba75a9158af1f07edfd1661",
+  "development_counts": {
+    "truth": 441,
+    "negative": 282,
+    "match": 238,
+    "unmatched": 87,
+    "negative_hit": 4,
+    "baseline_match": 184,
+    "baseline_unmatched": 73,
+    "baseline_negative_hit": 4,
+    "gain": 54,
+    "lost": 0,
+    "beyond_both": 20
+  },
+  "development_metrics": {
+    "precision_proxy": 0.7323076923076923,
+    "recall": 0.5396825396825397,
+    "f1_proxy": 0.6214099216710182,
+    "gain_types": 13,
+    "beyond_types": 12
+  },
+  "source_provenance": "Official local Objects365 validation archives v2 patch22,23,29,30,31,42 and v1 patch1,2,3,7,9,15, previously used in unrelated work and development. Select entirely unseen source IDs, SHA-256, known dHashes; verify photo-disjoint from all three development cohorts. No claim archive/pretraining novelty. Official archive host explicitly blocked, no retries. Hard negatives balanced by plausible distractor class, source-only selection before any inference.",
+  "gate": {
+    "min_reference_boxes": 140,
+    "min_positive_classes": 12,
+    "min_verified_negative_queries": 75,
+    "min_key_absent_controls": 5,
+    "min_net_gain": 10,
+    "min_relative_gain": 0.12,
+    "max_lost_matches": 0,
+    "min_precision_proxy_delta": -0.01,
+    "min_f1_gain": 0.035,
+    "max_new_negative_hits": 0,
+    "new_beyond_current_both_min": 5,
+    "new_beyond_current_both_types_min": 3,
+    "min_gain_types": 5,
+    "max_single_type_gain_fraction": 0.5,
+    "max_warm_x_median_sec": 2.5,
+    "max_new_clear_wrong_boxes": 3,
+    "min_visually_correct_extra_predictions_fraction": 0.7,
+    "visual_audit": "Review every additional X target prediction; unclear/poor-localization not counted clear; no source-negative extra hit. No posthoc threshold tuning, no waiver."
+  },
+  "manifest_sha256": "6762dcf098cbc41d161fb5c7719204e46aaac93e5e9a1a6766b25c0086321756",
+  "policy_sha256": "6bc5bd89b44cba6d54aba15c918a39ebd6c9463471ac3d372864fdd6675b53cd",
+  "source_extension_plan_sha256": "cf9d5902d66466b7e9bb17149a874fa731031cb47375f947941bf6fd3f3b5346",
+  "sample_counts": {
+    "photos": 217,
+    "references": 157,
+    "positive_classes": 12,
+    "negative_queries": 85,
+    "key_absent_controls": 9,
+    "ref_distribution": {
+      "calculator": 5,
+      "computer mouse": 19,
+      "eyeglasses": 12,
+      "globe": 11,
+      "headphones": 13,
+      "mobile phone": 11,
+      "pen or pencil": 14,
+      "remote control": 20,
+      "stapler": 8,
+      "tablet": 11,
+      "toothbrush": 23,
+      "wristwatch": 10
+    }
+  }
+}

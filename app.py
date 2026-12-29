@@ -8,7 +8,7 @@ import pandas as pd
 import streamlit as st
 from PIL import Image,ImageOps
 from vision_runtime import MODES,settings,Detector,annotate,object_counts,high_accuracy_settings
-from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets,larger_model_targets
+from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets,larger_model_targets,deep_prompt_settings,add_deep_candidates,deep_supported
 from snapshot_cache import SnapshotCache,snapshot_key
 
 st.set_page_config(page_title="AI Vision | Object Detection",page_icon="🔍",layout="wide")
@@ -23,6 +23,11 @@ def load_high_accuracy(device):
 @st.cache_resource(max_entries=2)
 def load_target(query,device):
     return Detector(prompt_settings(query),device),threading.Lock()
+
+
+@st.cache_resource(max_entries=1)
+def load_deep_target(query,device):
+    return Detector(deep_prompt_settings(query),device),threading.Lock()
 
 
 def current_high_accuracy(frame,content,source,device):
@@ -73,7 +78,7 @@ with help_tab:
     st.caption("For a live camera only, append --latest-frame to prefer the newest frame when inference falls behind. This may skip frames; standard recorded-video mode is unchanged.")
     if mode=="everyday":
         st.caption('Press P to pause, then D for an optional more accurate full-frame recheck. Press P again to resume the fast detector.')
-        st.caption('Optional live target highlighting: append --find "手机". Press P to pause, then F for the text-prompt check or D for larger-model exact-label matches.')
+        st.caption('Optional live target highlighting: append --find "手机". Press P to pause, then F for the text-prompt check or D for larger-model exact-label matches. Add --deep-search to enable an optional deeper F check only when ordinary search is empty.')
 
 with image_tab:
     source=st.radio("Image source",["Upload an image","Camera snapshot"],horizontal=True)
@@ -157,6 +162,8 @@ with image_tab:
                 with st.form("target_search_form"):
                     target_input=st.text_input("Object to find",placeholder="mobile phone, eyeglasses, hair comb… (one at a time)")
                     extra=st.checkbox("Also check with a text-prompt detector",value=True,help="One extra model pass. Text candidates may be incorrect; the full scene counts remain unchanged.")
+                    deep=st.checkbox("Search more deeply only if ordinary target search is empty",value=False,
+                                     help="Requires the ordinary text check. Larger model compares selected exact object names with alternatives only when ordinary search is empty. Custom descriptive phrases still use ordinary search.")
                     detail=st.checkbox("Also recheck the exact object label with the larger model",value=False,
                                        help="Optional separate higher-detail check at 45%. It cannot verify descriptive attributes or guarantee correctness.")
                     submitted=st.form_submit_button("Find in current image")
@@ -164,6 +171,7 @@ with image_tab:
                     try:
                         q=parse_query(target_input)
                         evidence=scene_targets(detections,q)
+                        text_completed=False
                         if extra:
                             start=perf_counter()
                             try:
@@ -171,9 +179,24 @@ with image_tab:
                                     other,other_lock=load_target(q,device_arg)
                                     with other_lock:additional=other.detect(frame)
                                 evidence=add_text_candidates(evidence,additional,q)
+                                text_completed=True
                                 st.caption(f"Text-model check: {perf_counter()-start:.2f} s including any model initialization. Candidate confidence is not a correctness probability.")
                             except Exception as exc:
                                 st.warning(f"The optional text-model check could not run: {exc}. The broad scene results are still available.")
+                        if deep and not extra:
+                            st.info("Enable the ordinary text-prompt check to use empty-result deep search.")
+                        if deep and extra and not deep_supported(q):
+                            st.info("Deep contrastive search is available for selected exact object names, not descriptive phrases. Ordinary search is unchanged.")
+                        if deep and text_completed and not evidence and deep_supported(q):
+                            try:
+                                start=perf_counter()
+                                with st.spinner("Ordinary target search empty; checking with the deeper text model…"):
+                                    other,other_lock=load_deep_target(q,device_arg)
+                                    with other_lock:additional=other.detect(frame)
+                                evidence=add_deep_candidates(evidence,additional,q)
+                                st.caption(f"Deep text check: {len(evidence)} unconfirmed candidate(s), {perf_counter()-start:.2f} s including any initialization.")
+                            except Exception as exc:
+                                st.warning(f"The optional deep text check could not run: {exc}. The broad scene is still available.")
                         if evidence:
                             st.image(annotate(frame,display_targets(evidence)),channels="BGR",caption=f"Target search: {q.prompt}",width="stretch")
                             st.dataframe(pd.DataFrame([{"Object":e.detection.label,"Evidence":e.source,"Model score":round(e.detection.confidence,3)} for e in evidence]),hide_index=True)

@@ -10,6 +10,27 @@ from vision_runtime import Detection, Settings, high_accuracy_settings, iou
 
 NATIVE_THRESHOLD=.35
 TEXT_THRESHOLD=.45
+DEEP_TEXT_THRESHOLD=.40
+# Fixed visually related alternatives; only the exact requested target can be returned.
+_DEEP_COMPETITORS={'calculator': ('mobile phone', 'remote control', 'telephone', 'computer keyboard'),
+ 'computer mouse': ('remote control',
+                    'mobile phone',
+                    'computer trackpad',
+                    'small electronic device'),
+ 'eraser': ('bar of soap', 'mobile phone', 'pencil sharpener', 'small rectangular box'),
+ 'eyeglasses': ('headphones', 'wristwatch', 'bracelet', 'drinking glass'),
+ 'globe': ('sports ball', 'basketball', 'spherical ornament', 'fruit'),
+ 'hair comb': ('hairbrush', 'toothbrush', 'pen or pencil', 'hair clip'),
+ 'headphones': ('earmuffs', 'eyeglasses', 'computer mouse', 'speaker'),
+ 'key': ('metal hook', 'scissors', 'screwdriver', 'padlock', 'metal clip'),
+ 'mobile phone': ('remote control', 'calculator', 'tablet', 'book', 'telephone'),
+ 'pen or pencil': ('toothbrush', 'screwdriver', 'hair comb', 'scissors'),
+ 'pencil case': ('eyeglasses case', 'wallet', 'handbag', 'book'),
+ 'remote control': ('mobile phone', 'calculator', 'telephone', 'computer mouse'),
+ 'stapler': ('tape dispenser', 'scissors', 'mobile phone', 'hole punch'),
+ 'tablet': ('laptop', 'computer monitor', 'mobile phone', 'book', 'digital photo frame'),
+ 'toothbrush': ('pen or pencil', 'hair comb', 'electric razor', 'paintbrush'),
+ 'wristwatch': ('bracelet', 'ring', 'wall clock', 'computer mouse')}
 DEDUP_IOU=.35
 
 # Explicit label equivalence only. A narrower attribute phrase is not silently
@@ -25,6 +46,12 @@ _ALIASES=(
     ('wristwatch',('watch','wristwatch','手表')),
     ('hair comb',('comb','hair comb','梳子')),
     ('eraser',('eraser','橡皮','橡皮擦')),
+    ('calculator',('calculator','计算器')),
+    ('globe',('globe','地球仪')),
+    ('key',('key','钥匙')),
+    ('stapler',('stapler','订书机')),
+    ('tablet',('tablet','平板电脑')),
+    ('pencil case',('pencil case','笔袋','文具盒')),
     ('book',('book','书','书本')),
     ('keyboard',('keyboard','computer keyboard','键盘')),
     ('cup',('cup','coffee cup','杯子')),
@@ -75,6 +102,23 @@ def prompt_settings(query:TargetQuery)->Settings:
     return Settings('yoloe-26s-seg.pt',(query.prompt,),TEXT_THRESHOLD)
 
 
+def deep_supported(query:TargetQuery)->bool:
+    return query.prompt in _DEEP_COMPETITORS
+
+
+def deep_prompt_settings(query:TargetQuery)->Settings:
+    """Fixed target-versus-confuser prompts for an optional empty-result check."""
+    if not deep_supported(query):raise ValueError('Deep contrastive search supports selected exact everyday object names only.')
+    return Settings('yoloe-26x-seg.pt',(query.prompt,*_DEEP_COMPETITORS[query.prompt]),DEEP_TEXT_THRESHOLD)
+
+
+def add_deep_candidates(ordinary:list[TargetEvidence],text_detections:list[Detection],query:TargetQuery)->list[TargetEvidence]:
+    """Do not modify or supplement any nonempty ordinary result."""
+    if ordinary or not deep_supported(query):return list(ordinary)
+    return [TargetEvidence(e.detection,'Deep text candidate (unconfirmed)')
+            for e in add_text_candidates([],text_detections,query,threshold=DEEP_TEXT_THRESHOLD)]
+
+
 def add_text_candidates(scene:list[TargetEvidence],text_detections:list[Detection],query:TargetQuery,
                         threshold:float=TEXT_THRESHOLD,overlap:float=DEDUP_IOU)->list[TargetEvidence]:
     """Retain scene boxes, add distinct target candidates without score fusion."""
@@ -88,5 +132,5 @@ def add_text_candidates(scene:list[TargetEvidence],text_detections:list[Detectio
 
 
 def display_targets(evidence:list[TargetEvidence])->list[Detection]:
-    prefix={'Scene match':'Scene: ','Larger-model match (unconfirmed)':'Larger model: '}
+    prefix={'Scene match':'Scene: ','Larger-model match (unconfirmed)':'Larger model: ','Deep text candidate (unconfirmed)':'Deep candidate: '}
     return [replace(e.detection,label=prefix.get(e.source,'Candidate: ')+e.detection.label) for e in evidence]

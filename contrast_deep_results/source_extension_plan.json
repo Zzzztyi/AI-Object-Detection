@@ -1,0 +1,5 @@
+{
+  "initial_draft_sha256": "3372c770530275cf026e7be2833a1c42c009bfb65fb3347a2dff76470fbec9b4",
+  "policy_sha256": "6bc5bd89b44cba6d54aba15c918a39ebd6c9463471ac3d372864fdd6675b53cd",
+  "reason": "Before seeing any new source contact sheet or model inference, the source-only draft contained 159 positive boxes and 113 negative queries, insufficient audit rejection buffer for >=140 verified positive boxes. Prospectively expand from remaining unseen source photos in the same authorized local archives, exclude prior exact IDs/hash/dHash and current draft. Up to eight additional positive photos/class, 12 for limited rare classes, three per related negative group except key8 for required key-absent control minimum. Same frozen thresholds and gates, no selected photos based on candidate outputs."
+}

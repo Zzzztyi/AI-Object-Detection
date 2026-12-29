@@ -1,0 +1,552 @@
+{
+  "summary": {
+    "reviewed_all": true,
+    "total": 26,
+    "clear_correct": 20,
+    "clearly_wrong": 1,
+    "ambiguous": 1,
+    "poor_localization": 4,
+    "conservative_clear_correct_fraction": 0.7692307692307693,
+    "manual_gate_pass": true,
+    "numeric_gate_pass": true,
+    "quality_gate_pass": true
+  },
+  "cases": [
+    {
+      "id": 72216,
+      "query": "calculator",
+      "box": [
+        518.873291015625,
+        387.9413757324219,
+        589.1739501953125,
+        411.6759948730469
+      ],
+      "truth": [
+        519.4461669888,
+        385.2825317376,
+        592.1024169984,
+        414.0855102464
+      ],
+      "score": 0.8588714003562927,
+      "kind": "new_match",
+      "beyond_both": false,
+      "audit_idx": 0,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 80116,
+      "query": "calculator",
+      "box": [
+        527.2868041992188,
+        319.6011047363281,
+        564.0411376953125,
+        363.24603271484375
+      ],
+      "truth": [
+        525.3417968642,
+        318.3566284288,
+        565.0316162161,
+        363.9096679936
+      ],
+      "score": 0.7251700758934021,
+      "kind": "new_match",
+      "beyond_both": false,
+      "audit_idx": 1,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 179734,
+      "query": "calculator",
+      "box": [
+        0.0,
+        323.7184143066406,
+        86.0709457397461,
+        353.6402893066406
+      ],
+      "truth": [
+        1.0990600365,
+        321.666076672,
+        87.6610107669,
+        353.335083008
+      ],
+      "score": 0.6678429841995239,
+      "kind": "new_match",
+      "beyond_both": true,
+      "audit_idx": 2,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 335992,
+      "query": "eyeglasses",
+      "box": [
+        65.11443328857422,
+        499.93780517578125,
+        145.06668090820312,
+        544.4011840820312
+      ],
+      "truth": [
+        65.4533691392,
+        499.0219726388,
+        144.3948364288,
+        544.6325683892001
+      ],
+      "score": 0.7403489351272583,
+      "kind": "new_match",
+      "beyond_both": false,
+      "audit_idx": 3,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 354552,
+      "query": "globe",
+      "box": [
+        41.14669418334961,
+        76.73043060302734,
+        89.73477935791016,
+        141.62747192382812
+      ],
+      "truth": [
+        38.8139648512,
+        76.4761962784,
+        89.7427367936,
+        144.041748074
+      ],
+      "score": 0.8869399428367615,
+      "kind": "new_match",
+      "beyond_both": false,
+      "audit_idx": 4,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 731795,
+      "query": "globe",
+      "box": [
+        409.2489013671875,
+        210.77003479003906,
+        431.0516662597656,
+        234.1881561279297
+      ],
+      "truth": null,
+      "score": 0.8649471998214722,
+      "kind": "new_unmatched",
+      "audit_idx": 5,
+      "audit": "poor_localization",
+      "note": "Small physical globe on desk, predicted box only part of annotated object."
+    },
+    {
+      "id": 158266,
+      "query": "headphones",
+      "box": [
+        395.0201721191406,
+        374.0281066894531,
+        451.94415283203125,
+        403.8451232910156
+      ],
+      "truth": [
+        395.564758318,
+        372.4158935552,
+        449.569458012,
+        403.7141113344
+      ],
+      "score": 0.6168965697288513,
+      "kind": "new_match",
+      "beyond_both": false,
+      "audit_idx": 6,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 423712,
+      "query": "headphones",
+      "box": [
+        199.19735717773438,
+        408.6489562988281,
+        224.3978271484375,
+        430.1639099121094
+      ],
+      "truth": [
+        200.28393555,
+        405.5335693186,
+        239.64172365,
+        429.2967529059
+      ],
+      "score": 0.5369171500205994,
+      "kind": "new_match",
+      "beyond_both": true,
+      "audit_idx": 7,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 1966603,
+      "query": "headphones",
+      "box": [
+        269.87725830078125,
+        298.13226318359375,
+        315.59600830078125,
+        326.0090637207031
+      ],
+      "truth": [
+        271.113586425,
+        299.18292235,
+        315.7619018625,
+        325.5524292
+      ],
+      "score": 0.5217505097389221,
+      "kind": "new_match",
+      "beyond_both": true,
+      "audit_idx": 8,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 176105,
+      "query": "pen or pencil",
+      "box": [
+        390.99041748046875,
+        424.7405700683594,
+        429.2471008300781,
+        466.18145751953125
+      ],
+      "truth": [
+        389.35083008149996,
+        422.7791137792,
+        434.3812255962,
+        468.6136474624
+      ],
+      "score": 0.8062994480133057,
+      "kind": "new_match",
+      "beyond_both": false,
+      "audit_idx": 9,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 337310,
+      "query": "pen or pencil",
+      "box": [
+        154.53651428222656,
+        278.0049743652344,
+        190.46861267089844,
+        304.8204345703125
+      ],
+      "truth": [
+        157.79150391780001,
+        277.9507446272,
+        190.0637817198,
+        303.68139648
+      ],
+      "score": 0.4071517586708069,
+      "kind": "new_match",
+      "beyond_both": false,
+      "audit_idx": 10,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 170620,
+      "query": "remote control",
+      "box": [
+        589.294189453125,
+        480.875732421875,
+        625.4261474609375,
+        511.5545654296875
+      ],
+      "truth": [
+        586.5405273785,
+        479.7879028224,
+        621.8637695044,
+        511.6468506112
+      ],
+      "score": 0.48762813210487366,
+      "kind": "new_match",
+      "beyond_both": false,
+      "audit_idx": 11,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 445998,
+      "query": "remote control",
+      "box": [
+        150.6717987060547,
+        317.052490234375,
+        170.72613525390625,
+        335.810302734375
+      ],
+      "truth": [
+        150.3487548909,
+        316.6474609152,
+        170.8135986645,
+        336.6946411008
+      ],
+      "score": 0.5241613388061523,
+      "kind": "new_match",
+      "beyond_both": false,
+      "audit_idx": 12,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 457791,
+      "query": "remote control",
+      "box": [
+        0.0,
+        457.3589782714844,
+        64.5477523803711,
+        511.4757080078125
+      ],
+      "truth": [
+        0.26684570950000003,
+        458.2694091776,
+        64.5984497405,
+        508.0103759872
+      ],
+      "score": 0.7835648655891418,
+      "kind": "new_match",
+      "beyond_both": false,
+      "audit_idx": 13,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 343484,
+      "query": "stapler",
+      "box": [
+        301.0669250488281,
+        347.5830078125,
+        350.69256591796875,
+        382.04901123046875
+      ],
+      "truth": [
+        299.41912844259997,
+        344.4111328256,
+        349.6730957316,
+        383.222656256
+      ],
+      "score": 0.7880306243896484,
+      "kind": "new_match",
+      "beyond_both": false,
+      "audit_idx": 14,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 362254,
+      "query": "stapler",
+      "box": [
+        42.881935119628906,
+        520.416015625,
+        103.54817199707031,
+        549.5271606445312
+      ],
+      "truth": [
+        38.9767456256,
+        520.9263915975,
+        98.3784179712,
+        550.3044433275
+      ],
+      "score": 0.7153234481811523,
+      "kind": "new_match",
+      "beyond_both": false,
+      "audit_idx": 15,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 70407,
+      "query": "tablet",
+      "box": [
+        344.8388366699219,
+        362.3878173828125,
+        387.5946044921875,
+        385.0185852050781
+      ],
+      "truth": null,
+      "score": 0.6135029792785645,
+      "kind": "new_unmatched",
+      "audit_idx": 16,
+      "audit": "ambiguous",
+      "note": "Small hand-held mobile device in lecture hall; cannot distinguish tablet from phone."
+    },
+    {
+      "id": 99127,
+      "query": "tablet",
+      "box": [
+        415.54473876953125,
+        391.7752990722656,
+        455.5736999511719,
+        415.36468505859375
+      ],
+      "truth": [
+        415.0620117066,
+        392.3157959168,
+        456.095214808,
+        415.6129760768
+      ],
+      "score": 0.5789578557014465,
+      "kind": "new_match",
+      "beyond_both": true,
+      "audit_idx": 17,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 127275,
+      "query": "tablet",
+      "box": [
+        512.004638671875,
+        160.63131713867188,
+        588.0074462890625,
+        256.1796875
+      ],
+      "truth": [
+        514.9196777526,
+        161.1502685696,
+        589.1994628923001,
+        255.3264160256
+      ],
+      "score": 0.7602404356002808,
+      "kind": "new_match",
+      "beyond_both": false,
+      "audit_idx": 18,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 178171,
+      "query": "tablet",
+      "box": [
+        6.4320068359375,
+        359.22161865234375,
+        186.11038208007812,
+        469.46807861328125
+      ],
+      "truth": [
+        10.9326171648,
+        358.1243286016,
+        190.6632079872,
+        469.5440673792
+      ],
+      "score": 0.6339900493621826,
+      "kind": "new_match",
+      "beyond_both": true,
+      "audit_idx": 19,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 158208,
+      "query": "toothbrush",
+      "box": [
+        471.9376220703125,
+        273.5124206542969,
+        485.2312316894531,
+        320.717529296875
+      ],
+      "truth": null,
+      "score": 0.4338791072368622,
+      "kind": "new_unmatched",
+      "audit_idx": 20,
+      "audit": "poor_localization",
+      "note": "Likely toothbrush by mirror, partial box did not match audited reference."
+    },
+    {
+      "id": 1426220,
+      "query": "toothbrush",
+      "box": [
+        109.3904800415039,
+        765.4715576171875,
+        214.07986450195312,
+        801.7847900390625
+      ],
+      "truth": [
+        108.49676513280001,
+        763.1307372544,
+        218.35247800320002,
+        799.9196777472
+      ],
+      "score": 0.8968517780303955,
+      "kind": "new_match",
+      "beyond_both": false,
+      "audit_idx": 21,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    },
+    {
+      "id": 1426220,
+      "query": "toothbrush",
+      "box": [
+        322.83477783203125,
+        789.0848388671875,
+        348.35791015625,
+        850.3367919921875
+      ],
+      "truth": null,
+      "score": 0.4349454641342163,
+      "kind": "new_unmatched",
+      "audit_idx": 22,
+      "audit": "clearly_wrong",
+      "note": "Clear pump dispenser, not toothbrush."
+    },
+    {
+      "id": 1433938,
+      "query": "toothbrush",
+      "box": [
+        165.2567901611328,
+        398.163330078125,
+        180.38150024414062,
+        454.2376403808594
+      ],
+      "truth": null,
+      "score": 0.43350598216056824,
+      "kind": "new_unmatched",
+      "audit_idx": 23,
+      "audit": "poor_localization",
+      "note": "Toothbrush top/partial region in holder, did not match reference."
+    },
+    {
+      "id": 1433938,
+      "query": "toothbrush",
+      "box": [
+        179.15908813476562,
+        394.6231689453125,
+        195.52456665039062,
+        446.3553771972656
+      ],
+      "truth": null,
+      "score": 0.4214439392089844,
+      "kind": "new_unmatched",
+      "audit_idx": 24,
+      "audit": "poor_localization",
+      "note": "Another partial toothbrush in same holder, no reference match."
+    },
+    {
+      "id": 1486079,
+      "query": "toothbrush",
+      "box": [
+        579.0462646484375,
+        94.98017883300781,
+        638.2830200195312,
+        234.30294799804688
+      ],
+      "truth": [
+        576.6519775232,
+        93.4305419974,
+        642.3608398848,
+        242.22424317589997
+      ],
+      "score": 0.6720242500305176,
+      "kind": "new_match",
+      "beyond_both": false,
+      "audit_idx": 25,
+      "audit": "clear_correct",
+      "note": "Visible target and frozen reference agree under preset IoU."
+    }
+  ]
+}

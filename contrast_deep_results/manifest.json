@@ -1,0 +1,6527 @@
+[
+  {
+    "id": 46715,
+    "source": "images/v1/patch1/objects365_v1_00046715.jpg",
+    "sha256": "490c1391261ee2d44b8d1b171954ae8905d6bc3d29a7561e271389c8aca779f9",
+    "width": 772,
+    "height": 512,
+    "category": "calculator",
+    "query": "calculator",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 15706501872332337808,
+    "lookalike_refs": [
+      {
+        "category_id": 244,
+        "box": [
+          311.3194579752,
+          279.2230224384,
+          388.0546874956,
+          376.3262939648
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 72216,
+    "source": "images/v1/patch1/objects365_v1_00072216.jpg",
+    "sha256": "0bb59937f0a432f6679f3d6338a644fb18c99254f3a7cff3fc77b07e24613f0f",
+    "width": 768,
+    "height": 512,
+    "category": "calculator",
+    "query": "calculator",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6563210,
+        "box": [
+          519.4461669888,
+          385.2825317376,
+          592.1024169984,
+          414.0855102464
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 11092904479061047271,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 80116,
+    "source": "images/v1/patch1/objects365_v1_00080116.jpg",
+    "sha256": "0c1699482e28d6a4e58646c73873a374fad719ff7bf6dc2f4155da2d7df61462",
+    "width": 683,
+    "height": 512,
+    "category": "calculator",
+    "query": "calculator",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 3575320,
+        "box": [
+          525.3417968642,
+          318.3566284288,
+          565.0316162161,
+          363.9096679936
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 13659725630052010393,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 179022,
+    "source": "images/v1/patch3/objects365_v1_00179022.jpg",
+    "sha256": "7cf71f880628c45f66f668ce3f65a4d03c7611fb68f834b143632fc8fc18cc7a",
+    "width": 770,
+    "height": 512,
+    "category": "calculator",
+    "query": "calculator",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6175343,
+        "box": [
+          263.402099576,
+          292.1380004864,
+          352.08447266300004,
+          326.140563968
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 4286556222844334320,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 179734,
+    "source": "images/v1/patch3/objects365_v1_00179734.jpg",
+    "sha256": "addb02d544f819c02696dc552c7d9f1c105d454731095cbab777b76f8d7742ed",
+    "width": 683,
+    "height": 512,
+    "category": "calculator",
+    "query": "calculator",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 5099430,
+        "box": [
+          1.0990600365,
+          321.666076672,
+          87.6610107669,
+          353.335083008
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 9374748231290345653,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 335884,
+    "source": "images/v1/patch7/objects365_v1_00335884.jpg",
+    "sha256": "f55f0a0f8723f903f16c54377fb38700dd038624bf0ea8036a9a83137a417472",
+    "width": 768,
+    "height": 512,
+    "category": "calculator",
+    "query": "calculator",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 8408763619354079740,
+    "lookalike_refs": [
+      {
+        "category_id": 133,
+        "box": [
+          75.1508178432,
+          430.2841186304,
+          182.6018066688,
+          469.4960327168
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 359326,
+    "source": "images/v1/patch7/objects365_v1_00359326.jpg",
+    "sha256": "a4be68449243dec88c08ec53a57923cc74bafef6d9a1fa2e97716328d175f5f5",
+    "width": 512,
+    "height": 549,
+    "category": "calculator",
+    "query": "calculator",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 10284093555086652148,
+    "lookalike_refs": [
+      {
+        "category_id": 124,
+        "box": [
+          319.8327026176,
+          332.813537613,
+          353.637939456,
+          385.9852295052
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 437101,
+    "source": "images/v1/patch9/objects365_v1_00437101.jpg",
+    "sha256": "6d0c793e9d0546be8810383b221bc50a3d7653baf9b70cd82c7c6a5d2b420f3c",
+    "width": 684,
+    "height": 512,
+    "category": "calculator",
+    "query": "calculator",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 12201068,
+        "box": [
+          263.541931164,
+          477.7239379968,
+          323.2779541236,
+          511.1966552576
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 7247015011253918611,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1486786,
+    "source": "images/v2/patch30/objects365_v2_01486786.jpg",
+    "sha256": "1ab6c9cd5a30059a662142446dfade3a248e78de8e0d6d7fd3cf685bc83cddef",
+    "width": 1024,
+    "height": 768,
+    "category": "calculator",
+    "query": "calculator",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 1808221674377826828,
+    "lookalike_refs": [
+      {
+        "category_id": 62,
+        "box": [
+          855.0274658304,
+          102.73040770560002,
+          1024,
+          374.0191650048
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1952688,
+    "source": "images/v2/patch42/objects365_v2_01952688.jpg",
+    "sha256": "addc8f7d2684747005af15e0920a11a8c489f815e5ce7cbe4d0ab6cf0734abd2",
+    "width": 1024,
+    "height": 576,
+    "category": "calculator",
+    "query": "calculator",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 16457398153396120812,
+    "lookalike_refs": [
+      {
+        "category_id": 62,
+        "box": [
+          446.1833496576,
+          257.8322753856,
+          501.1141357568,
+          343.2289428864
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1973816,
+    "source": "images/v2/patch42/objects365_v2_01973816.jpg",
+    "sha256": "8164e7387195d6d6dd9a8cfcbde5f75a47e6ccef99f076127f34900677a0f4b0",
+    "width": 500,
+    "height": 500,
+    "category": "calculator",
+    "query": "calculator",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 14763629705453598623,
+    "lookalike_refs": [
+      {
+        "category_id": 244,
+        "box": [
+          400.53240965,
+          392.28045655,
+          499.9979248,
+          432.20355225000003
+        ]
+      },
+      {
+        "category_id": 244,
+        "box": [
+          140.9024048,
+          356.1258545,
+          208.74719240000002,
+          385.072937
+        ]
+      },
+      {
+        "category_id": 244,
+        "box": [
+          106.3468628,
+          375.66510009999996,
+          199.15844725000002,
+          417.6383667
+        ]
+      },
+      {
+        "category_id": 244,
+        "box": [
+          175.2664795,
+          410.56378175000003,
+          278.47467040000004,
+          464.61621095
+        ]
+      },
+      {
+        "category_id": 244,
+        "box": [
+          139.79681395,
+          451.314209,
+          285.7471924,
+          500
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 47050,
+    "source": "images/v1/patch1/objects365_v1_00047050.jpg",
+    "sha256": "212a5addd2cf1d5465468a92d850663acaf2dbe2dc77d9b008a57ef98afc6ec0",
+    "width": 763,
+    "height": 512,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 11429226175474878037,
+    "lookalike_refs": [
+      {
+        "category_id": 43,
+        "box": [
+          503.5057372863,
+          303.3462524416,
+          556.0136718381,
+          366.9427490304
+        ]
+      },
+      {
+        "category_id": 43,
+        "box": [
+          28.262695325200003,
+          171.3608398336,
+          113.73315432780001,
+          270.3640747008
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 70586,
+    "source": "images/v1/patch1/objects365_v1_00070586.jpg",
+    "sha256": "20f6c504cbba9e84aaf070b5acf1c5db6901586e4d629cc118da0054029278c4",
+    "width": 768,
+    "height": 512,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 5978310,
+        "box": [
+          472.87402344960003,
+          246.184448256,
+          509.28283691519994,
+          270.4933471744
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 10161545240530794014,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 79664,
+    "source": "images/v1/patch1/objects365_v1_00079664.jpg",
+    "sha256": "45b8a594a922c4e5814cf7d28bbd8e87248b573a2c075056a6ada52c0f124458",
+    "width": 512,
+    "height": 531,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 2392425,
+        "box": [
+          360.5571899392,
+          278.38226316059996,
+          400.4417114112,
+          306.95629885290003
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 146194790591577388,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 82960,
+    "source": "images/v1/patch1/objects365_v1_00082960.jpg",
+    "sha256": "83326e77e138d18b1aad8e1fcd69ee99d058aa7f8967e07fdc5c1cc29fa46e95",
+    "width": 685,
+    "height": 512,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 253276,
+        "box": [
+          517.5270995899999,
+          337.7595825152,
+          561.5640868895,
+          379.5527343616
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 17437531581410350828,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 87502,
+    "source": "images/v1/patch1/objects365_v1_00087502.jpg",
+    "sha256": "9ea30374b232b6322699e54261cbf19ad3e94e8041341e3ed8b3be3bd384073e",
+    "width": 683,
+    "height": 512,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 21105568,
+        "box": [
+          192.2583618107,
+          350.4442138624,
+          229.8687744124,
+          377.0082397696
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 245344385050789088,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 98661,
+    "source": "images/v1/patch2/objects365_v1_00098661.jpg",
+    "sha256": "70fdd25ef3df0c6b0a70e74b4d0041f95d05a01005d0f21ddc6d34635a10d91e",
+    "width": 768,
+    "height": 512,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6033815,
+        "box": [
+          319.2780761856,
+          212.1713867264,
+          341.2683105792,
+          248.7302245888
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 6033816,
+        "box": [
+          253.85699466239998,
+          103.5944214016,
+          312.4061279232,
+          143.4517822464
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 5077305447547357000,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 112081,
+    "source": "images/v1/patch2/objects365_v1_00112081.jpg",
+    "sha256": "85cc41a23abba191434d249fbc62c7cd4d826b5e3c35e804917a27c95ca1d7a3",
+    "width": 683,
+    "height": 512,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 1251791,
+        "box": [
+          424.8275146208,
+          278.7996215808,
+          464.36596682969997,
+          307.3551635968
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 1251792,
+        "box": [
+          474.25048830869997,
+          275.138671872,
+          521.8430175571,
+          297.1044311552
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 15123634889880766656,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 113198,
+    "source": "images/v1/patch2/objects365_v1_00113198.jpg",
+    "sha256": "891cd51159223c511a6b3251195b7bed593fa592e9d2f802d7459e069978e714",
+    "width": 676,
+    "height": 507,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 5748173,
+        "box": [
+          142.393005378,
+          257.6909790156,
+          173.0292968508,
+          310.18670654790003
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16340433167093638308,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 114315,
+    "source": "images/v1/patch2/objects365_v1_00114315.jpg",
+    "sha256": "b4691d9dc7d5ea0e6e88cce39b91586eb7fffb7b197d1e27b736fa338b8911fc",
+    "width": 670,
+    "height": 500,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 21754745,
+        "box": [
+          483.884399405,
+          378.32208249999996,
+          530.887084945,
+          399.89715575
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 15603159132319599957,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 166076,
+    "source": "images/v1/patch3/objects365_v1_00166076.jpg",
+    "sha256": "2b26f80ae6a41e55cdb447d0b0ad388ce902472473917a3c3e4565bdca0ced4d",
+    "width": 772,
+    "height": 512,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 19201931,
+        "box": [
+          347.4205321892,
+          201.743652352,
+          382.2581786864,
+          256.7869873152
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16041623161748121635,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 322986,
+    "source": "images/v1/patch7/objects365_v1_00322986.jpg",
+    "sha256": "04b8c5e54df1aadab96b47e050a6e426be39a800c0719b08bfa6d4f54c02abc2",
+    "width": 775,
+    "height": 512,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 18942087,
+        "box": [
+          520.9090576125,
+          341.3734740992,
+          552.77075198,
+          374.309265152
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 1702137409233970118,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 341261,
+    "source": "images/v1/patch7/objects365_v1_00341261.jpg",
+    "sha256": "49fa02305ffa53871ec23e5db92730518a3d3234ef3b6da40799f47527002f7e",
+    "width": 641,
+    "height": 512,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 19309823,
+        "box": [
+          405.7957763658,
+          409.8851928576,
+          449.4436035239,
+          442.9328613376
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 5712258715936130054,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 350639,
+    "source": "images/v1/patch7/objects365_v1_00350639.jpg",
+    "sha256": "b62260d4e42102335dfd38a2750f3b8a88edb2da0d7ef1b03d1fb91b78a3aab5",
+    "width": 683,
+    "height": 512,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 12921470,
+        "box": [
+          502.6237792858,
+          350.9259643392,
+          541.2528076376,
+          375.8202514432
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 10271826672012191727,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 426681,
+    "source": "images/v1/patch9/objects365_v1_00426681.jpg",
+    "sha256": "af778fec75ef0d495f4afaca11d2d4dafcae35e1b0578a6b8a3fc250a8ee7b84",
+    "width": 683,
+    "height": 512,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 1323377,
+        "box": [
+          389.00256346389995,
+          279.9666747904,
+          432.72814942670004,
+          310.7733154304
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 5864010137396499982,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 433230,
+    "source": "images/v1/patch9/objects365_v1_00433230.jpg",
+    "sha256": "5724478b892b18265ef85129c3892632ef9edf084aef46a7e51cdd277377b370",
+    "width": 759,
+    "height": 512,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 2797635,
+        "box": [
+          613.0427246196,
+          396.420532224,
+          650.1312256164,
+          425.2985229312
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 1697521306682024256,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 442692,
+    "source": "images/v1/patch9/objects365_v1_00442692.jpg",
+    "sha256": "ac1b6805147edd1484f3115325685d44df65f160a41e7a58dbde433dc6adca9c",
+    "width": 640,
+    "height": 480,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 15245938,
+        "box": [
+          422.753051776,
+          287.947814928,
+          462.749511744,
+          308.898315408
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 2814120908445310976,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 457074,
+    "source": "images/v1/patch9/objects365_v1_00457074.jpg",
+    "sha256": "17be90bef2f9996faadbd9020e11225413e067a0dcb4dc232c45d99fb6fc215c",
+    "width": 683,
+    "height": 512,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 17526568,
+        "box": [
+          534.9191894303,
+          408.8528442368,
+          567.7100830176,
+          432.1148071424
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 4141525152876498116,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1942696,
+    "source": "images/v2/patch42/objects365_v2_01942696.jpg",
+    "sha256": "ce40c588aae100b63e5629c82d3dd2d7379e58ba9b064ba72df38c5640c69a73",
+    "width": 500,
+    "height": 500,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 8114603055845160294,
+    "lookalike_refs": [
+      {
+        "category_id": 43,
+        "box": [
+          407.11071775,
+          26.994995099999997,
+          469.30340575,
+          62.905395500000004
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1968876,
+    "source": "images/v2/patch42/objects365_v2_01968876.jpg",
+    "sha256": "443bd6d7e8454da920c2e56b03eed7df4ce46aa653e300e725dacdc38c2d52fa",
+    "width": 768,
+    "height": 1024,
+    "category": "mouse",
+    "query": "computer mouse",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 25271293,
+        "box": [
+          100.287414528,
+          468.5690917888,
+          252.059692416,
+          544.0494385152
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 7451033935703912761,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1157735,
+    "source": "images/v2/patch22/objects365_v2_01157735.jpg",
+    "sha256": "5fd52d87eb70b7f7f963022743cd152fa381d2ec93009bf40193936a68edf720",
+    "width": 1024,
+    "height": 768,
+    "category": "eraser",
+    "query": "eraser",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 6980844294244718467,
+    "lookalike_refs": [
+      {
+        "category_id": 294,
+        "box": [
+          330.5122070528,
+          340.26062008319997,
+          403.1757812736,
+          409.1657714688
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1181974,
+    "source": "images/v2/patch23/objects365_v2_01181974.jpg",
+    "sha256": "70e6b79d4969e5d2b20978e0e0630a3f46b10b34f4a03f6203d7590fe5b17b4b",
+    "width": 1024,
+    "height": 768,
+    "category": "eraser",
+    "query": "eraser",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 3635215140051806448,
+    "lookalike_refs": [
+      {
+        "category_id": 294,
+        "box": [
+          304.6922607616,
+          210.5091552768,
+          400.9239501824,
+          268.8824462592
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 1182202,
+    "source": "images/v2/patch23/objects365_v2_01182202.jpg",
+    "sha256": "d1ca7e973739e94012b7240b3000d2840335dd4796c62e1dc9ca87950ffdccd5",
+    "width": 1024,
+    "height": 683,
+    "category": "eraser",
+    "query": "eraser",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 13892999679896236224,
+    "lookalike_refs": [
+      {
+        "category_id": 294,
+        "box": [
+          607.6145019904,
+          334.0573119814,
+          726.7437744128,
+          446.1789550642
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1451604,
+    "source": "images/v2/patch29/objects365_v2_01451604.jpg",
+    "sha256": "9aae27bbe2068e1774350e089e976e6de5d3e5909406052fb130ef04a2cbdcd3",
+    "width": 768,
+    "height": 1024,
+    "category": "eraser",
+    "query": "eraser",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17361645285673460691,
+    "lookalike_refs": [
+      {
+        "category_id": 294,
+        "box": [
+          687.9530029056,
+          725.8339844096,
+          768,
+          829.7034911744
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1954910,
+    "source": "images/v2/patch42/objects365_v2_01954910.jpg",
+    "sha256": "0b0216081ca756af185ccf663a30b8df8f74635ffe2d32c670b71a0936fdabca",
+    "width": 1024,
+    "height": 768,
+    "category": "eraser",
+    "query": "eraser",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17923468326313751925,
+    "lookalike_refs": [
+      {
+        "category_id": 294,
+        "box": [
+          576.9172363264,
+          707.024047872,
+          669.7082519552,
+          767.212890624
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 49288,
+    "source": "images/v1/patch1/objects365_v1_00049288.jpg",
+    "sha256": "00c0d114224d233464a1c6fba7ffe0ca0cebe5d824ade6c6ff2e94831e2b5a96",
+    "width": 766,
+    "height": 512,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 13446908,
+        "box": [
+          647.8360595992,
+          12.1620483584,
+          750.1456298974,
+          82.6903686656
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 9936126823844077009,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 54170,
+    "source": "images/v1/patch1/objects365_v1_00054170.jpg",
+    "sha256": "fb9579207b3ed2ad0fa4b27dbccff32485156446975d1454d5d4f9ac03bcc9ef",
+    "width": 768,
+    "height": 512,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 13534572,
+        "box": [
+          243.74572154880002,
+          3.4710487552,
+          309.87499077120003,
+          74.5109072896
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14904327472333901544,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 94650,
+    "source": "images/v1/patch2/objects365_v1_00094650.jpg",
+    "sha256": "b626dd6b2071094202affaa284990c6aa2964d110e046adc3d05d6bb93371132",
+    "width": 640,
+    "height": 480,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 9361618475338199409,
+    "lookalike_refs": [
+      {
+        "category_id": 15,
+        "box": [
+          134.79309081600002,
+          369.10833739199995,
+          195.871459968,
+          424.497985824
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 121661,
+    "source": "images/v1/patch2/objects365_v1_00121661.jpg",
+    "sha256": "ef5933fe03f6a8c19954a4b2ea054530ad3ee4c9b8a5d82c5519868041f6cec7",
+    "width": 650,
+    "height": 488,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 17101711,
+        "box": [
+          253.29046632499998,
+          86.27117921039999,
+          347.12591549999996,
+          118.7811279416
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 13504459037541590733,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 140672,
+    "source": "images/v1/patch3/objects365_v1_00140672.jpg",
+    "sha256": "b93b3a9bade9123118aeb5ad2675145d14144b6f38973a5fd1f4e1ebb29e60da",
+    "width": 512,
+    "height": 772,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 12137778,
+        "box": [
+          257.958007808,
+          158.7433471928,
+          324.9782104576,
+          203.1591186372
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14006914176071294632,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 148960,
+    "source": "images/v1/patch3/objects365_v1_00148960.jpg",
+    "sha256": "7b2496d79f7557dcfa4b62d7e7f1fb16002782c84d5f6b3f4eade6594ab278fe",
+    "width": 512,
+    "height": 754,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 13942122,
+        "box": [
+          243.6606561792,
+          149.8014373856,
+          343.4816609792,
+          189.19026634040003
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14956410822207004623,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 335992,
+    "source": "images/v1/patch7/objects365_v1_00335992.jpg",
+    "sha256": "783af305e4a2003a4d8249362e4659f570f28a6fb5923a8f903ed8de8cee9851",
+    "width": 512,
+    "height": 683,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 3428430,
+        "box": [
+          65.4533691392,
+          499.0219726388,
+          144.3948364288,
+          544.6325683892001
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 12434402969348103921,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 336782,
+    "source": "images/v1/patch7/objects365_v1_00336782.jpg",
+    "sha256": "4897aaaad1c8fde95ea8caeaecca702bc050417effb5d44ba6f5fee05939ce4e",
+    "width": 835,
+    "height": 512,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 13694260,
+        "box": [
+          317.13952636,
+          234.3825683456,
+          398.5294189855,
+          258.4980468736
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16204198482588213792,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 421859,
+    "source": "images/v1/patch9/objects365_v1_00421859.jpg",
+    "sha256": "3d905f74947541814728d80f7afbd07f0ca1eb5e41f16cf6e66ca31e51b73185",
+    "width": 765,
+    "height": 512,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 230580921548482833,
+    "lookalike_refs": [
+      {
+        "category_id": 43,
+        "box": [
+          689.9267578185,
+          94.4676513792,
+          742.4278564499999,
+          157.4265746944
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 462115,
+    "source": "images/v1/patch9/objects365_v1_00462115.jpg",
+    "sha256": "b27d467d711cd3108cfbf65e550920a3c1c8772c7cfdb7d9976164376990f0dc",
+    "width": 512,
+    "height": 545,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 10436760,
+        "box": [
+          143.5355224576,
+          101.72766115499999,
+          219.5778198016,
+          125.312988287
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 4042220066405671646,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 462405,
+    "source": "images/v1/patch9/objects365_v1_00462405.jpg",
+    "sha256": "aa08dd2442b10cbfc73b9dee2923959a122704509e5ed715f88c1aed4c9f6824",
+    "width": 772,
+    "height": 512,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 12385890,
+        "box": [
+          238.87103274639998,
+          100.4209759232,
+          313.8211669756,
+          136.474182144
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 595618716208669029,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1190449,
+    "source": "images/v2/patch23/objects365_v2_01190449.jpg",
+    "sha256": "782963f25353cbee51a6514a364f53e615daaee2be816cb87cde8ecb38a482b0",
+    "width": 500,
+    "height": 375,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6845843,
+        "box": [
+          142.2008667,
+          102.5975036625,
+          177.90417480000002,
+          123.893035875
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 868355818031014864,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 1199858,
+    "source": "images/v2/patch23/objects365_v2_01199858.jpg",
+    "sha256": "b332bad40f4d6ba9364c8716aa35b0abefb8c6bf6f85380a06455c584762b1e2",
+    "width": 1024,
+    "height": 683,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 9180557916700686360,
+    "lookalike_refs": [
+      {
+        "category_id": 15,
+        "box": [
+          738.4565429248,
+          140.8180541884,
+          908.416137728,
+          339.56115724520004
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 1437936,
+    "source": "images/v2/patch29/objects365_v2_01437936.jpg",
+    "sha256": "7e0ed7babca8c70dafaf97ee0678720b53b8db6fc18e9d4b1322734f8890d9fa",
+    "width": 1886,
+    "height": 1257,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 12761608,
+        "box": [
+          826.436523457,
+          185.3031006192,
+          1023.4580077776001,
+          253.3505859516
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 10612622883796738199,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1482208,
+    "source": "images/v2/patch30/objects365_v2_01482208.jpg",
+    "sha256": "c3f8fab1eab5dcab83b5d0d8ab71c9869c2841126f333b13d80e95b957fce1c0",
+    "width": 1024,
+    "height": 768,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 13810763,
+        "box": [
+          319.7828369408,
+          302.5314941184,
+          488.8918457344,
+          353.198364288
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 13326415435915302278,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1485050,
+    "source": "images/v2/patch30/objects365_v2_01485050.jpg",
+    "sha256": "f0b4402ff44863ed556667dbf6693396eb5277c39d75bf40edd50ee265426d1f",
+    "width": 768,
+    "height": 1024,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 10119852506350629500,
+    "lookalike_refs": [
+      {
+        "category_id": 43,
+        "box": [
+          435.4707031296,
+          750.292236288,
+          504.32067870720005,
+          857.0679931904
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1495194,
+    "source": "images/v2/patch30/objects365_v2_01495194.jpg",
+    "sha256": "b3c767530cec6c409a16479da0db243e6dd6a7170a12b0479b023dfa4bd54325",
+    "width": 1023,
+    "height": 742,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 2479628851191625489,
+    "lookalike_refs": [
+      {
+        "category_id": 43,
+        "box": [
+          37.7924805126,
+          360.0694579846,
+          186.74475093779998,
+          627.8179931996
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1499779,
+    "source": "images/v2/patch30/objects365_v2_01499779.jpg",
+    "sha256": "0cadffd6ac03f77c70fffab163e7f45aca5e7d42b989e891694b9d7e9f4406f9",
+    "width": 768,
+    "height": 1024,
+    "category": "glasses",
+    "query": "eyeglasses",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17363884404423284880,
+    "lookalike_refs": [
+      {
+        "category_id": 15,
+        "box": [
+          368.7198486528,
+          433.3736571904,
+          473.434326144,
+          484.4019775488
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 61313,
+    "source": "images/v1/patch1/objects365_v1_00061313.jpg",
+    "sha256": "be8a2220d454fb4370e42bd070305f19e92393bf61c50332f98afd07782eff7d",
+    "width": 843,
+    "height": 512,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 12766808621699747016,
+    "lookalike_refs": [
+      {
+        "category_id": 240,
+        "box": [
+          600.9580078413,
+          371.4939575296,
+          677.2584228192,
+          446.8161620992
+        ]
+      },
+      {
+        "category_id": 240,
+        "box": [
+          723.3370361616,
+          412.3860473856,
+          819.52746585,
+          506.6526489088
+        ]
+      },
+      {
+        "category_id": 240,
+        "box": [
+          373.4332275543,
+          475.1528930816,
+          474.87475583430006,
+          511.5740356608
+        ]
+      },
+      {
+        "category_id": 240,
+        "box": [
+          296.6800537149,
+          452.175842304,
+          395.4326171811,
+          511.5740356608
+        ]
+      },
+      {
+        "category_id": 240,
+        "box": [
+          337.50097654290005,
+          409.3992920064,
+          424.7651366835,
+          484.44152832
+        ]
+      },
+      {
+        "category_id": 240,
+        "box": [
+          198.17187502139998,
+          480.7749633536,
+          296.9244384876,
+          512
+        ]
+      },
+      {
+        "category_id": 240,
+        "box": [
+          196.4608154133,
+          450.9536132608,
+          300.8354492313,
+          510.5963134976
+        ]
+      },
+      {
+        "category_id": 240,
+        "box": [
+          171.7725830391,
+          440.1984252928,
+          256.34790043230004,
+          511.3296508928
+        ]
+      },
+      {
+        "category_id": 240,
+        "box": [
+          66.1757201916,
+          459.5089111552,
+          167.12829591090002,
+          506.9297485312
+        ]
+      },
+      {
+        "category_id": 240,
+        "box": [
+          59.5759277337,
+          478.086181632,
+          161.0173949805,
+          511.8184814592
+        ]
+      },
+      {
+        "category_id": 240,
+        "box": [
+          68.6201172174,
+          394.7330932736,
+          149.2843628337,
+          469.2864379904
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 99746,
+    "source": "images/v1/patch2/objects365_v1_00099746.jpg",
+    "sha256": "0086508898a863faa92083fca7eb10362e61d49f2f636d24525a4ca3db69b8bb",
+    "width": 512,
+    "height": 683,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 12806254659631500709,
+    "lookalike_refs": [
+      {
+        "category_id": 113,
+        "box": [
+          234.4453735424,
+          0,
+          453.426208512,
+          154.2581787304
+        ]
+      },
+      {
+        "category_id": 113,
+        "box": [
+          104.0141601792,
+          28.6134643755,
+          287.0964965888,
+          180.58374022409998
+        ]
+      },
+      {
+        "category_id": 113,
+        "box": [
+          382.8427124224,
+          436.57165529409997,
+          510.347900416,
+          668.3992920109
+        ]
+      },
+      {
+        "category_id": 113,
+        "box": [
+          205.4053344768,
+          392.88098142269996,
+          446.1494751232,
+          668.3992920109
+        ]
+      },
+      {
+        "category_id": 113,
+        "box": [
+          66.3087768576,
+          404.47241210669995,
+          302.5946655232,
+          680.8823242134
+        ]
+      },
+      {
+        "category_id": 113,
+        "box": [
+          273.1703491072,
+          209.202209487,
+          511.239563008,
+          433.00500491099996
+        ]
+      },
+      {
+        "category_id": 113,
+        "box": [
+          122.482360832,
+          264.484191922,
+          283.8701171712,
+          474.91235348839996
+        ]
+      },
+      {
+        "category_id": 113,
+        "box": [
+          8.3518066176,
+          251.10949707249998,
+          149.2317505024,
+          471.34582522569997
+        ]
+      },
+      {
+        "category_id": 113,
+        "box": [
+          255.3374633984,
+          133.4123534884,
+          454.17425536,
+          277.8588257113
+        ]
+      },
+      {
+        "category_id": 113,
+        "box": [
+          53.82574464,
+          153.920227052,
+          332.9105835008,
+          300.1499633721
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 101158,
+    "source": "images/v1/patch2/objects365_v1_00101158.jpg",
+    "sha256": "663c96e758dc6fb2fbced92fbeafd5fa19ba9c179c1587019ce265564cdcda33",
+    "width": 683,
+    "height": 512,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 1313666,
+        "box": [
+          510.0041503844,
+          263.5839233536,
+          585.5520019299,
+          365.046813952
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 13740451294106526456,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 123889,
+    "source": "images/v1/patch2/objects365_v1_00123889.jpg",
+    "sha256": "eaf853202c8b6facc53440f4d8e1e51519e1e032bba04da244d6fdf5da4e344e",
+    "width": 512,
+    "height": 683,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 12336504,
+        "box": [
+          371.022155776,
+          0,
+          458.8226318336,
+          110.63140866119998
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 11749354278380836743,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 149406,
+    "source": "images/v1/patch3/objects365_v1_00149406.jpg",
+    "sha256": "3789a411d488296d6b05642f3d8d58d9534521e116d0ae0e238f02c9ebaf3580",
+    "width": 683,
+    "height": 512,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 504723137741658931,
+    "lookalike_refs": [
+      {
+        "category_id": 240,
+        "box": [
+          446.67919922190003,
+          204.2423706112,
+          548.4157715036,
+          307.2832031232
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 151267,
+    "source": "images/v1/patch3/objects365_v1_00151267.jpg",
+    "sha256": "2eef3192de89ca76c19fe30753f08447a297fe8b7ec912629fba6f1961761dc4",
+    "width": 640,
+    "height": 480,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 12454536,
+        "box": [
+          201.01818848,
+          429.747741696,
+          296.45544435200003,
+          480
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 10272365874606696186,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 182914,
+    "source": "images/v1/patch3/objects365_v1_00182914.jpg",
+    "sha256": "3badd7b1815d244577478baadc849f479bb35fb6c08e136a6b668759268519ee",
+    "width": 770,
+    "height": 512,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 16620242808501298289,
+    "lookalike_refs": [
+      {
+        "category_id": 178,
+        "box": [
+          34.928710971,
+          127.1041870336,
+          99.54132080200002,
+          189.097412096
+        ]
+      },
+      {
+        "category_id": 178,
+        "box": [
+          41.040710479999994,
+          210.9260253696,
+          102.16076663100002,
+          272.046081536
+        ]
+      },
+      {
+        "category_id": 178,
+        "box": [
+          40.167541491,
+          292.1284179456,
+          105.65332031100002,
+          354.1215820288
+        ]
+      },
+      {
+        "category_id": 178,
+        "box": [
+          45.593505881,
+          368.5285033984,
+          110.70513916,
+          431.3948364288
+        ]
+      },
+      {
+        "category_id": 178,
+        "box": [
+          44.845092754,
+          445.614624,
+          116.69238280700003,
+          510.7261962752
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 350584,
+    "source": "images/v1/patch7/objects365_v1_00350584.jpg",
+    "sha256": "334a0b62047ce6ff891a4a8517ec91db76e284e379ed2580e1e7d4c7672e838b",
+    "width": 683,
+    "height": 512,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 2481241,
+        "box": [
+          566.486938478,
+          56.0397338624,
+          644.7310790953,
+          160.6069336064
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14622313729488110752,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 352338,
+    "source": "images/v1/patch7/objects365_v1_00352338.jpg",
+    "sha256": "29fac3870975ea13f9deff1f4c5dcfcc59c259ff5d9107fe372cd144c64d415b",
+    "width": 576,
+    "height": 512,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 7257098,
+        "box": [
+          224.4987182592,
+          140.27849728,
+          255.2955932736,
+          173.088073728
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 13889970358392500339,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 354552,
+    "source": "images/v1/patch7/objects365_v1_00354552.jpg",
+    "sha256": "ef868b761f99ad066922f26d5ccc87280fe54e5e474c2b51b608ffce88772fe1",
+    "width": 512,
+    "height": 683,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 2814190,
+        "box": [
+          38.8139648512,
+          76.4761962784,
+          89.7427367936,
+          144.041748074
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 909179621507068288,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 465062,
+    "source": "images/v1/patch9/objects365_v1_00465062.jpg",
+    "sha256": "4c321f490064d5dd72d7e06104346a847c33b1638dfa23719ae5df5b0333df51",
+    "width": 769,
+    "height": 512,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 15318257,
+        "box": [
+          303.2515869154,
+          288.1287231488,
+          328.30810547330003,
+          322.8201904128
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 17899782036943335160,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 467187,
+    "source": "images/v1/patch9/objects365_v1_00467187.jpg",
+    "sha256": "ad8b5a1c3e07121ee81b7a17de991ad07b4a90f098b993f02700f35445ff7add",
+    "width": 512,
+    "height": 683,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 1211076,
+        "box": [
+          161.0381469696,
+          199.1365356448,
+          214.47857664,
+          260.0871581983
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 1211077,
+        "box": [
+          362.470703104,
+          134.9835815333,
+          443.5752563712,
+          237.08410641549997
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 1211078,
+        "box": [
+          75.1499633664,
+          50.8031005867,
+          156.1475830272,
+          136.7901611332
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16249424815302976385,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 731795,
+    "source": "images/v1/patch15/objects365_v1_00731795.jpg",
+    "sha256": "50b8c96e830a0e2a342a14b09a39f5a1866a9ac2ed0db92b1e1849f95ee0c8c4",
+    "width": 685,
+    "height": 512,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 7443919,
+        "box": [
+          407.87951661299996,
+          211.0656128,
+          432.34265138050006,
+          253.2352905216
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 1837297142303627,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1476775,
+    "source": "images/v2/patch30/objects365_v2_01476775.jpg",
+    "sha256": "2aa48f8d796c182fcb983458fc2f1481cbc1a332bc7109c07890c3b3bf0f330b",
+    "width": 800,
+    "height": 1202,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 14109715015323539673,
+    "lookalike_refs": [
+      {
+        "category_id": 178,
+        "box": [
+          386.27221679999997,
+          89.97949221319999,
+          524.76342776,
+          241.106689456
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1484188,
+    "source": "images/v2/patch30/objects365_v2_01484188.jpg",
+    "sha256": "39b660d4136fed5d2dcf0d764bf5c1f1cbced8ba8886992ce29efd756d4685ca",
+    "width": 500,
+    "height": 375,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 7596474275410160443,
+    "lookalike_refs": [
+      {
+        "category_id": 178,
+        "box": [
+          203.21783445,
+          14.125122075,
+          240.3961792,
+          52.23880005
+        ]
+      },
+      {
+        "category_id": 178,
+        "box": [
+          301.10614015,
+          336.3331299,
+          337.37719725,
+          369.99786378749997
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1526256,
+    "source": "images/v2/patch31/objects365_v2_01526256.jpg",
+    "sha256": "0ba6e1075dac42062b0b6a32358fd02fe0400e3d55368372ce5df618da91d0a6",
+    "width": 375,
+    "height": 500,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 6802646600956445044,
+    "lookalike_refs": [
+      {
+        "category_id": 157,
+        "box": [
+          245.6918335125,
+          361.6074829,
+          307.364624025,
+          426.87750245
+        ]
+      },
+      {
+        "category_id": 157,
+        "box": [
+          289.2392578125,
+          348.21380615000004,
+          342.2489623875,
+          407.55200195000003
+        ]
+      },
+      {
+        "category_id": 157,
+        "box": [
+          320.2396240125,
+          366.63842775,
+          375,
+          424.4929199
+        ]
+      },
+      {
+        "category_id": 157,
+        "box": [
+          181.94873047500002,
+          299.73669435,
+          219.71893308749998,
+          336.1715088
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1528721,
+    "source": "images/v2/patch31/objects365_v2_01528721.jpg",
+    "sha256": "2399b07636474af0d8a07827a562cbafbc7c7e3706223f78b34d92ee7f4e99b5",
+    "width": 1024,
+    "height": 683,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 12655036109706159727,
+    "lookalike_refs": [
+      {
+        "category_id": 83,
+        "box": [
+          447.8555908096,
+          402.96606448570003,
+          539.6018066432,
+          474.78759766459996
+        ]
+      },
+      {
+        "category_id": 83,
+        "box": [
+          116.21728512,
+          307.3714599283,
+          218.3717041152,
+          409.9099121165
+        ]
+      },
+      {
+        "category_id": 83,
+        "box": [
+          188.0325927936,
+          358.0645751809,
+          290.5710449664,
+          460.2189941588
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1537311,
+    "source": "images/v2/patch31/objects365_v2_01537311.jpg",
+    "sha256": "dd5c695ec5141fe8b389f904272a7ae585cfbb90ce1b2876c8a2a1817ee07c85",
+    "width": 500,
+    "height": 375,
+    "category": "globe",
+    "query": "globe",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17940285449472237760,
+    "lookalike_refs": [
+      {
+        "category_id": 157,
+        "box": [
+          217.71240235,
+          305.817749025,
+          265.8452759,
+          344.7091064625
+        ]
+      },
+      {
+        "category_id": 157,
+        "box": [
+          166.11389160000002,
+          303.1223144625,
+          214.24682615,
+          341.6286010875
+        ]
+      },
+      {
+        "category_id": 157,
+        "box": [
+          188.0625,
+          291.95544435,
+          225.02856445,
+          331.23187256250003
+        ]
+      },
+      {
+        "category_id": 157,
+        "box": [
+          232.72985839999998,
+          294.2658081,
+          273.54650879999997,
+          330.46179198749996
+        ]
+      },
+      {
+        "category_id": 157,
+        "box": [
+          247.74731445,
+          277.3230591,
+          285.0984497,
+          310.05340575
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 171081,
+    "source": "images/v1/patch3/objects365_v1_00171081.jpg",
+    "sha256": "6c78242d6b73fda2ee5412305d254f81559736470438e54dd9bcb25c94807d27",
+    "width": 683,
+    "height": 512,
+    "category": "comb",
+    "query": "hair comb",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 3473464747396980950,
+    "lookalike_refs": [
+      {
+        "category_id": 55,
+        "box": [
+          399.1273193332,
+          378.9788818432,
+          456.3695068506,
+          482.96893312
+        ]
+      },
+      {
+        "category_id": 55,
+        "box": [
+          119.9188842559,
+          323.4234008576,
+          195.622314459,
+          373.7326049792
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 338877,
+    "source": "images/v1/patch7/objects365_v1_00338877.jpg",
+    "sha256": "23b3423b267f75be60fdfd537601af5be48deb92bd7050b0b484dceab5f14f76",
+    "width": 512,
+    "height": 760,
+    "category": "comb",
+    "query": "hair comb",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 11109936271526003585,
+    "lookalike_refs": [
+      {
+        "category_id": 257,
+        "box": [
+          184.9937744384,
+          674.3564453480001,
+          259.8666992128,
+          754.344848664
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1170420,
+    "source": "images/v2/patch22/objects365_v2_01170420.jpg",
+    "sha256": "75c2e44b3c8003ab1f8737d998040122a06cdc5b4d93e539ea52d082c19b51d0",
+    "width": 768,
+    "height": 1024,
+    "category": "comb",
+    "query": "hair comb",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 11981553198150719704,
+    "lookalike_refs": [
+      {
+        "category_id": 257,
+        "box": [
+          417.1965331968,
+          611.89270016,
+          485.075683584,
+          862.0756836352
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1461317,
+    "source": "images/v2/patch30/objects365_v2_01461317.jpg",
+    "sha256": "7a6f0ee654d04c3d5c73b8689be8d696f62494ef6803cec8f73b80d08f81bb76",
+    "width": 846,
+    "height": 1024,
+    "category": "comb",
+    "query": "hair comb",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 8278046187949868654,
+    "lookalike_refs": [
+      {
+        "category_id": 257,
+        "box": [
+          523.4366727198001,
+          517.904784384,
+          603.8655786846,
+          596.9819441152
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 1482347,
+    "source": "images/v2/patch30/objects365_v2_01482347.jpg",
+    "sha256": "9505aaa52ad0151dccbae570da14a0d831fb50094fb622a7c0490d25a4af2766",
+    "width": 500,
+    "height": 375,
+    "category": "comb",
+    "query": "hair comb",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 6366564665201844616,
+    "lookalike_refs": [
+      {
+        "category_id": 171,
+        "box": [
+          186.02301025,
+          120.1798705875,
+          272.00195310000004,
+          196.0338745125
+        ]
+      },
+      {
+        "category_id": 171,
+        "box": [
+          160.3300781,
+          103.8171997125,
+          265.4772339,
+          149.23193358749998
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1515607,
+    "source": "images/v2/patch31/objects365_v2_01515607.jpg",
+    "sha256": "f806cefb0d548db54c04a1eec4bf715e9a63ebdded2f048de1963653cb597995",
+    "width": 357,
+    "height": 500,
+    "category": "comb",
+    "query": "hair comb",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 1051759130414194334,
+    "lookalike_refs": [
+      {
+        "category_id": 257,
+        "box": [
+          164.5169067255,
+          279.8911133,
+          198.06951906,
+          343.2682495
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 70357,
+    "source": "images/v1/patch1/objects365_v1_00070357.jpg",
+    "sha256": "811153861c032c01f0e56ea8da25da5a7a7b3cc7e77de8235127d08b15d59921",
+    "width": 512,
+    "height": 683,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 5098180,
+        "box": [
+          9.6019897344,
+          301.6802368246,
+          59.5713501184,
+          337.6583251873
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16177219168838371597,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 111057,
+    "source": "images/v1/patch2/objects365_v1_00111057.jpg",
+    "sha256": "7827fc38bceacaa682de49937fe085cdf1da619392c30db06a8167e62da8bc3a",
+    "width": 683,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 5451521430582086368,
+    "lookalike_refs": [
+      {
+        "category_id": 8,
+        "box": [
+          313.0512084954,
+          65.5480956928,
+          377.9871826295,
+          98.5791015424
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 121916,
+    "source": "images/v1/patch2/objects365_v1_00121916.jpg",
+    "sha256": "7502be8c5209b2f7fe35961524d6a0900a634d088a87d4b34885573dd5c3bd91",
+    "width": 683,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 4938700,
+        "box": [
+          306.5726318024,
+          21.4949950976,
+          343.9809569981,
+          79.1038208
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14142995235607143893,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 157751,
+    "source": "images/v1/patch3/objects365_v1_00157751.jpg",
+    "sha256": "d5377bc5e4110f11a944a3eb5e8f5af20f9e4ecb023087a26eeefd49c70d0842",
+    "width": 685,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6286222,
+        "box": [
+          0.6653442675,
+          281.9863891456,
+          53.306396476500005,
+          342.6235351552
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 9686248943210376325,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 158266,
+    "source": "images/v1/patch3/objects365_v1_00158266.jpg",
+    "sha256": "8408808c41146ccfab815e20ed5c195f46de8e5d480a635a2298a22c9fb648cf",
+    "width": 530,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 18823639,
+        "box": [
+          395.564758318,
+          372.4158935552,
+          449.569458012,
+          403.7141113344
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 4247585459229521269,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 158465,
+    "source": "images/v1/patch3/objects365_v1_00158465.jpg",
+    "sha256": "fd183630dd9344821aa41167c25f7051654e1987f844d5366db842b156b6e1d3",
+    "width": 791,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 22675787,
+        "box": [
+          17.5112304556,
+          264.1697997824,
+          101.3070068598,
+          322.3071288832
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 6625204518899001254,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 184135,
+    "source": "images/v1/patch3/objects365_v1_00184135.jpg",
+    "sha256": "891512eacf6f9ac99b505ec3dab9f0dd4909cebf52962db77a688bdc5f99b9b4",
+    "width": 681,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 11883158,
+        "box": [
+          135.3943481256,
+          207.8710327296,
+          294.1865234661,
+          376.3287963648
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 12804772999010568648,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 342651,
+    "source": "images/v1/patch7/objects365_v1_00342651.jpg",
+    "sha256": "a87b6a7d65b325418de0c32031d948345c65e3a5dbc987904eb68499e668b78a",
+    "width": 683,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 1582768,
+        "box": [
+          98.54132077,
+          177.4091796992,
+          173.4679565638,
+          232.355346688
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 10271445769215854897,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 342685,
+    "source": "images/v1/patch7/objects365_v1_00342685.jpg",
+    "sha256": "a1821f68e7fb47ea20c7fea70b4f2876dea8c5d3a04582b829d486fa4194f5df",
+    "width": 911,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 7005165,
+        "box": [
+          333.8647460723,
+          352.3667602432,
+          437.54858402630003,
+          424.1478881792
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 7005175,
+        "box": [
+          799.9517822573,
+          0.7223510528,
+          854.8508301149,
+          98.3207397376
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 2170201502921644537,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 423712,
+    "source": "images/v1/patch9/objects365_v1_00423712.jpg",
+    "sha256": "3b387bef755b18e462dbf2d46b565da45a6abdddd0acc76765896653b68c9801",
+    "width": 500,
+    "height": 667,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 15368627,
+        "box": [
+          200.28393555,
+          405.5335693186,
+          239.64172365,
+          429.2967529059
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 10516451280915806448,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 439015,
+    "source": "images/v1/patch9/objects365_v1_00439015.jpg",
+    "sha256": "d7b6dd75c14309771c0ec8b4f35e6517ef4b19ae5da601e167536cd7faab8017",
+    "width": 640,
+    "height": 480,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 4484666813403954680,
+    "lookalike_refs": [
+      {
+        "category_id": 8,
+        "box": [
+          413.655502464,
+          118.74550228800001,
+          467.18864492800003,
+          155.13131006400002
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 446880,
+    "source": "images/v1/patch9/objects365_v1_00446880.jpg",
+    "sha256": "304742c2c8d3f7f20d90dda7a43815479d2ffaef5b82cb8b1abc12321bbfcbbb",
+    "width": 683,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6578812,
+        "box": [
+          562.9407959212,
+          328.5006103552,
+          657.9427490163,
+          405.3807983616
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 7143770902787673732,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 464429,
+    "source": "images/v1/patch9/objects365_v1_00464429.jpg",
+    "sha256": "3dc2fa12e2e89c6fe9ef6195986341662d9dc13b5145abbbe3e1a39d3bec462e",
+    "width": 512,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 24223803,
+        "box": [
+          364.0787963904,
+          191.0806884864,
+          435.2549438464,
+          232.6733398528
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 18005285314339106526,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1186483,
+    "source": "images/v2/patch23/objects365_v2_01186483.jpg",
+    "sha256": "7f0402df3351f6050bda97b04573d251eb55be7b450c83f4c8c9b5d2f31016e7",
+    "width": 768,
+    "height": 1024,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 3567919421065764827,
+    "lookalike_refs": [
+      {
+        "category_id": 8,
+        "box": [
+          382.64916994559997,
+          100.3834228736,
+          519.0609130752,
+          182.3699951616
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1477184,
+    "source": "images/v2/patch30/objects365_v2_01477184.jpg",
+    "sha256": "505c22060f611de61909b83b2a451e60315df107c545b4e4a6b2087f11c386b2",
+    "width": 1024,
+    "height": 683,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 14497634015643795648,
+    "lookalike_refs": [
+      {
+        "category_id": 116,
+        "box": [
+          470.974609408,
+          33.9236449893,
+          572.6796874752,
+          182.35803222839996
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 1486733,
+    "source": "images/v2/patch30/objects365_v2_01486733.jpg",
+    "sha256": "b4401eb5e4723dd5a0e3644250603b62e520b81ad0186d606c77b4c2d6bbb0a8",
+    "width": 500,
+    "height": 375,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 13893711663693981238,
+    "lookalike_refs": [
+      {
+        "category_id": 8,
+        "box": [
+          34.73205565,
+          162.26086425,
+          66.34204100000001,
+          210.3943481625
+        ]
+      },
+      {
+        "category_id": 8,
+        "box": [
+          174.11724855,
+          61.45007325,
+          227.9216919,
+          99.54943848750001
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 1966603,
+    "source": "images/v2/patch42/objects365_v2_01966603.jpg",
+    "sha256": "c35c019b95c768204f002b46b349f3804a9a9a468e6df5dd91e1119bec92a76c",
+    "width": 375,
+    "height": 500,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 25218090,
+        "box": [
+          271.113586425,
+          299.18292235,
+          315.7619018625,
+          325.5524292
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 2021992426467368478,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 1975334,
+    "source": "images/v2/patch42/objects365_v2_01975334.jpg",
+    "sha256": "66c881057feadd7585d93b3e9ff0d5a57d4ad34ebeb21984d71b2a40de8c8625",
+    "width": 500,
+    "height": 375,
+    "category": "head phone",
+    "query": "headphones",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 3908396375540335363,
+    "lookalike_refs": [
+      {
+        "category_id": 8,
+        "box": [
+          226.70953369999998,
+          0.24539186250000003,
+          386.0569458,
+          54.1599426375
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 110117,
+    "source": "images/v1/patch2/objects365_v1_00110117.jpg",
+    "sha256": "5e710814a48a86954cde4c36c50f89e31905cb4dfa3a0d2449acbbea19c72fc5",
+    "width": 683,
+    "height": 512,
+    "category": "key",
+    "query": "key",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 3349969983816702367,
+    "lookalike_refs": [
+      {
+        "category_id": 101,
+        "box": [
+          82.2512206818,
+          56.5642700288,
+          150.6776122906,
+          128.0591430656
+        ]
+      },
+      {
+        "category_id": 101,
+        "box": [
+          180.5529174586,
+          72.1972656128,
+          252.1452637039,
+          139.1520385536
+        ]
+      },
+      {
+        "category_id": 101,
+        "box": [
+          162.5823974325,
+          118.8627319296,
+          200.5524292046,
+          197.9910888448
+        ]
+      },
+      {
+        "category_id": 101,
+        "box": [
+          258.5079345456,
+          89.034851072,
+          315.0457764006,
+          151.6303100416
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 339552,
+    "source": "images/v1/patch7/objects365_v1_00339552.jpg",
+    "sha256": "7a613918c787441ca879fe4e24a91eda89e8c1376e1ca25ae52bdfc199ac4465",
+    "width": 767,
+    "height": 512,
+    "category": "key",
+    "query": "key",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 10127919853350972644,
+    "lookalike_refs": [
+      {
+        "category_id": 170,
+        "box": [
+          199.95196535210002,
+          369.5493164032,
+          301.0874023313,
+          486.814086912
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 356785,
+    "source": "images/v1/patch7/objects365_v1_00356785.jpg",
+    "sha256": "6320e6c8c7ab5441fd6b2b20c4c12aff57f19676484c84fad8144da70f0c8ece",
+    "width": 512,
+    "height": 768,
+    "category": "key",
+    "query": "key",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 15557586628605725168,
+    "lookalike_refs": [
+      {
+        "category_id": 101,
+        "box": [
+          209.59185792,
+          458.31835937280005,
+          294.2285766656,
+          597.0418701312001
+        ]
+      },
+      {
+        "category_id": 101,
+        "box": [
+          264.9714355712,
+          442.6448974848,
+          343.3387451392,
+          576.3918457344
+        ]
+      },
+      {
+        "category_id": 101,
+        "box": [
+          325.5755004928,
+          429.06127933439996,
+          401.8530883584,
+          550.269409152
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 450236,
+    "source": "images/v1/patch9/objects365_v1_00450236.jpg",
+    "sha256": "22b04d1ab56ff5c23cf783c4fae68869dab736bcff9cfac661a60aac065f75ef",
+    "width": 512,
+    "height": 770,
+    "category": "key",
+    "query": "key",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 13035350876408892813,
+    "lookalike_refs": [
+      {
+        "category_id": 101,
+        "box": [
+          20.0846557696,
+          182.542053232,
+          110.2232666112,
+          297.38537598
+        ]
+      },
+      {
+        "category_id": 101,
+        "box": [
+          212.383789056,
+          222.403991733,
+          243.7789917184,
+          308.74084472000004
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1185703,
+    "source": "images/v2/patch23/objects365_v2_01185703.jpg",
+    "sha256": "c3a0b7be8c8088e3f6a534420d892582e62539ac6eaf50ef1256c107d2ca99f1",
+    "width": 500,
+    "height": 375,
+    "category": "key",
+    "query": "key",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 5208633630792882204,
+    "lookalike_refs": [
+      {
+        "category_id": 170,
+        "box": [
+          155.1591797,
+          191.6699829,
+          307.4810791,
+          325.738403325
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1424360,
+    "source": "images/v2/patch29/objects365_v2_01424360.jpg",
+    "sha256": "6384fb51d797dba7494156c3d8cd3af4cda5fdb8093d1b05f62ec3ab3ca9e19c",
+    "width": 681,
+    "height": 1024,
+    "category": "key",
+    "query": "key",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 16191621957905703392,
+    "lookalike_refs": [
+      {
+        "category_id": 101,
+        "box": [
+          552.4095458922001,
+          221.2390136832,
+          585.6545410359,
+          470.858276352
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 1504193,
+    "source": "images/v2/patch31/objects365_v2_01504193.jpg",
+    "sha256": "a374c41cd3104d619324b20c23544c13a2cab44073def82755f5698b83e7ac65",
+    "width": 1024,
+    "height": 1024,
+    "category": "key",
+    "query": "key",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 2034698714830735131,
+    "lookalike_refs": [
+      {
+        "category_id": 170,
+        "box": [
+          51.685436928,
+          73.5689320448,
+          974.2796116991999,
+          960.3728155648
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 1965302,
+    "source": "images/v2/patch42/objects365_v2_01965302.jpg",
+    "sha256": "2e7765ed424ad11742e4ff0344729fa8f12b113fbddbed05427d51c70d081093",
+    "width": 1024,
+    "height": 768,
+    "category": "key",
+    "query": "key",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17651001980716763090,
+    "lookalike_refs": [
+      {
+        "category_id": 170,
+        "box": [
+          11.49401856,
+          318.3142089984,
+          130.5545654272,
+          406.52722168319997
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1968765,
+    "source": "images/v2/patch42/objects365_v2_01968765.jpg",
+    "sha256": "f74a3af33c69716d026c85bae3710214df4ebb70bcf6c062ba3fb2ec46df1a6b",
+    "width": 375,
+    "height": 500,
+    "category": "key",
+    "query": "key",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 3406639848880350385,
+    "lookalike_refs": [
+      {
+        "category_id": 101,
+        "box": [
+          62.438171399999995,
+          209.85601805000002,
+          113.8453369125,
+          245.41259765
+        ]
+      },
+      {
+        "category_id": 101,
+        "box": [
+          29.8497314625,
+          50.3397217,
+          84.614074725,
+          89.6819458
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 51469,
+    "source": "images/v1/patch1/objects365_v1_00051469.jpg",
+    "sha256": "1a3b30b5f59e60555e07aaacae75a615ff7da69c193ea5fdc5d6a3cba4c7f5e8",
+    "width": 683,
+    "height": 512,
+    "category": "cell phone",
+    "query": "mobile phone",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 5589588,
+        "box": [
+          283.1857909818,
+          355.5127563264,
+          307.8830566388,
+          395.4601440256
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16805722869539076336,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 77015,
+    "source": "images/v1/patch1/objects365_v1_00077015.jpg",
+    "sha256": "7477376e8bea3d7e6424b9f39f468aa99464200e881cc57733ff28b221002585",
+    "width": 683,
+    "height": 512,
+    "category": "cell phone",
+    "query": "mobile phone",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 4882922,
+        "box": [
+          397.4038085838,
+          463.1017456128,
+          424.77917481770004,
+          492.8370971648
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 5276303510599117032,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 90364,
+    "source": "images/v1/patch1/objects365_v1_00090364.jpg",
+    "sha256": "6dba3c4117fd822056fa3bf45f42d6c747b1fa8b3a92b4252b1da33258d284f7",
+    "width": 683,
+    "height": 512,
+    "category": "cell phone",
+    "query": "mobile phone",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 9767814180026951214,
+    "lookalike_refs": [
+      {
+        "category_id": 124,
+        "box": [
+          573.2832031273,
+          242.0632324096,
+          632.1484374898,
+          279.0251464704
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 128642,
+    "source": "images/v1/patch2/objects365_v1_00128642.jpg",
+    "sha256": "9a5225a34b321520bf3cc532591612a7566cb1d95b56a8915dd30751c87d3380",
+    "width": 683,
+    "height": 512,
+    "category": "cell phone",
+    "query": "mobile phone",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 8125116,
+        "box": [
+          419.2601318477,
+          454.6368408064,
+          445.3668212787,
+          478.11096192
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 13326416534054711601,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 141821,
+    "source": "images/v1/patch3/objects365_v1_00141821.jpg",
+    "sha256": "cd2906c9499ef964e4e9f37b838516916338a3c578e2ebe90b06a55491f8872f",
+    "width": 683,
+    "height": 512,
+    "category": "cell phone",
+    "query": "mobile phone",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 25316209,
+        "box": [
+          506.0139160368,
+          344.3226318336,
+          561.3499756115,
+          379.184448256
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 25316210,
+        "box": [
+          543.89941406,
+          360.4491577344,
+          596.5477295076,
+          395.7852783104
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 2531318792280049218,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 168018,
+    "source": "images/v1/patch3/objects365_v1_00168018.jpg",
+    "sha256": "47c188006679496fd6fb11e7b7b8cf4c197b11947e129e1ac40b6be4144d768c",
+    "width": 512,
+    "height": 764,
+    "category": "cell phone",
+    "query": "mobile phone",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 9408642919905328105,
+    "lookalike_refs": [
+      {
+        "category_id": 124,
+        "box": [
+          355.6605834752,
+          330.2619628604,
+          436.4605712896,
+          410.71569827
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 181234,
+    "source": "images/v1/patch3/objects365_v1_00181234.jpg",
+    "sha256": "dd743a75e33f24f89d766d59e8333be946142b9b0d6f612e57121cb8c07bd678",
+    "width": 683,
+    "height": 512,
+    "category": "cell phone",
+    "query": "mobile phone",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 4857572,
+        "box": [
+          449.9495849682,
+          133.5294189568,
+          473.6204833715,
+          169.430297856
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 4857574,
+        "box": [
+          481.2290039267,
+          228.2129516544,
+          520.7932128852,
+          252.052917504
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 11791308247083305416,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 324925,
+    "source": "images/v1/patch7/objects365_v1_00324925.jpg",
+    "sha256": "37ab603d5beea887f4efa4f9e3e383a29694f4c3c4763110359ee5b073c6d225",
+    "width": 683,
+    "height": 512,
+    "category": "cell phone",
+    "query": "mobile phone",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 18382606,
+        "box": [
+          546.8962402068,
+          322.7243041792,
+          570.524169919,
+          354.9204711936
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 8174374658470532704,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 365598,
+    "source": "images/v1/patch7/objects365_v1_00365598.jpg",
+    "sha256": "e406ef82a541df27c5c7be8ef8aef3f057d36f23ca1a7eed57df6bc702f333ad",
+    "width": 683,
+    "height": 512,
+    "category": "cell phone",
+    "query": "mobile phone",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 10576672678770768344,
+    "lookalike_refs": [
+      {
+        "category_id": 133,
+        "box": [
+          142.4295043765,
+          101.9130249216,
+          179.3020019341,
+          160.2647094784
+        ]
+      },
+      {
+        "category_id": 124,
+        "box": [
+          384.63134768659995,
+          202.6145629696,
+          446.93457032649997,
+          237.4103393792
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 438610,
+    "source": "images/v1/patch9/objects365_v1_00438610.jpg",
+    "sha256": "f28f7b92193ece14b1799d7ddc676c930323a3ed6ab5eb2611dda3f9eeddb0f6",
+    "width": 512,
+    "height": 766,
+    "category": "cell phone",
+    "query": "mobile phone",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 1153828,
+        "box": [
+          442.0272216576,
+          708.1099853178,
+          511.4831542784,
+          741.1787109544
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 2550140651975578824,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 470237,
+    "source": "images/v1/patch9/objects365_v1_00470237.jpg",
+    "sha256": "f2d07cb63edcc7d6ce1df612286b3c669039b10628dbc965b61a1bb83cc408ea",
+    "width": 683,
+    "height": 512,
+    "category": "cell phone",
+    "query": "mobile phone",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 10438361,
+        "box": [
+          386.968017588,
+          363.3401489408,
+          421.01403807779997,
+          427.5038452224
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 3541842741361316635,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1176332,
+    "source": "images/v2/patch22/objects365_v2_01176332.jpg",
+    "sha256": "760a26088ea8d734bdf6bf863527caea8382f4f8e09e22aaccf2c13fe793378a",
+    "width": 1500,
+    "height": 2000,
+    "category": "cell phone",
+    "query": "mobile phone",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6510617,
+        "box": [
+          484.4207763,
+          897.1333008,
+          555.5659179,
+          946.18042
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 2002847869297882612,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 1954648,
+    "source": "images/v2/patch42/objects365_v2_01954648.jpg",
+    "sha256": "2d51fea5b473b749909a3266170f13d2204b2cd2bace8a2b7663621e6a9b7273",
+    "width": 500,
+    "height": 375,
+    "category": "cell phone",
+    "query": "mobile phone",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 1695233239954020600,
+    "lookalike_refs": [
+      {
+        "category_id": 244,
+        "box": [
+          189.81506349999998,
+          136.9149475125,
+          274.86810305,
+          217.89630127499998
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1977594,
+    "source": "images/v2/patch42/objects365_v2_01977594.jpg",
+    "sha256": "75fec1682d9b3089ee8137a1dcce521a5bd4ad35a79365a84eef23aa0ac2bc0d",
+    "width": 1600,
+    "height": 1067,
+    "category": "cell phone",
+    "query": "mobile phone",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 8138199282640716555,
+    "lookalike_refs": [
+      {
+        "category_id": 244,
+        "box": [
+          933.45629888,
+          647.9512939493001,
+          1151.395752,
+          751.5216064675001
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 88542,
+    "source": "images/v1/patch1/objects365_v1_00088542.jpg",
+    "sha256": "ada40a952f15f525bc105e9d3dc2a7029945f697c9a49fd966bc7175865aa77d",
+    "width": 682,
+    "height": 512,
+    "category": "pen/pencil",
+    "query": "pen or pencil",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 2312603,
+        "box": [
+          361.6545410456,
+          447.2583618048,
+          407.16870119199996,
+          473.0496826368
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 2391441308637333127,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 119393,
+    "source": "images/v1/patch2/objects365_v1_00119393.jpg",
+    "sha256": "29f25eb862db5e31e3b6825b74be878e34708706e993a33207cffa3d1ab8d3d6",
+    "width": 769,
+    "height": 512,
+    "category": "pen/pencil",
+    "query": "pen or pencil",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 652073,
+        "box": [
+          355.44628903660004,
+          422.260559104,
+          385.91345214480003,
+          446.0331420672
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 3599480153425115164,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 128491,
+    "source": "images/v1/patch2/objects365_v1_00128491.jpg",
+    "sha256": "eff981e7a40a45f4f20bd82f3b644d57965b31b384a1da2c8834d8009ed1877f",
+    "width": 683,
+    "height": 512,
+    "category": "pen/pencil",
+    "query": "pen or pencil",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 2554440,
+        "box": [
+          390.99914553609995,
+          362.9452514816,
+          420.64086914359996,
+          387.171630848
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 2111245858351282280,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 149105,
+    "source": "images/v1/patch3/objects365_v1_00149105.jpg",
+    "sha256": "96d3b44ceaba8145751554d96ad0d5222ead75319440e1de266f4f6a51880c6e",
+    "width": 683,
+    "height": 512,
+    "category": "pen/pencil",
+    "query": "pen or pencil",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 10214522,
+        "box": [
+          214.845397952,
+          290.0063476736,
+          257.6707763914,
+          315.663024896
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 10214523,
+        "box": [
+          185.3306274476,
+          308.5254516736,
+          205.71319578220002,
+          344.6297607168
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 4720772818632293374,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 176105,
+    "source": "images/v1/patch3/objects365_v1_00176105.jpg",
+    "sha256": "ce73f663a0e1a26405d2fb6ae7f9955854e7616b7b2f01091aa04560a714e28b",
+    "width": 683,
+    "height": 512,
+    "category": "pen/pencil",
+    "query": "pen or pencil",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 22257621,
+        "box": [
+          389.35083008149996,
+          422.7791137792,
+          434.3812255962,
+          468.6136474624
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14737612073814530718,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 335505,
+    "source": "images/v1/patch7/objects365_v1_00335505.jpg",
+    "sha256": "511e8152b7d04393e62edd7d093af034ae530bd2bc94caf4b69370349c7bc293",
+    "width": 512,
+    "height": 683,
+    "category": "pen/pencil",
+    "query": "pen or pencil",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 16270547302884687803,
+    "lookalike_refs": [
+      {
+        "category_id": 227,
+        "box": [
+          371.9387207168,
+          177.05609132659998,
+          411.9934082048,
+          287.20642087839997
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 337310,
+    "source": "images/v1/patch7/objects365_v1_00337310.jpg",
+    "sha256": "37dabfc8e48aa73b6b8ab7e87000c45080a7702ce5d08f92ca202b634f45d418",
+    "width": 622,
+    "height": 512,
+    "category": "pen/pencil",
+    "query": "pen or pencil",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 765594,
+        "box": [
+          157.79150391780001,
+          277.9507446272,
+          190.0637817198,
+          303.68139648
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 471836003894467122,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 367396,
+    "source": "images/v1/patch7/objects365_v1_00367396.jpg",
+    "sha256": "097883675eb0679dcefebfab0afe24d731eaf81500cb705c18761d49dad567cc",
+    "width": 768,
+    "height": 512,
+    "category": "pen/pencil",
+    "query": "pen or pencil",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 17182197,
+        "box": [
+          652.7617187328,
+          484.0624999936,
+          676.5913085952,
+          512
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 559256299600122001,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 439322,
+    "source": "images/v1/patch9/objects365_v1_00439322.jpg",
+    "sha256": "f0f782dc98ccadfa2bbeda135a86c2cdb0fc778b798db03eefe958cb9a627b8f",
+    "width": 683,
+    "height": 512,
+    "category": "pen/pencil",
+    "query": "pen or pencil",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 11412892,
+        "box": [
+          212.16790770389997,
+          422.814514176,
+          254.93109127539998,
+          444.6616821248
+        ],
+        "audit_excluded": true
+      },
+      {
+        "source_annotation_id": 11412893,
+        "box": [
+          202.59411618699997,
+          416.4361572352,
+          242.8041992462,
+          438.1368408064
+        ],
+        "audit_excluded": true
+      },
+      {
+        "source_annotation_id": 11412894,
+        "box": [
+          256.845825223,
+          402.5278320128,
+          295.2640381118,
+          426.0100097536
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 11412895,
+        "box": [
+          245.3572387666,
+          398.9244995072,
+          283.014343229,
+          420.216674816
+        ],
+        "audit_excluded": true
+      }
+    ],
+    "dhash": 6300180431374965498,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 441518,
+    "source": "images/v1/patch9/objects365_v1_00441518.jpg",
+    "sha256": "1cbf590051aed7fd595552163c4429b1640c7113d76df7362c76f5a9e6eda9de",
+    "width": 683,
+    "height": 512,
+    "category": "pen/pencil",
+    "query": "pen or pencil",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 18180667,
+        "box": [
+          565.5478515894,
+          283.3045043712,
+          586.2105712931,
+          305.2271118336
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 18180670,
+        "box": [
+          267.31042481730003,
+          372.6088867328,
+          309.8585815478,
+          399.5409545728
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 7384892454713928617,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 466314,
+    "source": "images/v1/patch9/objects365_v1_00466314.jpg",
+    "sha256": "1e1b7f219fda9f281ec472a911fd47083472775f8131b41ed2ca2e8142373059",
+    "width": 512,
+    "height": 683,
+    "category": "pen/pencil",
+    "query": "pen or pencil",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 10007347119839387276,
+    "lookalike_refs": [
+      {
+        "category_id": 227,
+        "box": [
+          436.4866943488,
+          582.5632324511,
+          492.5199584768,
+          679.2692871431
+        ]
+      },
+      {
+        "category_id": 227,
+        "box": [
+          426.3184814592,
+          568.2844237963001,
+          478.8902587904,
+          667.5866699487
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1217201,
+    "source": "images/v2/patch23/objects365_v2_01217201.jpg",
+    "sha256": "1791d59d171c79bf0f9368bd62351ceccd6a30261434fd3e49c6798fbe56fd94",
+    "width": 1024,
+    "height": 768,
+    "category": "pen/pencil",
+    "query": "pen or pencil",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 1600508874248103718,
+    "lookalike_refs": [
+      {
+        "category_id": 227,
+        "box": [
+          23.6937255936,
+          222.70776368639997,
+          94.5816650752,
+          657.9625244160001
+        ]
+      },
+      {
+        "category_id": 227,
+        "box": [
+          62.1983642624,
+          183.5181884928,
+          188.3623047168,
+          573.911987328
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1477798,
+    "source": "images/v2/patch30/objects365_v2_01477798.jpg",
+    "sha256": "a334f85083ece695698ed195cb45b9b6f765a31944deb835af642bff843ca727",
+    "width": 375,
+    "height": 500,
+    "category": "pen/pencil",
+    "query": "pen or pencil",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 13705716,
+        "box": [
+          109.67019652500001,
+          399.39819335,
+          131.520813,
+          420.91522215
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 3477030399204512057,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1495983,
+    "source": "images/v2/patch30/objects365_v2_01495983.jpg",
+    "sha256": "6c5dc134c7ce6f65d5997ae1c4a03a503e56183320654948649803e4b34b397e",
+    "width": 1024,
+    "height": 683,
+    "category": "pen/pencil",
+    "query": "pen or pencil",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 14757183540328880794,
+    "lookalike_refs": [
+      {
+        "category_id": 293,
+        "box": [
+          121.799072256,
+          288.9481811829,
+          169.6297607168,
+          392.66027830530004
+        ]
+      },
+      {
+        "category_id": 293,
+        "box": [
+          292.4416503808,
+          273.1444091957,
+          352.5858154496,
+          401.8134765781
+        ]
+      },
+      {
+        "category_id": 293,
+        "box": [
+          397.4475098112,
+          275.1163940474,
+          451.6757812224,
+          401.8134765781
+        ]
+      },
+      {
+        "category_id": 293,
+        "box": [
+          506.208496128,
+          231.6942138962,
+          585.5075683328,
+          414.9047851656
+        ]
+      },
+      {
+        "category_id": 293,
+        "box": [
+          630.7524414464,
+          183.0195312518,
+          740.5522460672,
+          417.8891601541
+        ]
+      },
+      {
+        "category_id": 293,
+        "box": [
+          766.0024414208,
+          193.19964597860002,
+          899.798217728,
+          423.70642086770005
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1941079,
+    "source": "images/v2/patch42/objects365_v2_01941079.jpg",
+    "sha256": "3ac3104dd753d1c19ed4aa5d8945112a713573a2ecea49e6b8b50c35618027ee",
+    "width": 1024,
+    "height": 768,
+    "category": "pen/pencil",
+    "query": "pen or pencil",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 24611650,
+        "box": [
+          162.9392090112,
+          518.8129883136,
+          214.8928222208,
+          765.5931396864
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 24611651,
+        "box": [
+          139.6682129408,
+          523.6835937792,
+          200.8221435904,
+          767.7578125056
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 17959079258216766860,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 356619,
+    "source": "images/v1/patch7/objects365_v1_00356619.jpg",
+    "sha256": "e6adf7af823cf9fb392625efe5de5b63210f935c2bb499f36afe7e84bcdefe21",
+    "width": 512,
+    "height": 769,
+    "category": "pencil case",
+    "query": "pencil case",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 16615990464714750311,
+    "lookalike_refs": [
+      {
+        "category_id": 239,
+        "box": [
+          170.2062988288,
+          497.212890601,
+          251.9753417728,
+          588.3448486554
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 1144249,
+    "source": "images/v2/patch22/objects365_v2_01144249.jpg",
+    "sha256": "a579c95e4979bb8e5753ad69b83542c236f705d9ec4e23895784079edacca4b6",
+    "width": 1024,
+    "height": 768,
+    "category": "pencil case",
+    "query": "pencil case",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 8704517690048934386,
+    "lookalike_refs": [
+      {
+        "category_id": 19,
+        "box": [
+          64.2062988288,
+          0,
+          255.999145472,
+          80.9150390784
+        ]
+      },
+      {
+        "category_id": 19,
+        "box": [
+          656.2623291392,
+          0.6539306496,
+          1023.1701659648,
+          491.6016845568
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1476214,
+    "source": "images/v2/patch30/objects365_v2_01476214.jpg",
+    "sha256": "bdff1b05fae7e4a2fd492f791b9dd3f621db0f98e79ca40b607b0d31a68eb062",
+    "width": 768,
+    "height": 1024,
+    "category": "pencil case",
+    "query": "pencil case",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17362159832522954259,
+    "lookalike_refs": [
+      {
+        "category_id": 19,
+        "box": [
+          0,
+          644.8627930112,
+          345.0083007744,
+          1023.7584228352
+        ]
+      },
+      {
+        "category_id": 19,
+        "box": [
+          2.6229248256,
+          669.4168700928,
+          363.2414550528,
+          962.1677246464
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1947978,
+    "source": "images/v2/patch42/objects365_v2_01947978.jpg",
+    "sha256": "bd65a5d16b53fb5d21bdfe9c5a0b8eb84cd93959b841811036fc65773dcccd52",
+    "width": 3000,
+    "height": 1644,
+    "category": "pencil case",
+    "query": "pencil case",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 14327316465057059862,
+    "lookalike_refs": [
+      {
+        "category_id": 239,
+        "box": [
+          2157.7167969,
+          1152.5893554108,
+          2476.6025391,
+          1376.762939514
+        ]
+      },
+      {
+        "category_id": 239,
+        "box": [
+          2175.2377929,
+          1319.4299316084,
+          2477.4780273,
+          1594.5122071128
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 65205,
+    "source": "images/v1/patch1/objects365_v1_00065205.jpg",
+    "sha256": "872787c8df449ea12440986dda9c7c36794969c15f88812be6ba12ef4ff8474a",
+    "width": 683,
+    "height": 512,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 5277967,
+        "box": [
+          552.1070556584,
+          271.9387207168,
+          605.9230957279,
+          294.5281982464
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 8102103498739141563,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 74608,
+    "source": "images/v1/patch1/objects365_v1_00074608.jpg",
+    "sha256": "230ee84780829030bb7185845bf57c0286d5710f37c018386c03aabaf9e9e29f",
+    "width": 683,
+    "height": 512,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 25136312,
+        "box": [
+          88.00787354629999,
+          229.8126831104,
+          111.4946899262,
+          282.423156736
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 15001686595721559660,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 149694,
+    "source": "images/v1/patch3/objects365_v1_00149694.jpg",
+    "sha256": "345f966f5b3024cb77573f6b337e491d4452d42d7e49e8404ad5ca027b45ce74",
+    "width": 839,
+    "height": 512,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 2372856,
+        "box": [
+          487.36047362909994,
+          422.8712158208,
+          512.5848388994,
+          497.84368896
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 2372857,
+        "box": [
+          469.8435058454,
+          418.66711424,
+          491.91491700229994,
+          498.1940307456
+        ],
+        "audit_excluded": true
+      }
+    ],
+    "dhash": 1085149976105372828,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 155152,
+    "source": "images/v1/patch3/objects365_v1_00155152.jpg",
+    "sha256": "879183f73e7fb7a849c73c0774a07e26dc11f62b246df5559b6d12970d64fe6f",
+    "width": 683,
+    "height": 512,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 10890656,
+        "box": [
+          3.7677001755000004,
+          377.43072512,
+          124.9317626876,
+          407.5906372096
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 10890657,
+        "box": [
+          26.3220824966,
+          385.2985229312,
+          128.6034545776,
+          407.5906372096
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 10890658,
+        "box": [
+          23.1749267521,
+          391.5927734272,
+          137.25799557489998,
+          418.6055298048
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 10890660,
+        "box": [
+          38.532348608999996,
+          399.905944832,
+          145.3119506989,
+          429.8950805504
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16245463905004166798,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 170620,
+    "source": "images/v1/patch3/objects365_v1_00170620.jpg",
+    "sha256": "eabb67cf8a3b42e21d18e2d52d9eb2b7a2988c2089f0988e6a3c9a2614bd166b",
+    "width": 857,
+    "height": 512,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 9510545,
+        "box": [
+          586.5405273785,
+          479.7879028224,
+          621.8637695044,
+          511.6468506112
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 9510547,
+        "box": [
+          832.2341308472,
+          490.9483642368,
+          857,
+          511.8828735488
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 9510549,
+        "box": [
+          819.1336670218,
+          466.82342528,
+          856.8729248113,
+          494.431335424
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14178771638946795212,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 179009,
+    "source": "images/v1/patch3/objects365_v1_00179009.jpg",
+    "sha256": "1ccac11872b0d760b89f633e35273147ef827b78b441ac041ccb5f7adf169de6",
+    "width": 683,
+    "height": 512,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 14233015,
+        "box": [
+          103.7279662859,
+          278.5388793856,
+          144.1839599435,
+          301.088073728
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14296129512583317732,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 184141,
+    "source": "images/v1/patch3/objects365_v1_00184141.jpg",
+    "sha256": "3cf6d99d0efef8ecfcc18384f2922d83615094edb97f35eee6cdab764e4488c0",
+    "width": 500,
+    "height": 540,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 8493135,
+        "box": [
+          289.83087159999997,
+          326.666748042,
+          336.53619385,
+          351.38073731400004
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 6696331900118008380,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 333164,
+    "source": "images/v1/patch7/objects365_v1_00333164.jpg",
+    "sha256": "5ed269798cc55c879d8e1f3822795df7dc3270e583aaf74c1996cbafb19abbdb",
+    "width": 640,
+    "height": 480,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 2274853103731498924,
+    "lookalike_refs": [
+      {
+        "category_id": 124,
+        "box": [
+          0,
+          284.46997070400005,
+          46.447875968,
+          387.911926272
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 353676,
+    "source": "images/v1/patch7/objects365_v1_00353676.jpg",
+    "sha256": "40aa34887465312567f53ff1d6dbebf5efda0deb71be1723a9dcf54da3bb51db",
+    "width": 766,
+    "height": 512,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 10272338795973474023,
+    "lookalike_refs": [
+      {
+        "category_id": 124,
+        "box": [
+          65.4415283236,
+          285.8536987136,
+          179.06628417000002,
+          357.3383789056
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 356924,
+    "source": "images/v1/patch7/objects365_v1_00356924.jpg",
+    "sha256": "a9cd1c747d95f3a1f5f093b9e68e5e18dd03caca9cfa38d20a465863c11c5be2",
+    "width": 766,
+    "height": 512,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 21786744,
+        "box": [
+          433.7617187218,
+          428.5241699328,
+          479.78735350840003,
+          452.098266624
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 5071162868679362696,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 362370,
+    "source": "images/v1/patch7/objects365_v1_00362370.jpg",
+    "sha256": "ee90f5022c03be860d1c9522f8ff5be13f4eff070bda88a6fc798f03250fa270",
+    "width": 683,
+    "height": 512,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 11295044,
+        "box": [
+          515.8812255743,
+          446.0820312576,
+          617.3093261651,
+          511.4624633856
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 7414851813946616482,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 423815,
+    "source": "images/v1/patch9/objects365_v1_00423815.jpg",
+    "sha256": "798cc542e74556540cb785c26889bc4c480cc517cd20393ff33e7afb5ca0984a",
+    "width": 512,
+    "height": 911,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17348095509589270078,
+    "lookalike_refs": [
+      {
+        "category_id": 124,
+        "box": [
+          237.57275392,
+          348.52172850629995,
+          274.4660034048,
+          441.1419677731
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 445953,
+    "source": "images/v1/patch9/objects365_v1_00445953.jpg",
+    "sha256": "2a2571b24f99945c4aa98a0d5b02faea4f853c9b89c717709072dd956aa3c540",
+    "width": 721,
+    "height": 512,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 19687987,
+        "box": [
+          416.30041500600004,
+          475.0139160064,
+          456.6304931461,
+          501.9933471744
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 2170197523070130038,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 445998,
+    "source": "images/v1/patch9/objects365_v1_00445998.jpg",
+    "sha256": "029161a2686442034b1cc0ba7ab5ea4be01e9420aa07d545245dfff6bda4523d",
+    "width": 681,
+    "height": 512,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 22233394,
+        "box": [
+          150.3487548909,
+          316.6474609152,
+          170.8135986645,
+          336.6946411008
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 5498418250194971980,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 447489,
+    "source": "images/v1/patch9/objects365_v1_00447489.jpg",
+    "sha256": "40e22a492bec52ede69014a14a3215a6934beb2ff0267c6fd98a12d1f4d324c6",
+    "width": 772,
+    "height": 512,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 5228152,
+        "box": [
+          56.0286865136,
+          213.8165283328,
+          88.35693357800001,
+          266.2252197376
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 17469874665551219918,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 457791,
+    "source": "images/v1/patch9/objects365_v1_00457791.jpg",
+    "sha256": "d357bb914a97bacd3e102c4f34e947c963900481a57896280697fb7b05530bae",
+    "width": 683,
+    "height": 512,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 10834197,
+        "box": [
+          0.26684570950000003,
+          458.2694091776,
+          64.5984497405,
+          508.0103759872
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14252656533860279488,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 461122,
+    "source": "images/v1/patch9/objects365_v1_00461122.jpg",
+    "sha256": "f2f126dd5261661b7965b5f73f021869791bcb4e77895fa591ef60d34d04eadc",
+    "width": 683,
+    "height": 512,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 22739189,
+        "box": [
+          338.3340454318,
+          357.6989746176,
+          362.9753417659,
+          381.087341312
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16827973531806266323,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 1465450,
+    "source": "images/v2/patch30/objects365_v2_01465450.jpg",
+    "sha256": "55a6b1eab41fa6786624ae0e9be699e5ad3df5378e52ec381b362a30bdd36ccd",
+    "width": 1024,
+    "height": 768,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 13413676,
+        "box": [
+          275.2536621056,
+          474.029296896,
+          338.4897461248,
+          514.0247802624
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 11012581392155213052,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1973589,
+    "source": "images/v2/patch42/objects365_v2_01973589.jpg",
+    "sha256": "8b10bb82cd59960861e363744deb8a3ba12ed26414586490344315340e7bb50d",
+    "width": 1024,
+    "height": 759,
+    "category": "remote",
+    "query": "remote control",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 2740870197210560752,
+    "lookalike_refs": [
+      {
+        "category_id": 124,
+        "box": [
+          686.8492361728,
+          378.8236773387,
+          793.220715008,
+          486.9486035634
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 50172,
+    "source": "images/v1/patch1/objects365_v1_00050172.jpg",
+    "sha256": "af436ecc5faf16d057fe4b35cf0c191f18e5dd4306dc4966828f26989427478d",
+    "width": 512,
+    "height": 683,
+    "category": "stapler",
+    "query": "stapler",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 11461977762748467592,
+    "lookalike_refs": [
+      {
+        "category_id": 133,
+        "box": [
+          103.917907712,
+          531.1083984433,
+          175.7510375936,
+          588.5749511875
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 53050,
+    "source": "images/v1/patch1/objects365_v1_00053050.jpg",
+    "sha256": "27c222daa8b18b12b3bbe304ae33fdd3745fb677fb33598615bddd1e684996c7",
+    "width": 683,
+    "height": 512,
+    "category": "stapler",
+    "query": "stapler",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 9097846,
+        "box": [
+          283.5850830268,
+          190.2772827136,
+          329.7700805478,
+          217.0943603712
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 18222802721366804070,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 70729,
+    "source": "images/v1/patch1/objects365_v1_00070729.jpg",
+    "sha256": "c4dae8469d0c69134b87b950ce822d1539411830ef34f07b448dc94f2c76b0d7",
+    "width": 480,
+    "height": 480,
+    "category": "stapler",
+    "query": "stapler",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 22857634,
+        "box": [
+          125.017944336,
+          133.88043211200002,
+          174.675354,
+          164.08862304000002
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 9666738242469731996,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 110935,
+    "source": "images/v1/patch2/objects365_v1_00110935.jpg",
+    "sha256": "4395dd5310a58059ac17194cca83291ac07634026c6d22a7453a418a5036298a",
+    "width": 769,
+    "height": 512,
+    "category": "stapler",
+    "query": "stapler",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17933589425408767184,
+    "lookalike_refs": [
+      {
+        "category_id": 133,
+        "box": [
+          587.3742676094,
+          242.0706176512,
+          730.9593506195,
+          282.9552612352
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 323929,
+    "source": "images/v1/patch7/objects365_v1_00323929.jpg",
+    "sha256": "30422e5cfa391f6fa01da37704070fc0e9400e7603937ea2af3bc84f873e2315",
+    "width": 774,
+    "height": 512,
+    "category": "stapler",
+    "query": "stapler",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17072567816222274714,
+    "lookalike_refs": [
+      {
+        "category_id": 62,
+        "box": [
+          317.9902343814,
+          268.3054199296,
+          385.75292965200003,
+          327.0330810368
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 338030,
+    "source": "images/v1/patch7/objects365_v1_00338030.jpg",
+    "sha256": "ad4fb206a92c1d423c1921d22b59fc590e37b41f149a1e3f1680b824d6925d2b",
+    "width": 683,
+    "height": 512,
+    "category": "stapler",
+    "query": "stapler",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 5774312,
+        "box": [
+          435.1921386558,
+          238.3671264768,
+          683,
+          357.7453613056
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 3723125959060559671,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 341757,
+    "source": "images/v1/patch7/objects365_v1_00341757.jpg",
+    "sha256": "86a17d8f1718d54af8c39ebd8f3a546dfd0dca033883ce502ee1f92a265007f7",
+    "width": 768,
+    "height": 512,
+    "category": "stapler",
+    "query": "stapler",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 9292262,
+        "box": [
+          126.8240967168,
+          272.3322754048,
+          236.2614746112,
+          312.6552734208
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 3492857754153733421,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 343484,
+    "source": "images/v1/patch7/objects365_v1_00343484.jpg",
+    "sha256": "780f3f906188b70242c77fd21082a40a673572b7b9376078d7146af981a54253",
+    "width": 683,
+    "height": 512,
+    "category": "stapler",
+    "query": "stapler",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 18910198,
+        "box": [
+          299.41912844259997,
+          344.4111328256,
+          349.6730957316,
+          383.222656256
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 8371110209621086932,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 356401,
+    "source": "images/v1/patch7/objects365_v1_00356401.jpg",
+    "sha256": "be19a355a8d62f59019ff5d46b33a7bdfe048d532faa49961a802d38bd2e178e",
+    "width": 683,
+    "height": 512,
+    "category": "stapler",
+    "query": "stapler",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 9765784484227010126,
+    "lookalike_refs": [
+      {
+        "category_id": 133,
+        "box": [
+          296.8521728655,
+          385.2023315456,
+          371.0062255597,
+          445.0039672832
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 362254,
+    "source": "images/v1/patch7/objects365_v1_00362254.jpg",
+    "sha256": "750d592e3aea7130ba72f900c14c408fa82b0229f556e767cb5c4932c9a74b6a",
+    "width": 512,
+    "height": 765,
+    "category": "stapler",
+    "query": "stapler",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 5193821,
+        "box": [
+          38.9767456256,
+          520.9263915975,
+          98.3784179712,
+          550.3044433275
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 5193823,
+        "box": [
+          376.5808105472,
+          534.1254883155001,
+          412.7328491008,
+          560.516479506
+        ],
+        "audit_excluded": true
+      }
+    ],
+    "dhash": 9899865891478809852,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 364470,
+    "source": "images/v1/patch7/objects365_v1_00364470.jpg",
+    "sha256": "20e23f105a52755367ec32c1f9b10052e309a7e249d96b2da89dd15c400716f3",
+    "width": 608,
+    "height": 480,
+    "category": "stapler",
+    "query": "stapler",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 8301599,
+        "box": [
+          244.2575683328,
+          203.905029312,
+          297.8939819168,
+          251.30468750400001
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16709449596807272899,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 430816,
+    "source": "images/v1/patch9/objects365_v1_00430816.jpg",
+    "sha256": "8595393289536e74f196553e56113c0cb79e1a55d2e4b1c4a2d874fe4e1d46fe",
+    "width": 683,
+    "height": 512,
+    "category": "stapler",
+    "query": "stapler",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 4125545114137066556,
+    "lookalike_refs": [
+      {
+        "category_id": 133,
+        "box": [
+          528.1487867126,
+          347.1800766464,
+          611.1934866058,
+          416.4929757184
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1495373,
+    "source": "images/v2/patch30/objects365_v2_01495373.jpg",
+    "sha256": "0e4838e577c8b05b085bd625d2a67e983aadf54d1e81ef0e39748dc7f687c7d4",
+    "width": 683,
+    "height": 1024,
+    "category": "stapler",
+    "query": "stapler",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 14685046302940367759,
+    "lookalike_refs": [
+      {
+        "category_id": 62,
+        "box": [
+          422.213867183,
+          524.8460693504,
+          475.2145996343,
+          618.2597656576
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1960662,
+    "source": "images/v2/patch42/objects365_v2_01960662.jpg",
+    "sha256": "4a3b31348be5103cdf5effef5bd012c5112fdd4a11d323db422a367452fd1e36",
+    "width": 1024,
+    "height": 768,
+    "category": "stapler",
+    "query": "stapler",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 25078495,
+        "box": [
+          821.4758300672,
+          678.6348877056,
+          872.0139160576,
+          707.7915038976
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 6428422732798260340,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 49635,
+    "source": "images/v1/patch1/objects365_v1_00049635.jpg",
+    "sha256": "c8c7c7ae8fe2f26d8e37ffb4d6022cf1e50e061904090f2ba7cdd094d06948c6",
+    "width": 683,
+    "height": 512,
+    "category": "tablet",
+    "query": "tablet",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 9234402,
+        "box": [
+          514.9418945131999,
+          152.1441039872,
+          604.7156982314,
+          260.6321411072
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 15272252739759742104,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 70407,
+    "source": "images/v1/patch1/objects365_v1_00070407.jpg",
+    "sha256": "ec23ffba7516eb9d36ca1ffb814e740320b4aa1438ac282495ea3a5e812a84bd",
+    "width": 772,
+    "height": 512,
+    "category": "tablet",
+    "query": "tablet",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 21912237,
+        "box": [
+          346.76696779720004,
+          361.7155761664,
+          390.50903321519996,
+          384.95697024
+        ],
+        "audit_excluded": true
+      },
+      {
+        "source_annotation_id": 21912238,
+        "box": [
+          193.61083982760002,
+          331.1676025344,
+          226.2190551624,
+          360.457275392
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14406448800236096752,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 72568,
+    "source": "images/v1/patch1/objects365_v1_00072568.jpg",
+    "sha256": "4ce86d2f9147b29dfa0553117c843318729780bcdfd8794d60d7af0cc2adc463",
+    "width": 683,
+    "height": 512,
+    "category": "tablet",
+    "query": "tablet",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 14756241506064191684,
+    "lookalike_refs": [
+      {
+        "category_id": 19,
+        "box": [
+          377.6530761728,
+          368.9136352768,
+          508.27307131199996,
+          428.115478528
+        ]
+      },
+      {
+        "category_id": 74,
+        "box": [
+          214.48443600360002,
+          250.6839599616,
+          561.3446044995001,
+          511.1215820288
+        ]
+      },
+      {
+        "category_id": 74,
+        "box": [
+          380.9508056875,
+          215.533691392,
+          543.4378662235,
+          374.2558593536
+        ]
+      },
+      {
+        "category_id": 74,
+        "box": [
+          78.5258789369,
+          210.2279663104,
+          171.37567137050002,
+          301.088073728
+        ]
+      },
+      {
+        "category_id": 74,
+        "box": [
+          322.6864013708,
+          191.2947387904,
+          378.29797365179996,
+          242.7224121344
+        ]
+      },
+      {
+        "category_id": 74,
+        "box": [
+          441.5871582216,
+          201.9916992,
+          559.2535400321,
+          305.2584228352
+        ]
+      },
+      {
+        "category_id": 74,
+        "box": [
+          147.0095215181,
+          201.9916992,
+          228.0595092565,
+          282.6302490112
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 89456,
+    "source": "images/v1/patch1/objects365_v1_00089456.jpg",
+    "sha256": "5f21c022d26cb716ec2833b711a7eab4d68517144e5e22e543e5ca3375d78f78",
+    "width": 911,
+    "height": 512,
+    "category": "tablet",
+    "query": "tablet",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 16961301,
+        "box": [
+          840.9497070228,
+          149.716979968,
+          896.705200192,
+          217.6221313536
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14447600464974431169,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 99127,
+    "source": "images/v1/patch2/objects365_v1_00099127.jpg",
+    "sha256": "5774a680e479e0609e531dbab5744d549a35485803abeff33e20ce139cebc5df",
+    "width": 778,
+    "height": 512,
+    "category": "tablet",
+    "query": "tablet",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 7034136,
+        "box": [
+          415.0620117066,
+          392.3157959168,
+          456.095214808,
+          415.6129760768
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 12925737412747619524,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 123911,
+    "source": "images/v1/patch2/objects365_v1_00123911.jpg",
+    "sha256": "a74ba01a18906c22c998c6004f274fe8ef56ade36ea7272f2b7dad1f40ff2d99",
+    "width": 512,
+    "height": 704,
+    "category": "tablet",
+    "query": "tablet",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 680445887059402518,
+    "lookalike_refs": [
+      {
+        "category_id": 19,
+        "box": [
+          54.8829345792,
+          411.84582517760003,
+          149.6561889792,
+          502.999267584
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 127275,
+    "source": "images/v1/patch2/objects365_v1_00127275.jpg",
+    "sha256": "1f21b70ba6d37efd0a5f10e18d602616e13956a3bd4216b1e2e9eb8fb0ebfe71",
+    "width": 683,
+    "height": 512,
+    "category": "tablet",
+    "query": "tablet",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 7504450,
+        "box": [
+          514.9196777526,
+          161.1502685696,
+          589.1994628923001,
+          255.3264160256
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 6427612400946043112,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 178171,
+    "source": "images/v1/patch3/objects365_v1_00178171.jpg",
+    "sha256": "bd1ef0c3293d6cdbe9d58ef169b759024ebd67d17053fd6482976709bd559ac4",
+    "width": 512,
+    "height": 512,
+    "category": "tablet",
+    "query": "tablet",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 25023499,
+        "box": [
+          10.9326171648,
+          358.1243286016,
+          190.6632079872,
+          469.5440673792
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 17357036325223715313,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 324177,
+    "source": "images/v1/patch7/objects365_v1_00324177.jpg",
+    "sha256": "d1b5c4af36a03c37c11c632e0f47c97685ddfab0c13439f7569c2788faae2fc6",
+    "width": 768,
+    "height": 512,
+    "category": "tablet",
+    "query": "tablet",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 21004343,
+        "box": [
+          557.3148193536,
+          345.0585327104,
+          600.1285400064,
+          379.1883545088
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 44413453093889272,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 327674,
+    "source": "images/v1/patch7/objects365_v1_00327674.jpg",
+    "sha256": "6edb5701be9a7ca1a61c362cd2d46e5f32d2c038c709b563faf914be8c71f3a2",
+    "width": 640,
+    "height": 480,
+    "category": "tablet",
+    "query": "tablet",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 1799331,
+        "box": [
+          249.874572736,
+          361.70690918400004,
+          333.62640384,
+          400.093139664
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 7041180269160146341,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 341381,
+    "source": "images/v1/patch7/objects365_v1_00341381.jpg",
+    "sha256": "168271f5e5eeabaa169f84f58c3d5941f1d6e61789041b924c470c3a39c8bf26",
+    "width": 683,
+    "height": 512,
+    "category": "tablet",
+    "query": "tablet",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6574259,
+        "box": [
+          393.6191406393,
+          216.3848266752,
+          431.4782715158,
+          270.540832512
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 289290175118373056,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 356078,
+    "source": "images/v1/patch7/objects365_v1_00356078.jpg",
+    "sha256": "480e513676dad0c9e2d101b6e97695096016c7706a2bcdb14a4b8edfc89003dc",
+    "width": 512,
+    "height": 712,
+    "category": "tablet",
+    "query": "tablet",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 370539,
+        "box": [
+          384.9058227712,
+          81.0134277192,
+          506.233154304,
+          298.1255493504
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16638025921326378115,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 458242,
+    "source": "images/v1/patch9/objects365_v1_00458242.jpg",
+    "sha256": "da0078551cbd2efaa2a58b899d2b94cdb525591d7fab524d62bf706acd832e45",
+    "width": 683,
+    "height": 512,
+    "category": "tablet",
+    "query": "tablet",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 1302194079102206080,
+    "lookalike_refs": [
+      {
+        "category_id": 74,
+        "box": [
+          252.76177980089997,
+          337.7307128832,
+          372.57348633080005,
+          455.5507202048
+        ]
+      }
+    ],
+    "stratum": "extension"
+  },
+  {
+    "id": 705912,
+    "source": "images/v1/patch15/objects365_v1_00705912.jpg",
+    "sha256": "ec0c2c953821729cc941765c7b73950078704d21209a135eaee02c6daa7f004e",
+    "width": 512,
+    "height": 683,
+    "category": "tablet",
+    "query": "tablet",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 24028739,
+        "box": [
+          196.5045776384,
+          332.488342276,
+          261.63488768,
+          364.27441404949997
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 10973750677743626776,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 1215894,
+    "source": "images/v2/patch23/objects365_v2_01215894.jpg",
+    "sha256": "320e4f03f7c77710f1cbd7de9beee10e2aabdeb07b2a14364e3c9bbf9c059ee0",
+    "width": 1024,
+    "height": 768,
+    "category": "tablet",
+    "query": "tablet",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 13564312244248767740,
+    "lookalike_refs": [
+      {
+        "category_id": 74,
+        "box": [
+          90.9487304704,
+          291.9829101312,
+          182.0784912384,
+          356.2498779648
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1977653,
+    "source": "images/v2/patch42/objects365_v2_01977653.jpg",
+    "sha256": "b138b398bb743e73925aef8e5590eb5d920716dba6837ce508c13f10075c5e3e",
+    "width": 1024,
+    "height": 683,
+    "category": "tablet",
+    "query": "tablet",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 804289361783885232,
+    "lookalike_refs": [
+      {
+        "category_id": 74,
+        "box": [
+          352.2818603008,
+          348.54199220370003,
+          589.03088384,
+          507.0434570549
+        ]
+      },
+      {
+        "category_id": 74,
+        "box": [
+          516.3007812608,
+          362.0848388529,
+          883.9639892992,
+          607.3608398237001
+        ]
+      },
+      {
+        "category_id": 74,
+        "box": [
+          847.3481445376,
+          370.6118164183,
+          1024,
+          535.1323242247
+        ]
+      },
+      {
+        "category_id": 74,
+        "box": [
+          452.7843017728,
+          326.1718139581,
+          598.7153319936,
+          453.6246338032
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 64627,
+    "source": "images/v1/patch1/objects365_v1_00064627.jpg",
+    "sha256": "5844866a415bb39ec711c8ecf53debfb258ba1eea943e08bfd848f4b6f74edb8",
+    "width": 512,
+    "height": 683,
+    "category": "toothbrush",
+    "query": "toothbrush",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 15611912,
+        "box": [
+          29.4765014528,
+          262.4194946013,
+          53.5199584768,
+          316.163696321
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 15611920,
+        "box": [
+          45.7412109312,
+          266.66247555769996,
+          69.7846679552,
+          310.506408687
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 10128197650852547483,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 158208,
+    "source": "images/v1/patch3/objects365_v1_00158208.jpg",
+    "sha256": "8f4470a7433cabb5d02451cc7201f3fba16693f1aa1d69291022ef41b753fdb8",
+    "width": 678,
+    "height": 512,
+    "category": "toothbrush",
+    "query": "toothbrush",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 4405547,
+        "box": [
+          483.68933105400004,
+          244.6508789248,
+          505.31640625200004,
+          306.728332544
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 1596007512347513872,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 160949,
+    "source": "images/v1/patch3/objects365_v1_00160949.jpg",
+    "sha256": "d27e989904e76cba740a90819998788e52cd7c4da214b28774686cb39ebcf735",
+    "width": 683,
+    "height": 512,
+    "category": "toothbrush",
+    "query": "toothbrush",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 21089464,
+        "box": [
+          556.8756103739,
+          304.9989013504,
+          578.2315673597,
+          414.50482176
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 21089467,
+        "box": [
+          213.6434326277,
+          259.0745849856,
+          234.2456054742,
+          335.188110336
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 13938968372092386460,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 355837,
+    "source": "images/v1/patch7/objects365_v1_00355837.jpg",
+    "sha256": "4e7007acc9d808c600f894c4885bc0f5d814092c98562e4085a6d51483a35813",
+    "width": 512,
+    "height": 768,
+    "category": "toothbrush",
+    "query": "toothbrush",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 11464277984697135795,
+    "lookalike_refs": [
+      {
+        "category_id": 55,
+        "box": [
+          70.6408080896,
+          649.9600829952,
+          109.2350464,
+          722.269165056
+        ]
+      },
+      {
+        "category_id": 293,
+        "box": [
+          229.0361328128,
+          685.0780028928,
+          336.0361328128,
+          716.4780273408
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 727229,
+    "source": "images/v1/patch15/objects365_v1_00727229.jpg",
+    "sha256": "a4200e6935f04d54ec149bb62c5aaf8232701146b4c9aab4673244cdc60b332c",
+    "width": 683,
+    "height": 512,
+    "category": "toothbrush",
+    "query": "toothbrush",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6258264,
+        "box": [
+          67.7905273512,
+          148.7111816192,
+          89.2786255081,
+          217.2298584064
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 6258266,
+        "box": [
+          95.76562502539998,
+          142.2241821184,
+          120.4971923767,
+          220.8787842048
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 6258268,
+        "box": [
+          21.1654052449,
+          150.7383422976,
+          44.2752685291,
+          213.9863281152
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 8513067171301488888,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 1172468,
+    "source": "images/v2/patch22/objects365_v2_01172468.jpg",
+    "sha256": "d658f7df41d2b2a34f2947d92936cc970f8b8fff4be00538224b13a9f6cb321b",
+    "width": 768,
+    "height": 1024,
+    "category": "toothbrush",
+    "query": "toothbrush",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6419165,
+        "box": [
+          159.508178688,
+          33.0354003968,
+          193.5251464704,
+          115.8100585472
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16782814278499595300,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1181800,
+    "source": "images/v2/patch23/objects365_v2_01181800.jpg",
+    "sha256": "05585546dbb45a73d1a3c457e3498816008c3ec9726172ea50d530f8828d2bc5",
+    "width": 768,
+    "height": 1024,
+    "category": "toothbrush",
+    "query": "toothbrush",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6641233,
+        "box": [
+          432.2336425728,
+          594.0388184064,
+          489.1396484352,
+          745.3137207296
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 6641234,
+        "box": [
+          505.73718259200007,
+          570.8021239808,
+          559.3236083712001,
+          747.6848144384
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 6641235,
+        "box": [
+          552.210327168,
+          565.1115722752,
+          575.4470214912,
+          688.4078368768
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 6641236,
+        "box": [
+          563.117309568,
+          570.8021239808,
+          586.8281250048,
+          686.5108642816
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 7017508939509758588,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1426220,
+    "source": "images/v2/patch29/objects365_v2_01426220.jpg",
+    "sha256": "cf402c95cc7f1a13e5619639186cd227358a60908070848cf8aa956da7b69b09",
+    "width": 768,
+    "height": 1024,
+    "category": "toothbrush",
+    "query": "toothbrush",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 12484318,
+        "box": [
+          340.8138427392,
+          808.4743652352,
+          367.89074703359995,
+          859.8408203264
+        ],
+        "audit_excluded": true
+      },
+      {
+        "source_annotation_id": 12484324,
+        "box": [
+          108.49676513280001,
+          763.1307372544,
+          218.35247800320002,
+          799.9196777472
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 4066126906756481256,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 1433938,
+    "source": "images/v2/patch29/objects365_v2_01433938.jpg",
+    "sha256": "a748ecebb6adf5e3d4a21c7c210608f56446d481e658e98c51c3d657539bd67e",
+    "width": 1024,
+    "height": 768,
+    "category": "toothbrush",
+    "query": "toothbrush",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 12666354,
+        "box": [
+          174.1345214464,
+          393.013427712,
+          196.790893568,
+          514.3192138752
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 12666355,
+        "box": [
+          158.5583496192,
+          397.7038574592,
+          181.8420410368,
+          537.9195556608
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16210976174390830051,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1486079,
+    "source": "images/v2/patch30/objects365_v2_01486079.jpg",
+    "sha256": "54206270e64eaccba253331dd57800503647c6f95af2428730c112b6f83fb867",
+    "width": 1024,
+    "height": 613,
+    "category": "toothbrush",
+    "query": "toothbrush",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 13904808,
+        "box": [
+          576.6519775232,
+          93.4305419974,
+          642.3608398848,
+          242.22424317589997
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 12817496211442426088,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1533630,
+    "source": "images/v2/patch31/objects365_v2_01533630.jpg",
+    "sha256": "a26ebaed016bb3a1ed754713ef5b3565521e6a3ac168bd391272697b64ac65a1",
+    "width": 768,
+    "height": 1024,
+    "category": "toothbrush",
+    "query": "toothbrush",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 15018393,
+        "box": [
+          638.1905517312,
+          526.1309814784,
+          658.2659912448,
+          586.02856448
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 15018395,
+        "box": [
+          688.543945344,
+          525.1436767232,
+          729.0240478464,
+          613.0152588288
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 15018396,
+        "box": [
+          722.11279296,
+          523.8272705536,
+          751.40332032,
+          635.7237549056
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 9783818846618478961,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1539303,
+    "source": "images/v2/patch31/objects365_v2_01539303.jpg",
+    "sha256": "02416de53146d63a9632a5a0e18a6d9a4d98d713ba59dc832b991a6cc7703be1",
+    "width": 1024,
+    "height": 702,
+    "category": "toothbrush",
+    "query": "toothbrush",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 15150838,
+        "box": [
+          229.440918016,
+          453.5686035036,
+          249.9967040512,
+          540.2769775181999
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 3617156657947031525,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1958026,
+    "source": "images/v2/patch42/objects365_v2_01958026.jpg",
+    "sha256": "3fc4b326cd209037aacaf69ea203ec76a60a113ccdc518b41aa2e0106ffc3c2b",
+    "width": 1024,
+    "height": 768,
+    "category": "toothbrush",
+    "query": "toothbrush",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 25016290,
+        "box": [
+          272.9810791424,
+          336.46264650240005,
+          305.78039552,
+          439.5463867392
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 7810477852221019038,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 1958406,
+    "source": "images/v2/patch42/objects365_v2_01958406.jpg",
+    "sha256": "8c12bef5db73192fc9eb9dd72484bb31a35c1e2a35b41419441ce4ea80242e1d",
+    "width": 1000,
+    "height": 667,
+    "category": "toothbrush",
+    "query": "toothbrush",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 10155740514170713164,
+    "lookalike_refs": [
+      {
+        "category_id": 55,
+        "box": [
+          667.0793457000001,
+          572.6948242433,
+          901.3612061,
+          657.9263915964
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1962009,
+    "source": "images/v2/patch42/objects365_v2_01962009.jpg",
+    "sha256": "073de21da76d6e7842484a59b081ebc8af961f83db0014641a8911f60a4b6259",
+    "width": 1024,
+    "height": 768,
+    "category": "toothbrush",
+    "query": "toothbrush",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 25110105,
+        "box": [
+          138.5388183552,
+          255.3359374848,
+          775.7464599552,
+          468.76733399039995
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14980746041132634063,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 67886,
+    "source": "images/v1/patch1/objects365_v1_00067886.jpg",
+    "sha256": "fe4908d045b24c2cb2f94448835d6ebe4bf995833eb0680e47ccae2eb42e6218",
+    "width": 767,
+    "height": 512,
+    "category": "watch",
+    "query": "wristwatch",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 2398686979591201649,
+    "lookalike_refs": [
+      {
+        "category_id": 116,
+        "box": [
+          510.55297850830004,
+          472.6062622208,
+          604.9267577873,
+          511.1987915264
+        ]
+      },
+      {
+        "category_id": 8,
+        "box": [
+          261.8419189399,
+          134.6609497088,
+          390.51599121860005,
+          164.8721923584
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 144327,
+    "source": "images/v1/patch3/objects365_v1_00144327.jpg",
+    "sha256": "5c06dca783fd750c8994c886d7dfd975b7e7516509f6defd0f643c5a93273024",
+    "width": 778,
+    "height": 512,
+    "category": "watch",
+    "query": "wristwatch",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 4569237,
+        "box": [
+          507.59375002799993,
+          358.159362816,
+          551.1700439748,
+          387.678771968
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 6004078490864242117,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 162272,
+    "source": "images/v1/patch3/objects365_v1_00162272.jpg",
+    "sha256": "db14d65178c2e37955dc2d6db843a112c489191acb31d8dc2de523a60506753b",
+    "width": 772,
+    "height": 512,
+    "category": "watch",
+    "query": "wristwatch",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 3132454,
+        "box": [
+          70.9130249228,
+          276.3287963648,
+          93.4463500628,
+          303.4297485312
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 2506225657074213088,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 166095,
+    "source": "images/v1/patch3/objects365_v1_00166095.jpg",
+    "sha256": "d63ec203f4ad823f36821ddcfcbc139b87461742aa82b462c985cc8040f1c2ef",
+    "width": 817,
+    "height": 512,
+    "category": "watch",
+    "query": "wristwatch",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 7021871246901517340,
+    "lookalike_refs": [
+      {
+        "category_id": 116,
+        "box": [
+          698.7120361385,
+          433.3231811584,
+          773.2839355684,
+          500.3878173696
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 346689,
+    "source": "images/v1/patch7/objects365_v1_00346689.jpg",
+    "sha256": "e0adb237c471dfb3ccfe33ab20068cb24b9299355d20d848f0eca955052512f2",
+    "width": 512,
+    "height": 737,
+    "category": "watch",
+    "query": "wristwatch",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 5859816,
+        "box": [
+          387.3781738496,
+          590.2851562509,
+          430.9080200192,
+          626.819091811
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 7234154178998187646,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1144108,
+    "source": "images/v2/patch22/objects365_v2_01144108.jpg",
+    "sha256": "18ea42d7519f91d6b6cc9656c0fef1d66a20f081bbdfb0f79e794f28740a9831",
+    "width": 768,
+    "height": 1024,
+    "category": "watch",
+    "query": "wristwatch",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 5757744,
+        "box": [
+          535.8276367104,
+          458.8571777024,
+          563.152221696,
+          495.7940673536
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16586695063703547454,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1164458,
+    "source": "images/v2/patch22/objects365_v2_01164458.jpg",
+    "sha256": "b4f6cdb91f7d37ea52d2c4ad2041dbcaedfdc4e5e7eeb035aed10425eb579ee4",
+    "width": 683,
+    "height": 1024,
+    "category": "watch",
+    "query": "wristwatch",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6234387,
+        "box": [
+          335.1065063245,
+          551.8248291328,
+          372.1699218476,
+          612.292236288
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16142874970806448561,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1423038,
+    "source": "images/v2/patch29/objects365_v2_01423038.jpg",
+    "sha256": "a38eabacfee087b73f57c10655d4528f6c1feebfd8f8bcfdc229abe327cfe382",
+    "width": 500,
+    "height": 375,
+    "category": "watch",
+    "query": "wristwatch",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 12408433,
+        "box": [
+          178.7347412,
+          216.5614013625,
+          201.82647705,
+          240.2689209
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14757971403051696896,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 1441024,
+    "source": "images/v2/patch29/objects365_v2_01441024.jpg",
+    "sha256": "754a79069feb8483b3c370a664d456bb284be9ec9f4cb66f1aecba4e995c7632",
+    "width": 763,
+    "height": 1024,
+    "category": "watch",
+    "query": "wristwatch",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 12835220,
+        "box": [
+          609.1877441503001,
+          288.1398925312,
+          636.0205078135999,
+          328.6088866816
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 9548461331554361086,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1460243,
+    "source": "images/v2/patch30/objects365_v2_01460243.jpg",
+    "sha256": "c3bfb386c4811d6ba407bcb020abfd6018108ce5e4e3b49cb41f7ae52710f58d",
+    "width": 1024,
+    "height": 680,
+    "category": "watch",
+    "query": "wristwatch",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 5420382977924370835,
+    "lookalike_refs": [
+      {
+        "category_id": 15,
+        "box": [
+          454.2669677568,
+          472.628173828,
+          525.9615478784,
+          552.507202152
+        ]
+      },
+      {
+        "category_id": 15,
+        "box": [
+          474.5640868864,
+          459.533325224,
+          537.0922851328,
+          538.757568356
+        ]
+      },
+      {
+        "category_id": 15,
+        "box": [
+          508.283447296,
+          453.968017612,
+          564.91894528,
+          534.829101596
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1474287,
+    "source": "images/v2/patch30/objects365_v2_01474287.jpg",
+    "sha256": "7a463db88e3e789b25d79cadd8a549ed304964986e9ddb9ead52de39f32fbb62",
+    "width": 1024,
+    "height": 683,
+    "category": "watch",
+    "query": "wristwatch",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 13622864,
+        "box": [
+          436.6607666176,
+          515.3385010022,
+          464.1308594176,
+          559.4869384803001
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 2898409856139801712,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1475582,
+    "source": "images/v2/patch30/objects365_v2_01475582.jpg",
+    "sha256": "03473959f0566d6576deb8430746bcb87a124bd9ebfbc9bd5757a19710e0a531",
+    "width": 1024,
+    "height": 768,
+    "category": "watch",
+    "query": "wristwatch",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 13653509,
+        "box": [
+          919.2229004288,
+          57.993896448,
+          1024,
+          215.5438842624
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 11282393567631809596,
+    "lookalike_refs": [],
+    "stratum": "initial"
+  },
+  {
+    "id": 1484338,
+    "source": "images/v2/patch30/objects365_v2_01484338.jpg",
+    "sha256": "6f833b958a3927853d7bf197c88b6b1b31231e6ecc4c50d991b351383f571a65",
+    "width": 1024,
+    "height": 681,
+    "category": "watch",
+    "query": "wristwatch",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 1880845226124172428,
+    "lookalike_refs": [
+      {
+        "category_id": 15,
+        "box": [
+          693.8070068224,
+          24.2768554773,
+          785.0336914432,
+          94.1397705285
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1945296,
+    "source": "images/v2/patch42/objects365_v2_01945296.jpg",
+    "sha256": "bab914ad359fcb16293a0377f9816bfde358b86e12748cec978381bf74979eaa",
+    "width": 683,
+    "height": 1023,
+    "category": "watch",
+    "query": "wristwatch",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 7166015135727235143,
+    "lookalike_refs": [
+      {
+        "category_id": 15,
+        "box": [
+          247.5038452038,
+          214.04492187210002,
+          337.9237670586,
+          380.8073730945
+        ]
+      }
+    ],
+    "stratum": "initial"
+  },
+  {
+    "id": 1973649,
+    "source": "images/v2/patch42/objects365_v2_01973649.jpg",
+    "sha256": "c2e7c3f4f056e9515448e9f7399b127beefc70a4428df41e0d4992d504997b3b",
+    "width": 1024,
+    "height": 680,
+    "category": "watch",
+    "query": "wristwatch",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 25386596,
+        "box": [
+          576.8283691008,
+          419.317871108,
+          616.7187500032,
+          481.369628908
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 1861236109688910737,
+    "lookalike_refs": [],
+    "stratum": "extension"
+  },
+  {
+    "id": 1974794,
+    "source": "images/v2/patch42/objects365_v2_01974794.jpg",
+    "sha256": "7eadb4bb45679adbed8c76791aeb6e529b78011c219f419f12fc740e3f273a28",
+    "width": 500,
+    "height": 375,
+    "category": "watch",
+    "query": "wristwatch",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 8751040270358898671,
+    "lookalike_refs": [
+      {
+        "category_id": 8,
+        "box": [
+          189.70135499999998,
+          49.114959712499996,
+          264.29528810000005,
+          78.72760008750001
+        ]
+      }
+    ],
+    "stratum": "initial"
+  }
+]

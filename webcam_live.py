@@ -5,7 +5,7 @@ from time import perf_counter,monotonic
 import argparse,csv
 import cv2
 from vision_runtime import MODES,settings,Detector,BoxSmoother,annotate,high_accuracy_settings
-from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets,larger_model_targets
+from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets,larger_model_targets,deep_prompt_settings,add_deep_candidates,deep_supported
 from latest_frame import LatestFrameReader
 def parse_args():
     p=argparse.ArgumentParser(description=__doc__)
@@ -15,6 +15,7 @@ def parse_args():
     p.add_argument('--confidence',type=float,default=None)
     p.add_argument('--device',choices=['cpu','mps'],default=None)
     p.add_argument('--find',help='Optional current-view target; Everyday mode only (F checks a paused frame with text model)')
+    p.add_argument('--deep-search',action='store_true',help='With --find, optionally run the larger text model only when the paused F check returns no targets')
     p.add_argument('--smooth',action='store_true',help='Optional smoothing of high-overlap matches')
     p.add_argument('--latest-frame',action='store_true',help='Camera only: prefer the newest available frame instead of processing a capture backlog')
     p.add_argument('--headless',action='store_true')
@@ -29,6 +30,7 @@ def parse_args():
     if a.output and a.output.suffix.lower()!='.mp4':p.error('--output must be .mp4')
     if a.latest_frame and not a.source.isdigit():p.error('--latest-frame requires a camera index; video files keep every frame')
     if a.latest_frame and a.output:p.error('--latest-frame cannot write constant-rate video because it may skip frames')
+    if a.deep_search and a.find is None:p.error('--deep-search requires --find')
     if a.find is not None:
         if a.mode!='everyday':p.error('--find requires Everyday mode')
         try:a.target=parse_query(a.find)
@@ -66,7 +68,7 @@ def main():
         if not capture.isOpened():
             capture.release();raise RuntimeError('Cannot open source. Check camera permissions or video path.')
     smooth=a.smooth;smoother=BoxSmoother();fps_window=deque(maxlen=20)
-    writer=log=None;frames=0;paused=False;view=None;frame=None;dets=[];text_model=None;detail_model=None;check_open=False;detail_open=False
+    writer=log=None;frames=0;paused=False;view=None;frame=None;dets=[];text_model=None;deep_model=None;detail_model=None;check_open=False;detail_open=False
     source_sequence=0;skipped=0;frame_age_ms=None
     check_window="AI Vision | Paused-frame target check"
     detail_window="AI Vision | Paused-frame larger-model recheck"
@@ -144,6 +146,14 @@ def main():
                     try:
                         if text_model is None:text_model=Detector(prompt_settings(a.target),a.device)
                         evidence=add_text_candidates(scene_targets(dets,a.target),text_model.detect(frame),a.target)
+                        if getattr(a,'deep_search',False) and not evidence and not deep_supported(a.target):
+                            print('Deep contrastive check supports selected exact object names only. Ordinary check remains available.',flush=True)
+                        if getattr(a,'deep_search',False) and not evidence and deep_supported(a.target):
+                            try:
+                                if deep_model is None:deep_model=Detector(deep_prompt_settings(a.target),a.device)
+                                evidence=add_deep_candidates(evidence,deep_model.detect(frame),a.target)
+                                print(f'Ordinary check empty; deep text check: {len(evidence)} unconfirmed candidate(s).',flush=True)
+                            except Exception as exc:print(f'Optional deep text check could not run: {exc}. Broad scene remains available.',flush=True)
                         check=annotate(frame,display_targets(evidence))
                         label=f"Paused-frame check: {len(evidence)} result(s); text candidates unconfirmed"
                         cv2.putText(check,label,(8,20),cv2.FONT_HERSHEY_SIMPLEX,.46,(0,244,255),1,cv2.LINE_AA)
