@@ -41,7 +41,7 @@ def settings(mode:str,objects:str|None=None)->Settings:
 
 def high_accuracy_settings()->Settings:
     """Frozen optional current-frame model; never changes the live default."""
-    return Settings("yolo26l-objv1-150.pt",confidence=.45)
+    return Settings("yolo26x-objv1-150.pt",confidence=.45)
 
 class Detector:
     def __init__(self,profile:Settings,device:str|None=None):

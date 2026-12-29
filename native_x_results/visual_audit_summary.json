@@ -1,0 +1,21 @@
+{
+  "changed_reference_matches": {
+    "gained": 24,
+    "lost": 6
+  },
+  "all_changed_reference_boxes_visually_reviewed": 30,
+  "unmatched_sample_size": 72,
+  "unmatched_visual_audit_counts": {
+    "l": {
+      "ambiguous_or_tiny": 16,
+      "plausible_visible_object_or_imprecise_box": 19,
+      "clear_wrong": 1
+    },
+    "x": {
+      "ambiguous_or_tiny": 20,
+      "plausible_visible_object_or_imprecise_box": 14,
+      "clear_wrong": 2
+    }
+  },
+  "notes": "Unmatched source-reference proxy is not true false-positive count. Visually confirmed gains include tablet, scissors, stapler, tissue, cup, bowl. Some previously correct furniture/laptop matches were lost. Genuine errors and ambiguous examples remain; all 17 negative control images yielded no assessed-label unmatched predictions at L and X."
+}

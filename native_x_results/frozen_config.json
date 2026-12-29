@@ -1,0 +1,39 @@
+{
+  "purpose": "Independent alternative higher-accuracy current-view native X model, never changes realtime defaults. X/.45 selected on used development: 356 vs 331 L/.45 matches, Pproxy .653 vs .644, F1 .704 vs .676, 41 vs 40 classes, negatives1 vs2; multi-model ensemble only marginal improvement over single X at comparable precision, avoid extra model compute.",
+  "base": {
+    "primary": "l",
+    "threshold": 0.45
+  },
+  "candidate": {
+    "primary": "x",
+    "threshold": 0.45
+  },
+  "fast": {
+    "primary": "s",
+    "threshold": 0.35
+  },
+  "weights": {
+    "s": "9d879c1bf2f79703d0b6175220fb113c6d8b700d61d30fcf4e37a664911933f0",
+    "l": "9979d8da65b081857af3a049fb3dc40dc66a341e03a99700433400aa9be17800",
+    "x": "edb117f1698c6f7b0b2c0a2ca51e2ba6ddb47445cfb930283e04a915ce5d9eed"
+  },
+  "manifest_sha256": "6a30da1eb3c76e6e6d4ee67c116dabb41010857056955362c57e50c4990ac132",
+  "labelmap_sha256": "a5825a52fd792eca5ed75eb4c9cc675e7491be31b88de5c4da5d312d039a544d",
+  "source_archives": "v1 patch1,2,3,7,9; disjoint archive IDs from all documented previous tests; exclude exact SHA/ID against prior manifests and available perceptual index, not all historical pixels available. Source-only reference subselect max one per class and 5 classes per scene, prioritizes sampled class, deterministic before model outputs; all selected source refs manually inspected. Unsampled/ambiguous source refs excluded from recall and ignored for same-label proxy overlap. Negative images visually screened for assessed-class absence; no assumption all other categories absent. Official source Objects365 annotation CC BY 4.0; no image redistribution.",
+  "gate": {
+    "minimum_eligible_images": 150,
+    "minimum_reference_boxes": 350,
+    "minimum_reference_classes": 35,
+    "minimum_negative_images": 12,
+    "minimum_match_gain": 10,
+    "minimum_relative_match_gain": 0.05,
+    "maximum_precision_proxy_drop": 0.015,
+    "minimum_f1_proxy_gain": 0.02,
+    "minimum_category_coverage_delta": 0,
+    "max_loss_per_class_if_truth_ge6_base_ge3": 2,
+    "maximum_new_verified_negative_hit_images": 1,
+    "maximum_candidate_cpu_median_seconds": 2.5
+  },
+  "original_frozen_manifest_sha256": "402bc1903a565ee28faa50a4e217cb59a1f74c8d2e9abd841e2e7f7f45f829e5",
+  "original_frozen_config_sha256": "1d923b1dd1fe4bd17c8e499272f5b0cf28fccd3d01ddb881e1b43d1c2ce934b7"
+}

@@ -15,7 +15,7 @@ from time import perf_counter
 import cv2
 import torch
 from benchmark_target_search import extract
-from vision_runtime import Detector,settings,high_accuracy_settings,iou
+from vision_runtime import Detector,settings,Settings,iou
 
 ROOT=Path(__file__).resolve().parent
 DATA=ROOT/'high_accuracy_results'
@@ -86,7 +86,7 @@ def main():
     out=ROOT/'runs/high_accuracy_benchmark';images=out/'images';images.mkdir(parents=True,exist_ok=True)
     extract(cases,a.metadata,images)
     torch.set_num_threads(4)
-    profiles={'base':settings('everyday'),'candidate':high_accuracy_settings()}
+    profiles={'base':Settings(cfg['base']['weight'],confidence=cfg['base']['confidence']),'candidate':Settings(cfg['candidate']['weight'],confidence=cfg['candidate']['confidence'])}
     for k,profile in profiles.items():
         assert profile.weight==cfg[k]['weight'] and profile.confidence==cfg[k]['confidence'] and cfg[k]['imgsz']==640
     models={k:Detector(v,'cpu') for k,v in profiles.items()}

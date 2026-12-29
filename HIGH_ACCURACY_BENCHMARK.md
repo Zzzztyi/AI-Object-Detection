@@ -1,5 +1,7 @@
 # Optional larger-model recheck
 
+**Historical benchmark:** this page evaluates the original YOLO26l recheck against the fast YOLO26s model. The current optional recheck uses YOLO26x after a separate verified comparison; see [NATIVE_X_BENCHMARK.md](NATIVE_X_BENCHMARK.md). This benchmark script retains its original frozen model pair.
+
 The default Everyday detector remains the fast Objects365-small model at confidence 0.35 and input size 640. The optional current-frame inspection runs the official Objects365-large model at **fixed confidence 0.45** and the same input size. It does not replace live detection, automatically accept alternate labels, or change original scene counts or CSV exports.
 
 In the web interface, open **Higher-accuracy image recheck** after uploading an image or taking a snapshot. In the desktop Everyday detector, press **P** to pause and **D** for the recheck; press P again to resume. If a current-view target was requested, matching detections in the larger-model window are highlighted separately. The larger model loads only when requested. A model's confidence is not a calibrated probability that the object label is correct.

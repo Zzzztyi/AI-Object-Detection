@@ -27,7 +27,7 @@ Upload a JPG or PNG image, or take a still camera snapshot. Choose a detector pr
 
 In Everyday mode, expand **Find an object in this image** to enter one target such as `mobile phone`, `eyeglasses`, or `手机`. Scene matches retain the current full-image detections; the optional text-model pass proposes additional distinct candidates without changing the original counts. Install the CLIP dependency below for the extra pass. No match means no prediction passed the threshold, not proof that the item is absent. See [TARGET_SEARCH_BENCHMARK.md](TARGET_SEARCH_BENCHMARK.md) for tested results and limitations.
 
-For a slower optional independent check in Everyday mode, expand **Higher-accuracy image recheck** and click **Recheck with larger model**. The original results and downloads are unchanged. See [HIGH_ACCURACY_BENCHMARK.md](HIGH_ACCURACY_BENCHMARK.md) for the 45-category comparison and remaining limitations.
+For a slower optional independent check in Everyday mode, expand **Higher-accuracy image recheck** and click **Recheck with larger model**. The original results and downloads are unchanged. The benchmark-selected optional recheck now uses the larger YOLO26x Objects365 model (fixed 0.45 threshold), not the fast default. On a separate 233-photo test it matched 357/452 audited references versus 339/452 for the previous YOLO26l mode. See [NATIVE_X_BENCHMARK.md](NATIVE_X_BENCHMARK.md) for the comparison, remaining limitations and reproducibility; the [prior larger-model benchmark](HIGH_ACCURACY_BENCHMARK.md) remains available.
 
 ## Legacy command-line example (COCO)
 
@@ -54,7 +54,7 @@ To highlight a requested object in the current live scene while keeping all broa
 
 Press **P** to pause the current frame, then **F** for a single optional text-prompt check in a separate window. The text candidates are unconfirmed and never enter the broad scene CSV; resume to close the check window. The normal live loop uses only the broad model.
 
-In Everyday mode, press **P** then **D** for the optional larger-model recheck, whether or not you entered a target. It runs on the same paused image and opens separate predictions at its fixed 0.45 threshold. The default live model and CSV are unchanged; press P again to close the review and resume. The first use may download a larger model.
+In Everyday mode, press **P** then **D** for the optional larger-model recheck, whether or not you entered a target. It runs on the same paused image and opens separate predictions at its fixed 0.45 threshold. The default live model and CSV are unchanged; press P again to close the review and resume. The first use may download the larger YOLO26x model (approximately 115 MiB).
 
 Controls: Q quits, + / - adjust confidence, P pauses, D checks a paused Everyday image, S saves a snapshot, T toggles optional smoothing. The overlay shows rolling inference processing throughput (not the camera frame rate) and current visible object counts. Smoothing matches only same-label, high-overlap boxes and never retains detections that are missing from the current frame.
 

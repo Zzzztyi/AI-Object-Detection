@@ -13,7 +13,7 @@ class HighAccuracyTests(unittest.TestCase):
     def test_frozen_profile_is_optional(self):
         self.assertEqual(settings('everyday').weight,'yolo26s-objv1-150.pt')
         self.assertEqual(settings('everyday').confidence,.35)
-        self.assertEqual(high_accuracy_settings().weight,'yolo26l-objv1-150.pt')
+        self.assertEqual(high_accuracy_settings().weight,'yolo26x-objv1-150.pt')
         self.assertEqual(high_accuracy_settings().confidence,.45)
         self.assertFalse(high_accuracy_settings().names)
 
