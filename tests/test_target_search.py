@@ -45,6 +45,30 @@ class TargetSearchTests(unittest.TestCase):
         self.assertEqual(parse_query('a yellow notebook').prompt,'a yellow notebook')
         self.assertEqual(parse_query('black comb').prompt,'black comb')
 
+    def test_exact_native_taxonomy_aliases_only_for_independent_larger_review(self):
+        variants={'trash can':['trash bin/can'],'cutting board':['cutting/chopping board'],
+                  'soccer ball':['soccer'],'gloves':['glove'],'grape':['grapes'],
+                  'pineapple':['pine apple'],'hair dryer':['hair drier'],
+                  'headphones or earphones':['head phone','earphone'],'earphones':['earphone']}
+        for query,labels in variants.items():
+            with self.subTest(query=query):
+                q=parse_query(query)
+                self.assertEqual(q.aliases,frozenset([query]))
+                self.assertEqual(prompt_settings(q).names,(query,))
+                ds=[Detection(label,.8,(1+i*40,2,30+i*40,40)) for i,label in enumerate(labels)]
+                self.assertEqual(scene_targets(ds,q),[])
+                self.assertEqual([e.detection for e in larger_model_targets(ds,q)],ds)
+                self.assertFalse(deep_supported(q))
+                self.assertEqual(larger_model_targets(ds,parse_query('black '+query)),[])
+        h=Detection('head phone',.9,(2,2,40,40));e=Detection('earphone',.9,(50,2,90,40))
+        self.assertEqual(len(larger_model_targets([h,e],parse_query('耳机'))),2)
+        self.assertEqual([t.detection for t in larger_model_targets([h,e],parse_query('入耳式耳机'))],[e])
+        self.assertEqual([t.detection for t in larger_model_targets([h,e],parse_query('头戴式耳机'))],[h])
+        self.assertEqual(parse_query('吹风机').prompt,'hair dryer')
+        self.assertEqual(parse_query('垃圾桶').prompt,'trash can')
+        self.assertEqual(parse_query('砧板').prompt,'cutting board')
+        self.assertEqual(larger_model_targets([Detection('cabinet/shelf',.9,(0,0,30,40))],parse_query('cabinet')),[])
+        self.assertEqual(larger_model_targets([Detection('pot/pan',.9,(0,0,30,40))],parse_query('frying pan')),[])
     def test_invalid_phrases(self):
         for s in ('','foo, bar','a\nb','中文长句','123'):
             with self.subTest(s=s),self.assertRaises(ValueError):parse_query(s)

@@ -1,0 +1,4465 @@
+[
+  {
+    "id": 134252,
+    "source": "images/v1/patch2/objects365_v1_00134252.jpg",
+    "sha256": "615f143140674a181d2caa2567f30880b51202d80f49491328cbf47fe9898be4",
+    "width": 512,
+    "height": 749,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 1425280,
+        "box": [
+          290.767578112,
+          407.9376220549,
+          511.8198242304,
+          472.7020263504
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16704972364207083468,
+    "lookalike_refs": []
+  },
+  {
+    "id": 170167,
+    "source": "images/v1/patch3/objects365_v1_00170167.jpg",
+    "sha256": "c19c0fc85cb04ee265f6c850cbc93a9ad24363e67b211def80af00c641dfdf4b",
+    "width": 769,
+    "height": 512,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 22430617,
+        "box": [
+          385.25146487750004,
+          438.8430175744,
+          678.2973632644,
+          511.7913207808
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 17471001684350335963,
+    "lookalike_refs": []
+  },
+  {
+    "id": 421824,
+    "source": "images/v1/patch9/objects365_v1_00421824.jpg",
+    "sha256": "01b34f61fac3836fc85db1ac4a27c6e2b8bd33a1cfa9d83040eeb3f200947bcd",
+    "width": 683,
+    "height": 512,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 8172850,
+        "box": [
+          350.0380859457,
+          42.776184064,
+          609.6287841477999,
+          96.627441408
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 4508277800342655028,
+    "lookalike_refs": []
+  },
+  {
+    "id": 427278,
+    "source": "images/v1/patch9/objects365_v1_00427278.jpg",
+    "sha256": "f790ce2cf2bf3e43ec6beb452e3e2fe3c039f775803f09631a27f756e98bb5e3",
+    "width": 512,
+    "height": 632,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 7773173,
+        "box": [
+          0,
+          512.2661132832,
+          253.7707519488,
+          623.6486816583999
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 4921440956859999460,
+    "lookalike_refs": []
+  },
+  {
+    "id": 454086,
+    "source": "images/v1/patch9/objects365_v1_00454086.jpg",
+    "sha256": "398f0d0b447677af6df3c57010abaf7fc19fe9860c162b58031e0bb121b2e7f4",
+    "width": 683,
+    "height": 512,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 24468118,
+        "box": [
+          211.5667114335,
+          90.5338134528,
+          540.9580078309,
+          265.0190429696
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 24468125,
+        "box": [
+          610.5909423666,
+          306.0900268544,
+          682.5535888778,
+          456.3515014656
+        ],
+        "audit_excluded": true,
+        "source_audit_reason": "narrow board edge mostly obscured"
+      }
+    ],
+    "dhash": 8680958997788687526,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1490144,
+    "source": "images/v2/patch30/objects365_v2_01490144.jpg",
+    "sha256": "858a3f33051685612035d2c6744eb1fe945c4306d01ead1207a54ad9bc88b0ff",
+    "width": 500,
+    "height": 375,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 14002832,
+        "box": [
+          396.16973875,
+          0,
+          499.95983885,
+          123.0307312125
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 12881079545559302256,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1530951,
+    "source": "images/v2/patch31/objects365_v2_01530951.jpg",
+    "sha256": "1d8a45fb39e30523cef01a744aae202123cdc7706b32df06e134ad938ac15b9a",
+    "width": 375,
+    "height": 500,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 14957122,
+        "box": [
+          233.612304675,
+          417.08898925,
+          375,
+          499.7932129
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 14957124,
+        "box": [
+          137.8320922875,
+          436.1600952,
+          222.0485229375,
+          499.8591919
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 14957127,
+        "box": [
+          247.01220705000003,
+          268.44183350000003,
+          354.1943969625,
+          360.73754885
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 14957128,
+        "box": [
+          115.4163208125,
+          258.31903075,
+          223.7894287125,
+          330.96472170000004
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 14957135,
+        "box": [
+          273.7507934625,
+          186.28710940000002,
+          315.7166137875,
+          226.14715575
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14074671724932286913,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1948084,
+    "source": "images/v2/patch42/objects365_v2_01948084.jpg",
+    "sha256": "51d9ec722a759598135851a08ce0de6e0b82e9ede59e081c3d4ba99a52f2c08b",
+    "width": 1024,
+    "height": 726,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 24779572,
+        "box": [
+          390.8557128704,
+          153.9445800486,
+          564.5694579712,
+          199.2984008862
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 24779574,
+        "box": [
+          422.30798336,
+          230.8996581738,
+          913.5288085504,
+          278.591003427
+        ],
+        "audit_excluded": true,
+        "source_audit_reason": "thin occluded edge object not identifiable"
+      },
+      {
+        "source_annotation_id": 24779577,
+        "box": [
+          0.1929931776,
+          336.95898439499996,
+          602.3489990656,
+          725.9150390514001
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 24779578,
+        "box": [
+          629.9710693376,
+          169.1370849564,
+          817.3679199232,
+          223.396789539
+        ],
+        "audit_excluded": true,
+        "source_audit_reason": "dark narrow edge unclear"
+      }
+    ],
+    "dhash": 4053027135436656850,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1954508,
+    "source": "images/v2/patch42/objects365_v2_01954508.jpg",
+    "sha256": "8cdb9aab214b4dd81a6115e30a5de8980f6a62a8f9ab97cb0221628767fea8f8",
+    "width": 1024,
+    "height": 918,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 24932609,
+        "box": [
+          0.1740722176,
+          65.573547381,
+          1023.9859618816,
+          918
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 8924893419494926052,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1956422,
+    "source": "images/v2/patch42/objects365_v2_01956422.jpg",
+    "sha256": "b60713410807df93d5a23cd514cc4ae3b8b6155901d57ded7d3bd3120e0e4fde",
+    "width": 1023,
+    "height": 687,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 24977962,
+        "box": [
+          516.7678222871999,
+          435.7531738146,
+          875.5085449308,
+          620.065673814
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 15620958919093876253,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1972693,
+    "source": "images/v2/patch42/objects365_v2_01972693.jpg",
+    "sha256": "e7d75c8bb21aa83a3462e73c1691fc307d877ae27a9daea02c26fdc8d0f9f0f9",
+    "width": 1024,
+    "height": 678,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 25363451,
+        "box": [
+          1.6043701248,
+          240.609252912,
+          1023.0267333632,
+          677.5957031082
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 3683719435644586329,
+    "lookalike_refs": []
+  },
+  {
+    "id": 70030,
+    "source": "images/v1/patch1/objects365_v1_00070030.jpg",
+    "sha256": "578b282a0e7329c9cb4b4bb677c2b556bec810010e2c56e54dce02c42f661676",
+    "width": 751,
+    "height": 512,
+    "category": "gloves",
+    "query": "gloves",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 4389303,
+        "box": [
+          167.46679689020002,
+          89.442260736,
+          191.82800292209998,
+          117.2836303872
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 4389304,
+        "box": [
+          374.7857666319,
+          122.7525024256,
+          398.6497802483,
+          155.0683593728
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 8553269528754214894,
+    "lookalike_refs": []
+  },
+  {
+    "id": 349451,
+    "source": "images/v1/patch7/objects365_v1_00349451.jpg",
+    "sha256": "54a68178f89658c571c7e39a72aa52fa4caa83c5f5af657840ac41bc0980f085",
+    "width": 512,
+    "height": 770,
+    "category": "gloves",
+    "query": "gloves",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 18153661,
+        "box": [
+          218.2666626048,
+          361.139404318,
+          260.9717407232,
+          411.96203610099997
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 652766480455102447,
+    "lookalike_refs": []
+  },
+  {
+    "id": 352417,
+    "source": "images/v1/patch7/objects365_v1_00352417.jpg",
+    "sha256": "7e904d3976406c5b977ce66c32d1ffa05cf758dbc12681971dfbc7bc82aab1f8",
+    "width": 512,
+    "height": 768,
+    "category": "gloves",
+    "query": "gloves",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 2964189,
+        "box": [
+          251.6506957824,
+          474.0917968896,
+          307.093750016,
+          535.1730957312
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 2964190,
+        "box": [
+          297.6965942272,
+          487.24780270080004,
+          323.0688476672,
+          548.3289795072
+        ],
+        "audit_excluded": true,
+        "source_audit_reason": "dark partial hand/device indistinct"
+      }
+    ],
+    "dhash": 4098458758761552028,
+    "lookalike_refs": []
+  },
+  {
+    "id": 459333,
+    "source": "images/v1/patch9/objects365_v1_00459333.jpg",
+    "sha256": "6c27a61a4da12ee76fe79eb3faf6de8ea1b796ddd4b619c7f04e53a07276c8da",
+    "width": 772,
+    "height": 512,
+    "category": "gloves",
+    "query": "gloves",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 8990458,
+        "box": [
+          734.3200683648,
+          372.5230102528,
+          771.331542956,
+          412.6661377024
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 9277450424435335632,
+    "lookalike_refs": []
+  },
+  {
+    "id": 461902,
+    "source": "images/v1/patch9/objects365_v1_00461902.jpg",
+    "sha256": "d75a69047c5f12eea4901fcbe55232f46cd7b93b1ab0553534fc67d3ed779223",
+    "width": 683,
+    "height": 512,
+    "category": "gloves",
+    "query": "gloves",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 26034285,
+        "box": [
+          518.8240967018,
+          264.0122070528,
+          567.405151384,
+          311.1431274496
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 26034286,
+        "box": [
+          486.9201660385,
+          283.5896606208,
+          551.211547858,
+          319.6025390592
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 9352651851332225230,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1442460,
+    "source": "images/v2/patch29/objects365_v2_01442460.jpg",
+    "sha256": "7aec844409384101016e98336d218fcbb2ee5ab9aa5aa9ac4f2d9ba6e49618f1",
+    "width": 683,
+    "height": 1024,
+    "category": "gloves",
+    "query": "gloves",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 12868722,
+        "box": [
+          454.31823730990004,
+          424.4796142592,
+          513.2329101493,
+          479.80200192
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 3066296959430274204,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1460698,
+    "source": "images/v2/patch30/objects365_v2_01460698.jpg",
+    "sha256": "399b8717ac980ae6a580a9041fba4c59b569d880cefbc56119f30aa3fcad0fc5",
+    "width": 1023,
+    "height": 682,
+    "category": "gloves",
+    "query": "gloves",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 13301153,
+        "box": [
+          350.031738276,
+          193.8770141858,
+          400.2235107486,
+          276.4808959924
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 13301154,
+        "box": [
+          194.6531982153,
+          322.5754394346,
+          261.85412601480004,
+          396.2236327852
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 13301159,
+        "box": [
+          516.7254638469001,
+          183.5923462252,
+          599.0882568462,
+          287.8946533496
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 13301160,
+        "box": [
+          519.9624023913,
+          291.8509521268,
+          610.5975342027001,
+          395.0743408436
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 12152056255905260453,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1950666,
+    "source": "images/v2/patch42/objects365_v2_01950666.jpg",
+    "sha256": "04a408bc2215369228314e792b5babc4ac6739f661cd754f7bcbed5d93b600d6",
+    "width": 3894,
+    "height": 5442,
+    "category": "gloves",
+    "query": "gloves",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 24841311,
+        "box": [
+          891.4672849764,
+          2018.8852537566,
+          1359.0620116854,
+          2358.5913084612002
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 24841312,
+        "box": [
+          1479.512695122,
+          2448.2973632598,
+          1687.9848630942,
+          2589.2363281728
+        ],
+        "audit_excluded": true,
+        "source_audit_reason": "partial blurry blue shape not identifiable"
+      }
+    ],
+    "dhash": 11441915710991675003,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1967865,
+    "source": "images/v2/patch42/objects365_v2_01967865.jpg",
+    "sha256": "48c633496982e9f1daa5bd13928588198143c939129b196a98bbd72adb0bc939",
+    "width": 1023,
+    "height": 681,
+    "category": "gloves",
+    "query": "gloves",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 25247695,
+        "box": [
+          297.54016114020004,
+          284.8391113371,
+          464.5228271277,
+          439.9510498359
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 25247696,
+        "box": [
+          332.3612060835,
+          246.85253908110002,
+          435.2414550594,
+          361.603637709
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 13020506794097760731,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1165790,
+    "source": "images/v2/patch22/objects365_v2_01165790.jpg",
+    "sha256": "8cdbacf9c73568bd3d34ee9c5bc28ef015d5e787049f6c8c6055bf47b70eebb3",
+    "width": 1024,
+    "height": 576,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6264807,
+        "box": [
+          0.7086181376,
+          433.29187013760003,
+          40.9158935552,
+          575.0336913984
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 6264808,
+        "box": [
+          0,
+          323.08154294400003,
+          59.3790282752,
+          405.0886840704
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14833263025315240435,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1198776,
+    "source": "images/v2/patch23/objects365_v2_01198776.jpg",
+    "sha256": "7dcce39b7457bdb30d4268a208701e22a5f50fbb8a0fbd7f12a9e5355c55696c",
+    "width": 768,
+    "height": 1024,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 7045427,
+        "box": [
+          17.5798950144,
+          585.2791747584,
+          621.7952881152,
+          903.0806884352
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 7045428,
+        "box": [
+          563.4334716672,
+          829.638061568,
+          767.9644775424,
+          1018.8056640512
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 7045429,
+        "box": [
+          81.589233408,
+          831.8945312768,
+          141.8678588928,
+          895.5454101504
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 7045430,
+        "box": [
+          150.9560547072,
+          452.9907226624,
+          538.263916032,
+          575.2984619008
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 7045431,
+        "box": [
+          0,
+          23.714477568,
+          767.871826176,
+          435.0042724352
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 9169081585954084619,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1424334,
+    "source": "images/v2/patch29/objects365_v2_01424334.jpg",
+    "sha256": "2890acd0af2139f562b7b691092c91d37bf25dea9e241c1956c3912b952c5db9",
+    "width": 1024,
+    "height": 683,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 12438496,
+        "box": [
+          590.0642089984,
+          528.9615478336,
+          708.0035400704,
+          615.3663330242
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 12438497,
+        "box": [
+          280.6192626688,
+          566.5097656357,
+          439.0303954944,
+          627.6416015443
+        ],
+        "audit_excluded": true,
+        "source_audit_reason": "partially visible green item unclear"
+      },
+      {
+        "source_annotation_id": 12438498,
+        "box": [
+          498.4726562816,
+          319.0958862164,
+          637.5162353664,
+          451.43115232469995
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 12438499,
+        "box": [
+          744.7991943168,
+          307.544799796,
+          869.9533691904,
+          347.2675781325
+        ],
+        "audit_excluded": true,
+        "source_audit_reason": "dark partly visible green object unclear"
+      },
+      {
+        "source_annotation_id": 12438500,
+        "box": [
+          478.3879394304,
+          76.6115112139,
+          610.2103271424,
+          224.4565429438
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 12438501,
+        "box": [
+          120.7723388928,
+          196.2649535985,
+          290.1953125376,
+          346.04467776539997
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 13885777870467839736,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1441544,
+    "source": "images/v2/patch29/objects365_v2_01441544.jpg",
+    "sha256": "73d3cf21c94314537ba79bdda28af71791aba98910b43bec453ef0caf6eadca0",
+    "width": 1024,
+    "height": 1024,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 12848162,
+        "box": [
+          461.7412109312,
+          532.6260985856,
+          781.3190918144,
+          879.5184326656
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 12848163,
+        "box": [
+          198.187500032,
+          418.3284912128,
+          337.5146484736,
+          567.97607424
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 2247815063636923340,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1494438,
+    "source": "images/v2/patch30/objects365_v2_01494438.jpg",
+    "sha256": "7803939c054b4466dc72d392bc533d39121f65cab92387f1917ff386d3b351ec",
+    "width": 1024,
+    "height": 696,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 14102595,
+        "box": [
+          207.1494140928,
+          501.65319822239996,
+          404.2320557056,
+          624.3764648424001
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 14102596,
+        "box": [
+          516.5545654272,
+          230.13311764559998,
+          672.9433593856,
+          538.505493144
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 14102597,
+        "box": [
+          397.3037109248,
+          87.0407714712,
+          549.1909179392,
+          354.05712889439997
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 10068061815624209520,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1507888,
+    "source": "images/v2/patch31/objects365_v2_01507888.jpg",
+    "sha256": "a550129c4a2bf9449ebe52b339a052fd8f8aaac78fad2650babff960d701dc14",
+    "width": 1024,
+    "height": 683,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 14415490,
+        "box": [
+          863.9587402752,
+          482.92102052160004,
+          891.960327168,
+          508.9224853334
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 14415491,
+        "box": [
+          548.5338134528,
+          519.2515869482,
+          577.5671387136,
+          544.7259521789
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 14415492,
+        "box": [
+          503.8637694976,
+          510.92724612570004,
+          543.084594688,
+          538.1752929636
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 14415493,
+        "box": [
+          391.156005888,
+          507.0350341623,
+          422.8161620992,
+          535.1136474531
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 14415494,
+        "box": [
+          337.93554688,
+          519.2393798941,
+          374.1744385024,
+          545.3374023283001
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 14415495,
+        "box": [
+          300.9343261696,
+          497.6890869376,
+          332.8112792576,
+          525.2191161993
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 13029143453218386694,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1536565,
+    "source": "images/v2/patch31/objects365_v2_01536565.jpg",
+    "sha256": "aff4a133a111e249ab2b05e64e9dfdab38f5f924273d6356a06dcb12f746c9ce",
+    "width": 1080,
+    "height": 1080,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 15086561,
+        "box": [
+          341.745483348,
+          749.4448242240001,
+          603.151733376,
+          949.696533252
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 15086562,
+        "box": [
+          624.7358398800001,
+          793.8118896120001,
+          753.040771488,
+          931.709838816
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 15086563,
+        "box": [
+          471.24951173999995,
+          677.498046912,
+          547.992675756,
+          745.847412156
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 17435882110473510034,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1968884,
+    "source": "images/v2/patch42/objects365_v2_01968884.jpg",
+    "sha256": "9a7ba7216715ebffda3d55c6e7d940457a32e4ffabb4d215afd7a054c3878839",
+    "width": 1024,
+    "height": 683,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 25271548,
+        "box": [
+          228.9077148672,
+          0.8228149493,
+          1024,
+          683
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 809835588943162828,
+    "lookalike_refs": []
+  },
+  {
+    "id": 140873,
+    "source": "images/v1/patch3/objects365_v1_00140873.jpg",
+    "sha256": "b7adf1fa3ea44549a341f7a1443d358d065b2b53bb808278e946d9e475f71a70",
+    "width": 769,
+    "height": 512,
+    "category": "hair dryer",
+    "query": "hair dryer",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 12762705,
+        "box": [
+          687.2136230453,
+          17.7259521536,
+          743.0949706871,
+          87.0958862336
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14756150164387307656,
+    "lookalike_refs": []
+  },
+  {
+    "id": 146078,
+    "source": "images/v1/patch3/objects365_v1_00146078.jpg",
+    "sha256": "8cd57b359ca1c35db31db597188dbe4461e390a7bd4cb9f65280c30d5a45ba09",
+    "width": 512,
+    "height": 683,
+    "category": "hair dryer",
+    "query": "hair dryer",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 23616648,
+        "box": [
+          137.5939941376,
+          185.44622799790002,
+          165.3870239232,
+          248.7979736602
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 7276969252570955004,
+    "lookalike_refs": []
+  },
+  {
+    "id": 158634,
+    "source": "images/v1/patch3/objects365_v1_00158634.jpg",
+    "sha256": "fdafef38d9bfb66f1038a4c955cff9687a6aae978e46f30be7847da1124c0359",
+    "width": 512,
+    "height": 683,
+    "category": "hair dryer",
+    "query": "hair dryer",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 23060405,
+        "box": [
+          172.7896118272,
+          403.3272705383,
+          221.4357910016,
+          441.4633788829
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 8138150232421892353,
+    "lookalike_refs": []
+  },
+  {
+    "id": 333358,
+    "source": "images/v1/patch7/objects365_v1_00333358.jpg",
+    "sha256": "27299c87e1f825b5a1014f0e6cf649f80baf6a27a7a086d1819eeed0822ccf9f",
+    "width": 512,
+    "height": 768,
+    "category": "hair dryer",
+    "query": "hair dryer",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 21560114,
+        "box": [
+          183.695983872,
+          302.1121826304,
+          217.3771362304,
+          341.7022705152
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 8124783205512289983,
+    "lookalike_refs": []
+  },
+  {
+    "id": 362135,
+    "source": "images/v1/patch7/objects365_v1_00362135.jpg",
+    "sha256": "e405492875cc8bbf7f9ba95ef9ac17d5e2d332e8347998827ba6543ea3f44c11",
+    "width": 512,
+    "height": 683,
+    "category": "hair dryer",
+    "query": "hair dryer",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 17843542,
+        "box": [
+          468.76843264,
+          310.4171142915,
+          501.0346679808,
+          363.8233642645
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 4399287097618995224,
+    "lookalike_refs": []
+  },
+  {
+    "id": 459499,
+    "source": "images/v1/patch9/objects365_v1_00459499.jpg",
+    "sha256": "aaa40a20dd24f628a3fbc23f0328153e1bbb0f9df09ae3da2952e75eee457c63",
+    "width": 771,
+    "height": 512,
+    "category": "hair dryer",
+    "query": "hair dryer",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 10734265,
+        "box": [
+          507.88635251880004,
+          279.7308959744,
+          591.3654785328,
+          330.3340453888
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 15631124857845428103,
+    "lookalike_refs": []
+  },
+  {
+    "id": 468142,
+    "source": "images/v1/patch9/objects365_v1_00468142.jpg",
+    "sha256": "6888434dc80bdfd57016d9f3578d4627e450782deb1fa671a37ee6c0af89f2ba",
+    "width": 756,
+    "height": 512,
+    "category": "hair dryer",
+    "query": "hair dryer",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 1675687,
+        "box": [
+          370.0566406404,
+          117.8443603456,
+          397.612060524,
+          183.2207031296
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16709458453935683838,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1144462,
+    "source": "images/v2/patch22/objects365_v2_01144462.jpg",
+    "sha256": "5bb6b5351ada4a248cb03bc61f19252c36655b560118bd6fff0b3634d7d70cfb",
+    "width": 1024,
+    "height": 683,
+    "category": "hair dryer",
+    "query": "hair dryer",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 5765441,
+        "box": [
+          435.6773681152,
+          614.9215087842,
+          475.244995072,
+          653.3388671717
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 8092537948965381942,
+    "lookalike_refs": []
+  },
+  {
+    "id": 67267,
+    "source": "images/v1/patch1/objects365_v1_00067267.jpg",
+    "sha256": "b0da6a38d31650b565b984f0f6cc7d556842b5282da5e375a1e5bcb9816a7c93",
+    "width": 683,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones or earphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 1009583,
+        "box": [
+          107.07147216809999,
+          267.9017944576,
+          143.871582039,
+          318.115051264
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 3955270787709333744,
+    "lookalike_refs": []
+  },
+  {
+    "id": 67287,
+    "source": "images/v1/patch1/objects365_v1_00067287.jpg",
+    "sha256": "45ddc9e5199640d00050cf0ef7621f34eed4a2390c67c775dac87c53dc9170cf",
+    "width": 683,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones or earphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 25565351,
+        "box": [
+          163.2307739086,
+          375.4365234176,
+          232.72888185379998,
+          416.0380249088
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 8087460442813556455,
+    "lookalike_refs": []
+  },
+  {
+    "id": 115327,
+    "source": "images/v1/patch2/objects365_v1_00115327.jpg",
+    "sha256": "1868c3e627367bd2b7efdfa5c070b01c048ff57c78fab5e05aa4332182cceb68",
+    "width": 686,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones or earphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 4684074,
+        "box": [
+          210.678771975,
+          164.466308608,
+          249.8082886012,
+          214.8704834048
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14766240823360409752,
+    "lookalike_refs": []
+  },
+  {
+    "id": 129476,
+    "source": "images/v1/patch2/objects365_v1_00129476.jpg",
+    "sha256": "081592bd561bc15e23a377038cb704e0b8b6234f85fed32e50327150b656ecd7",
+    "width": 683,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones or earphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 13126955,
+        "box": [
+          198.7520141578,
+          158.6564941312,
+          251.7338867252,
+          189.4432983552
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 17285318687664321427,
+    "lookalike_refs": []
+  },
+  {
+    "id": 170022,
+    "source": "images/v1/patch3/objects365_v1_00170022.jpg",
+    "sha256": "208813d788dbd47107be87636b38ec69c22ed3ebdc99434685c81f400708c18a",
+    "width": 720,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones or earphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 19745189,
+        "box": [
+          416.40002438399995,
+          32.2166137856,
+          476.032592808,
+          63.5490112512
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 11068408325377595544,
+    "lookalike_refs": []
+  },
+  {
+    "id": 171538,
+    "source": "images/v1/patch3/objects365_v1_00171538.jpg",
+    "sha256": "8dca13900d6da0017ce85990cbd7f67d60162581acf02166c4bda101f0e9f9f2",
+    "width": 683,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones or earphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 7081846,
+        "box": [
+          439.3433837649,
+          343.5297851392,
+          527.0499267268,
+          426.2244873216
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 7081847,
+        "box": [
+          312.8878174106,
+          130.1731567616,
+          416.7982177775,
+          197.5627441152
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 11721570506102889559,
+    "lookalike_refs": []
+  },
+  {
+    "id": 176912,
+    "source": "images/v1/patch3/objects365_v1_00176912.jpg",
+    "sha256": "6acdf962adbea99afd4dcb5359d01c6c979477e5c6b22529fdb7cb7d79f16e82",
+    "width": 683,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones or earphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 9778879,
+        "box": [
+          251.3334960747,
+          142.1925659136,
+          336.9240722526,
+          171.4061279232
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14377658203825222411,
+    "lookalike_refs": []
+  },
+  {
+    "id": 180806,
+    "source": "images/v1/patch3/objects365_v1_00180806.jpg",
+    "sha256": "888a56e20b87e17d98999994eb334e100de4bf4ae2fb3cbbe1f566b11338f53a",
+    "width": 683,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones or earphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 1912387,
+        "box": [
+          634.9852294968,
+          421.079772928,
+          682.7480469006,
+          480.4421997056
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 1912388,
+        "box": [
+          322.9699706768,
+          376.3473510912,
+          395.9259033367,
+          435.8293456896
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 1912389,
+        "box": [
+          123.8602294635,
+          328.657043456,
+          188.13269040720002,
+          368.2980957184
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 1912390,
+        "box": [
+          167.6713256603,
+          239.8585815552,
+          197.4006347973,
+          259.8743286272
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 1912391,
+        "box": [
+          549.6030273301001,
+          277.8894043136,
+          597.8636474398,
+          311.441955584
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 1912392,
+        "box": [
+          313.2238769741,
+          214.07873536,
+          335.5207519715,
+          234.266418432
+        ],
+        "audit_excluded": true,
+        "source_audit_reason": "blurred dark reflective object"
+      }
+    ],
+    "dhash": 8697758427804233325,
+    "lookalike_refs": []
+  },
+  {
+    "id": 349860,
+    "source": "images/v1/patch7/objects365_v1_00349860.jpg",
+    "sha256": "3ff185e6cfebd90b06cd33d5841ffccc238b9de9eb0daf2411d6de9ae24224cd",
+    "width": 683,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones or earphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6468901,
+        "box": [
+          566.7545165684,
+          348.2791748096,
+          641.599609402,
+          374.429870592
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 8798643367876367926,
+    "lookalike_refs": []
+  },
+  {
+    "id": 438117,
+    "source": "images/v1/patch9/objects365_v1_00438117.jpg",
+    "sha256": "daacaf500bf5a14741c3981e462a5463202c430aa3519812ec4e72f81e193a69",
+    "width": 768,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones or earphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 241882,
+        "box": [
+          355.3140869376,
+          331.6317749248,
+          428.09387205120004,
+          385.6967773184
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 7884443932525134309,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1479228,
+    "source": "images/v2/patch30/objects365_v2_01479228.jpg",
+    "sha256": "ce809824c2bb087bb5cb651638e68d93254114f8e66af82920719af84c7ad000",
+    "width": 1024,
+    "height": 768,
+    "category": "head phone",
+    "query": "headphones or earphones",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 13740654,
+        "box": [
+          43.8907470848,
+          66.7958373888,
+          221.7935791104,
+          214.488769536
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 15028674842176833993,
+    "lookalike_refs": []
+  },
+  {
+    "id": 350892,
+    "source": "images/v1/patch7/objects365_v1_00350892.jpg",
+    "sha256": "12fdebd8255cfa3ba4103c166ebd8062e0336d02bf0772e4ba89395fe96a8333",
+    "width": 600,
+    "height": 480,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 7663159,
+        "box": [
+          221.78863524000002,
+          218.381408688,
+          276.08013918,
+          282.009704592
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 11732431442456701024,
+    "lookalike_refs": []
+  },
+  {
+    "id": 428290,
+    "source": "images/v1/patch9/objects365_v1_00428290.jpg",
+    "sha256": "28252e332e9a3db82f0fcc687486c603158b1498f8560fe703f9af45d8a4dea5",
+    "width": 638,
+    "height": 512,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 14373265,
+        "box": [
+          176.500549302,
+          240.792053248,
+          204.9969482418,
+          272.9953003008
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 2292307684240623118,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1189703,
+    "source": "images/v2/patch23/objects365_v2_01189703.jpg",
+    "sha256": "ab5ae46bf5f413b9f39e1282a157fe405340d659e06c5302aaa7e530c67a4b90",
+    "width": 369,
+    "height": 500,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6827689,
+        "box": [
+          292.2982787961,
+          231.125,
+          327.5147705022,
+          267.03546145
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 1019757124666110455,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1190042,
+    "source": "images/v2/patch23/objects365_v2_01190042.jpg",
+    "sha256": "737a2180913540072859fcace3850ef430047293332ac01c7da2b0a01e9c8dec",
+    "width": 1024,
+    "height": 708,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6835830,
+        "box": [
+          430.3862304768,
+          435.60925293120005,
+          454.485839872,
+          501.809570286
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14670676664627313826,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1443603,
+    "source": "images/v2/patch29/objects365_v2_01443603.jpg",
+    "sha256": "06ee50492ad917c477c51d86f6b14ca0e7cee9ab088fa930c2e5a1bbae5968cd",
+    "width": 1024,
+    "height": 1024,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 12895205,
+        "box": [
+          312.8416748544,
+          230.5057373184,
+          482.5568847872,
+          384.1668701184
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 3468179570467038693,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1460427,
+    "source": "images/v2/patch30/objects365_v2_01460427.jpg",
+    "sha256": "09516ff008380fcda389964d857e51fd3c4f088efd577f20ac32088f01808269",
+    "width": 375,
+    "height": 500,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 13294629,
+        "box": [
+          175.0018310625,
+          205.87298585,
+          227.72363280000002,
+          254.0856323
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 17355982998275439933,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1505011,
+    "source": "images/v2/patch31/objects365_v2_01505011.jpg",
+    "sha256": "7df5a941f7309df4e25c9a2449c8d394f90f8ccc6f5ceea3d623a3c53dc0e8e0",
+    "width": 1024,
+    "height": 681,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 14347879,
+        "box": [
+          322.089843712,
+          126.59313967380001,
+          510.6874999808,
+          425.4477538827
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 6488049903768830976,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1526164,
+    "source": "images/v2/patch31/objects365_v2_01526164.jpg",
+    "sha256": "825563ea6af6d2c03fd23a058b020dcabe52b16be2028ae007673d19daf935d4",
+    "width": 1024,
+    "height": 683,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 14844439,
+        "box": [
+          735.114624,
+          330.805786119,
+          935.6536864768,
+          511.1413574052
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 15586402513925987113,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1535369,
+    "source": "images/v2/patch31/objects365_v2_01535369.jpg",
+    "sha256": "44fe4a43ff6b54ff719b0908566fed6f62202116614bc2971fbd365e113c6ae2",
+    "width": 1024,
+    "height": 768,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 15059457,
+        "box": [
+          637.7559814144,
+          16.3872680448,
+          723.3463135232,
+          107.419799808
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 15059458,
+        "box": [
+          573.4545898496,
+          24.650207539200004,
+          657.0559082496,
+          88.2598877184
+        ],
+        "audit_excluded": true,
+        "source_audit_reason": "only partly visible crown, body obscured"
+      }
+    ],
+    "dhash": 145861367676723444,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1943343,
+    "source": "images/v2/patch42/objects365_v2_01943343.jpg",
+    "sha256": "484a548bd1cf9d436586bd7dc552c6bbdde642488bd4087794b253522fa3b31a",
+    "width": 640,
+    "height": 800,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 24665302,
+        "box": [
+          412.34484864,
+          582.2069091999999,
+          640,
+          799.58618168
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 24665303,
+        "box": [
+          0.16632083200000003,
+          601.8297119199999,
+          251.36523436800002,
+          799.8524169599999
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 8298284265223144658,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1966960,
+    "source": "images/v2/patch42/objects365_v2_01966960.jpg",
+    "sha256": "cf6176bf11f60bfac7674b6e0938b1bf354e46d6dce3e168ed4fcca75517f0d9",
+    "width": 1024,
+    "height": 768,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 25225931,
+        "box": [
+          181.892089856,
+          223.81842040319998,
+          287.5095215104,
+          351.5755615488
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16130762963373192886,
+    "lookalike_refs": []
+  },
+  {
+    "id": 336635,
+    "source": "images/v1/patch7/objects365_v1_00336635.jpg",
+    "sha256": "cfa9fe5bdf39ece97c536236f0b24d774712af4f61db4fd8faa7a8f96e31a6f6",
+    "width": 997,
+    "height": 512,
+    "category": "soccer",
+    "query": "soccer ball",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 21645702,
+        "box": [
+          94.3952776532,
+          259.4172545536,
+          120.4446653402,
+          288.3213697536
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14872932578963314573,
+    "lookalike_refs": []
+  },
+  {
+    "id": 366389,
+    "source": "images/v1/patch7/objects365_v1_00366389.jpg",
+    "sha256": "4c1770690a52504356dafef6f59ead7ddf73d0846dda283adaf078c60f91b692",
+    "width": 683,
+    "height": 512,
+    "category": "soccer",
+    "query": "soccer ball",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 7056051,
+        "box": [
+          359.5472412112,
+          310.970825216,
+          383.24389650070003,
+          336.4758910976
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 3657137931465006092,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1140769,
+    "source": "images/v2/patch22/objects365_v2_01140769.jpg",
+    "sha256": "2b8eebb37363d2bf25e2b25915c0536a12f57b43505efdcf5c6a4117dbbdd0cd",
+    "width": 1024,
+    "height": 768,
+    "category": "soccer",
+    "query": "soccer ball",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 5677512,
+        "box": [
+          101.8065185792,
+          369.13720704,
+          169.6933594112,
+          439.49267581439995
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 5677514,
+        "box": [
+          476.5714111488,
+          425.5556640768,
+          537.3358154752,
+          488.61303713280006
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 5677515,
+        "box": [
+          572.3040771072,
+          425.5556640768,
+          637.6545410048,
+          492.6258544896
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 5677516,
+        "box": [
+          386.6163330048,
+          622.9593505536,
+          440.9281005568,
+          677.2711181568
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 5677517,
+        "box": [
+          275.5078124544,
+          635.3835449088,
+          337.2741699584,
+          698.2148437248
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 5677518,
+        "box": [
+          184.6838378496,
+          657.2021484288,
+          249.4929199104,
+          713.7958984704001
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 5009699217071886188,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1216872,
+    "source": "images/v2/patch23/objects365_v2_01216872.jpg",
+    "sha256": "a3851c43bf1ae224e56577fa80cb79289bd37e9a462dbee2ccf6270be2baa492",
+    "width": 1024,
+    "height": 733,
+    "category": "soccer",
+    "query": "soccer ball",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 7480491,
+        "box": [
+          739.0770264064,
+          399.4926757561,
+          774.9945068544,
+          432.84460448780004
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 2603152083858832159,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1535037,
+    "source": "images/v2/patch31/objects365_v2_01535037.jpg",
+    "sha256": "a688623592f79c2e2009002c301b80ed848b64e561667830ee04ec8272a10a57",
+    "width": 1024,
+    "height": 683,
+    "category": "soccer",
+    "query": "soccer ball",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 15051416,
+        "box": [
+          781.4516601856,
+          290.9066162025,
+          818.7757568,
+          334.75335693989996
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 9112736945419746291,
+    "lookalike_refs": []
+  },
+  {
+    "id": 322898,
+    "source": "images/v1/patch7/objects365_v1_00322898.jpg",
+    "sha256": "b8917942d550b45d16a8e08c93f294fe782bc5e4f50080c3bafc2190810aebad",
+    "width": 512,
+    "height": 683,
+    "category": "trash bin can",
+    "query": "trash can",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 11359106,
+        "box": [
+          461.0602417152,
+          542.575683564,
+          500.6259155456,
+          647.4219970551
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14831645044222893718,
+    "lookalike_refs": []
+  },
+  {
+    "id": 350752,
+    "source": "images/v1/patch7/objects365_v1_00350752.jpg",
+    "sha256": "f5d164fc2e2d7565f3d2cf214ebd301b9b67ff8ff6f940b3e627a1239232be87",
+    "width": 683,
+    "height": 512,
+    "category": "trash bin can",
+    "query": "trash can",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 9288819,
+        "box": [
+          505.62988282649997,
+          386.3930663936,
+          598.3481445544,
+          512
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14532193063162358884,
+    "lookalike_refs": []
+  },
+  {
+    "id": 355056,
+    "source": "images/v1/patch7/objects365_v1_00355056.jpg",
+    "sha256": "34d0b958de387f994147bd975f7d8351bdfa88519462048623355458021a6a5b",
+    "width": 683,
+    "height": 512,
+    "category": "trash bin can",
+    "query": "trash can",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 8741021,
+        "box": [
+          180.9941406494,
+          387.8471069184,
+          249.4887084986,
+          488.918334976
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 17434348538085404394,
+    "lookalike_refs": []
+  },
+  {
+    "id": 444360,
+    "source": "images/v1/patch9/objects365_v1_00444360.jpg",
+    "sha256": "6f1e80bf164afdc8e58e4d2bcb2a57492593d63cfed34c945331b3f90a13f011",
+    "width": 683,
+    "height": 512,
+    "category": "trash bin can",
+    "query": "trash can",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 18322829,
+        "box": [
+          141.2180786143,
+          285.8809814528,
+          197.37268063180002,
+          384.1370239488
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 12955319023761484256,
+    "lookalike_refs": []
+  },
+  {
+    "id": 732374,
+    "source": "images/v1/patch15/objects365_v1_00732374.jpg",
+    "sha256": "24e25cad3127426862a4a376a0b35890cff5a395b118f1a20fee9ccec9c11181",
+    "width": 683,
+    "height": 512,
+    "category": "trash bin can",
+    "query": "trash can",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6961654,
+        "box": [
+          605.2620849812,
+          386.22906496,
+          669.1832275267,
+          467.3078613504
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 14829744191044132952,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1155009,
+    "source": "images/v2/patch22/objects365_v2_01155009.jpg",
+    "sha256": "71caef6d11a3af3903b9b144b82e3ee664c8564dc7ea1345fa6f4c357f265e4d",
+    "width": 1024,
+    "height": 768,
+    "category": "trash bin can",
+    "query": "trash can",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 6012890,
+        "box": [
+          8.2514648064,
+          515.5217285376,
+          62.745971712,
+          596.8067626751999
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16276327309744234451,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1464780,
+    "source": "images/v2/patch30/objects365_v2_01464780.jpg",
+    "sha256": "727616a09c87ad18945b0ef65b834423f37836655bb0488d8ac5e8506b8b0d77",
+    "width": 1024,
+    "height": 768,
+    "category": "trash bin can",
+    "query": "trash can",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 13397366,
+        "box": [
+          380.9388427264,
+          498.2357177856,
+          429.4466552832,
+          567.8166504192
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 13397367,
+        "box": [
+          351.913696256,
+          487.1027831808,
+          387.6981200896,
+          546.3459472896
+        ],
+        "audit_excluded": false
+      },
+      {
+        "source_annotation_id": 13397368,
+        "box": [
+          107.5159912448,
+          478.84069824,
+          132.0538330112,
+          518.1514892544001
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 16159090902303194360,
+    "lookalike_refs": []
+  },
+  {
+    "id": 1515622,
+    "source": "images/v2/patch31/objects365_v2_01515622.jpg",
+    "sha256": "cef18b8c42d2bd02a660099cfdb6049f0473a2629cf2f167beede2c6fb972bbf",
+    "width": 500,
+    "height": 375,
+    "category": "trash bin can",
+    "query": "trash can",
+    "source_negative": false,
+    "verified_negative": false,
+    "truth": [
+      {
+        "source_annotation_id": 14596452,
+        "box": [
+          442.26879885,
+          122.5901184,
+          486.0787964,
+          201.6495971625
+        ],
+        "audit_excluded": false
+      }
+    ],
+    "dhash": 17537364093396818715,
+    "lookalike_refs": []
+  },
+  {
+    "id": 113723,
+    "source": "images/v1/patch2/objects365_v1_00113723.jpg",
+    "sha256": "1a1f4c68b17990806bf442e6c88bf9ae9b6c0d94b81cd38f4a6f4d54a15342f5",
+    "width": 768,
+    "height": 512,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 4158862309812845435,
+    "lookalike_refs": [
+      {
+        "category_id": 16,
+        "box": [
+          4.0543823616,
+          49.1344604672,
+          767.1599121408,
+          500.5812988416001
+        ]
+      },
+      {
+        "category_id": 16,
+        "box": [
+          356.96203614719997,
+          0,
+          587.2686767616,
+          54.8634643456
+        ]
+      }
+    ]
+  },
+  {
+    "id": 114218,
+    "source": "images/v1/patch2/objects365_v1_00114218.jpg",
+    "sha256": "7aa0123b4f4a5508fe773458d490d5b3eaf3fe89f27fb37b4b6de242f20a19f7",
+    "width": 750,
+    "height": 500,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 14395692464703028452,
+    "lookalike_refs": [
+      {
+        "category_id": 19,
+        "box": [
+          499.30712887500005,
+          453.53082275,
+          631.1630859,
+          500
+        ]
+      }
+    ]
+  },
+  {
+    "id": 351708,
+    "source": "images/v1/patch7/objects365_v1_00351708.jpg",
+    "sha256": "e4c6cdc8d88c02d20be9474260631af2044c80e5a38aec2bcbde1134152d52e8",
+    "width": 585,
+    "height": 512,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17936025136635404642,
+    "lookalike_refs": [
+      {
+        "category_id": 19,
+        "box": [
+          153.0059204115,
+          79.5072021504,
+          268.993225098,
+          124.2553711104
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1172781,
+    "source": "images/v2/patch22/objects365_v2_01172781.jpg",
+    "sha256": "9e3a9daf457984e918e0777eff6ba9b61dc7d56651fd386d7cf3a438b01ec26c",
+    "width": 1024,
+    "height": 683,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 109137188703223230,
+    "lookalike_refs": [
+      {
+        "category_id": 16,
+        "box": [
+          305.2976073728,
+          281.9003295905,
+          503.3062744064,
+          375.0463867292
+        ]
+      },
+      {
+        "category_id": 16,
+        "box": [
+          493.3471679488,
+          287.7585448965,
+          680.2250976256,
+          373.2889404418
+        ]
+      },
+      {
+        "category_id": 16,
+        "box": [
+          531.1328124928,
+          222.80529782899998,
+          683.2797851648,
+          312.1853637948
+        ]
+      },
+      {
+        "category_id": 16,
+        "box": [
+          176.015747072,
+          250.270324683,
+          364.531616256,
+          335.48980715389996
+        ]
+      },
+      {
+        "category_id": 16,
+        "box": [
+          98.7062987776,
+          199.7981567203,
+          343.3392333824,
+          283.5827026352
+        ]
+      },
+      {
+        "category_id": 16,
+        "box": [
+          386.2692871168,
+          168.8992309831,
+          532.5407715328,
+          244.6784668098
+        ]
+      },
+      {
+        "category_id": 99,
+        "box": [
+          0.0059814912,
+          209.7480468999,
+          940.5220946944,
+          682.9954833892999
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1455267,
+    "source": "images/v2/patch29/objects365_v2_01455267.jpg",
+    "sha256": "d2ca9db08338d1fc30d6d4dbc91cb1f9599ea4dababe653beebc513181c06a9c",
+    "width": 1024,
+    "height": 768,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 9671986656395980976,
+    "lookalike_refs": [
+      {
+        "category_id": 16,
+        "box": [
+          845.7038574592,
+          0.6923827968,
+          1024,
+          79.628173824
+        ]
+      },
+      {
+        "category_id": 16,
+        "box": [
+          564.8339844096,
+          0,
+          796.1323242496,
+          82.7561035008
+        ]
+      },
+      {
+        "category_id": 16,
+        "box": [
+          39.0712890368,
+          37.089538559999994,
+          991.173828096,
+          756.5118408192
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1475101,
+    "source": "images/v2/patch30/objects365_v2_01475101.jpg",
+    "sha256": "8bffc6115b097e48fc9c67af74dc4a238dff90d1aeda1a777e5c33d41c6c0489",
+    "width": 1023,
+    "height": 680,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 14165394605139086449,
+    "lookalike_refs": [
+      {
+        "category_id": 16,
+        "box": [
+          0.11035152150000001,
+          422.43615724000006,
+          419.5456543443,
+          679.637084952
+        ]
+      },
+      {
+        "category_id": 16,
+        "box": [
+          169.6892090058,
+          26.121215836,
+          862.6676024901,
+          510.533325224
+        ]
+      },
+      {
+        "category_id": 16,
+        "box": [
+          920.0290527648,
+          241.28417968,
+          1023,
+          575.686645508
+        ]
+      },
+      {
+        "category_id": 99,
+        "box": [
+          0,
+          86.833801288,
+          1023,
+          680
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1501758,
+    "source": "images/v2/patch31/objects365_v2_01501758.jpg",
+    "sha256": "6cb5a6d53fa2c31687c3c5a9bb38c785c6a4c460761e6b00d25ff20bac628630",
+    "width": 768,
+    "height": 1024,
+    "category": "cutting/chopping board",
+    "query": "cutting board",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17951083324673707378,
+    "lookalike_refs": [
+      {
+        "category_id": 16,
+        "box": [
+          0,
+          624.3128662016,
+          765.833129856,
+          1024
+        ]
+      },
+      {
+        "category_id": 99,
+        "box": [
+          0.8370361344000001,
+          560.229492224,
+          768,
+          1024
+        ]
+      }
+    ]
+  },
+  {
+    "id": 164151,
+    "source": "images/v1/patch3/objects365_v1_00164151.jpg",
+    "sha256": "d529c361b17a8ff563c71287181c97f20f566a7d318b836c2cd758b75ca20faa",
+    "width": 747,
+    "height": 497,
+    "category": "earphone",
+    "query": "earphones",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 11566370325075615942,
+    "lookalike_refs": [
+      {
+        "category_id": 126,
+        "box": [
+          540.0836181603,
+          17.6040649386,
+          683.9610595605,
+          125.87548829939999
+        ]
+      }
+    ]
+  },
+  {
+    "id": 458560,
+    "source": "images/v1/patch9/objects365_v1_00458560.jpg",
+    "sha256": "bee8d98cb1c0bba7cd6ff93be31b752dee26de2a52017040296e54e0746c1c96",
+    "width": 588,
+    "height": 512,
+    "category": "earphone",
+    "query": "earphones",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 15891334932297824281,
+    "lookalike_refs": [
+      {
+        "category_id": 8,
+        "box": [
+          88.0106201352,
+          96.2172851712,
+          174.3790283004,
+          124.2732544
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1198143,
+    "source": "images/v2/patch23/objects365_v2_01198143.jpg",
+    "sha256": "0394f8232f773d68252cfcc48293bb7654fcf46bd3b14e3e1c72fb204d61846a",
+    "width": 375,
+    "height": 500,
+    "category": "earphone",
+    "query": "earphones",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 14325882046061334477,
+    "lookalike_refs": [
+      {
+        "category_id": 8,
+        "box": [
+          147.509826675,
+          97.82250975,
+          211.55090332499998,
+          134.35882569999998
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1966395,
+    "source": "images/v2/patch42/objects365_v2_01966395.jpg",
+    "sha256": "edb7371d22fcc6f7ff268f104037ee0f1bb54277da85b71e6d1d611e57857b9e",
+    "width": 754,
+    "height": 1024,
+    "category": "earphone",
+    "query": "earphones",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 4212514327304354456,
+    "lookalike_refs": [
+      {
+        "category_id": 8,
+        "box": [
+          372.0854491874,
+          109.7304687616,
+          492.8041992094,
+          185.5759277056
+        ]
+      }
+    ]
+  },
+  {
+    "id": 460738,
+    "source": "images/v1/patch9/objects365_v1_00460738.jpg",
+    "sha256": "03136b11ad7494f4cb654dc4cb06dda3096f83d628792844642a55373bb587b9",
+    "width": 512,
+    "height": 683,
+    "category": "gloves",
+    "query": "gloves",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 5624466099065854988,
+    "lookalike_refs": [
+      {
+        "category_id": 5,
+        "box": [
+          143.1903686656,
+          279.9722289914,
+          210.4476928512,
+          335.16711424190004
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1154597,
+    "source": "images/v2/patch22/objects365_v2_01154597.jpg",
+    "sha256": "483f075b6c7c1f160a35cdfa55f2a6a881e9a9373b6bd14657e31e01e21238e7",
+    "width": 1024,
+    "height": 768,
+    "category": "gloves",
+    "query": "gloves",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 11728369078313076416,
+    "lookalike_refs": [
+      {
+        "category_id": 5,
+        "box": [
+          311.9534912512,
+          108.349792512,
+          494.2049560576,
+          221.8834838784
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1184840,
+    "source": "images/v2/patch23/objects365_v2_01184840.jpg",
+    "sha256": "e7ecd262c6f2bc01cc2ea9f2e6d5f28aaf3372561523d1d625e61187859c49df",
+    "width": 1023,
+    "height": 686,
+    "category": "gloves",
+    "query": "gloves",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 8102382358236303494,
+    "lookalike_refs": [
+      {
+        "category_id": 46,
+        "box": [
+          198.3847656483,
+          635.7939453404,
+          291.1829833902,
+          685.9583740002
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1190980,
+    "source": "images/v2/patch23/objects365_v2_01190980.jpg",
+    "sha256": "4516ef1c55ed870bc1432c58c14d782ba74a765a7b80344ef78d80e533649d39",
+    "width": 1024,
+    "height": 678,
+    "category": "gloves",
+    "query": "gloves",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 7163381310874548587,
+    "lookalike_refs": [
+      {
+        "category_id": 4,
+        "box": [
+          13.9952392192,
+          138.6727905132,
+          117.809570304,
+          204.73638918900002
+        ]
+      },
+      {
+        "category_id": 46,
+        "box": [
+          833.2575683584,
+          534.3011474844,
+          944.7325438976,
+          612.681884766
+        ]
+      },
+      {
+        "category_id": 46,
+        "box": [
+          717.428100608,
+          528.1893310614,
+          833.8796386304,
+          603.5842284822
+        ]
+      },
+      {
+        "category_id": 46,
+        "box": [
+          181.4700928,
+          589.1765136918,
+          357.313476608,
+          644.1275634798001
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1512314,
+    "source": "images/v2/patch31/objects365_v2_01512314.jpg",
+    "sha256": "9923ca2ee459bb1e28bdaf196d3ab26978c567c34f8e346f4e7de25a745b4684",
+    "width": 500,
+    "height": 375,
+    "category": "gloves",
+    "query": "gloves",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 15919350178667941341,
+    "lookalike_refs": [
+      {
+        "category_id": 46,
+        "box": [
+          246.68896485,
+          341.68426515,
+          299.18554689999996,
+          374.9650268625
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1519603,
+    "source": "images/v2/patch31/objects365_v2_01519603.jpg",
+    "sha256": "ef2396d893f169fb12c257e416d3dd79e67684f41c8b6bad543451830a43eb1b",
+    "width": 374,
+    "height": 500,
+    "category": "gloves",
+    "query": "gloves",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 9309278233364025685,
+    "lookalike_refs": [
+      {
+        "category_id": 4,
+        "box": [
+          192.38232420880001,
+          464.92803955,
+          227.3142089724,
+          499.87957765000004
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1530771,
+    "source": "images/v2/patch31/objects365_v2_01530771.jpg",
+    "sha256": "9e1e6da35c873cd89e20ce491506d501f9a0f40797c3055024c89d91cef6867f",
+    "width": 680,
+    "height": 1024,
+    "category": "gloves",
+    "query": "gloves",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 5462170111151675275,
+    "lookalike_refs": [
+      {
+        "category_id": 4,
+        "box": [
+          178.45892330799998,
+          687.0612793344,
+          253.22296144,
+          753.814819328
+        ]
+      }
+    ]
+  },
+  {
+    "id": 73195,
+    "source": "images/v1/patch1/objects365_v1_00073195.jpg",
+    "sha256": "ededa8a0bda89f50d8d0e74e814ee982acd898094f70db1effa016761f8dab2d",
+    "width": 774,
+    "height": 512,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 13347838069086703433,
+    "lookalike_refs": [
+      {
+        "category_id": 83,
+        "box": [
+          226.5988769406,
+          395.5930176,
+          291.2651366814,
+          443.3799438336
+        ]
+      },
+      {
+        "category_id": 83,
+        "box": [
+          146.3420410056,
+          424.8991699456,
+          212.7051391662,
+          470.1467895296
+        ]
+      }
+    ]
+  },
+  {
+    "id": 714835,
+    "source": "images/v1/patch15/objects365_v1_00714835.jpg",
+    "sha256": "2e491a3167bb53b2cbf32e48cfb0e7eb78470e5c5d3bca16a63ed94e005315c0",
+    "width": 512,
+    "height": 724,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 18004416896612721780,
+    "lookalike_refs": [
+      {
+        "category_id": 156,
+        "box": [
+          341.7025146368,
+          245.56243899799998,
+          414.7651367424,
+          317.1340332024
+        ]
+      },
+      {
+        "category_id": 156,
+        "box": [
+          116.550292992,
+          212.01330563000002,
+          169.4834594816,
+          332.7902832052
+        ]
+      },
+      {
+        "category_id": 156,
+        "box": [
+          0.0568847872,
+          222.420349148,
+          54.9217529344,
+          322.84082028480003
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1180786,
+    "source": "images/v2/patch23/objects365_v2_01180786.jpg",
+    "sha256": "fc226d968c1bcefddda45121d8d6c942ece0bce7a613f3655bdf90043a67c5a2",
+    "width": 683,
+    "height": 1024,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 1713549719337185410,
+    "lookalike_refs": [
+      {
+        "category_id": 83,
+        "box": [
+          388.230102553,
+          150.3624267776,
+          657.9145508149,
+          420.0469970944
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1196317,
+    "source": "images/v2/patch23/objects365_v2_01196317.jpg",
+    "sha256": "faaf5b0df68554c930c672000d81e79607d6e4e5a6622ab1fc5956a8d131ea28",
+    "width": 1024,
+    "height": 768,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17348757672820537458,
+    "lookalike_refs": [
+      {
+        "category_id": 283,
+        "box": [
+          124.0574951424,
+          452.546752896,
+          261.7923584,
+          575.7833251584
+        ]
+      },
+      {
+        "category_id": 283,
+        "box": [
+          439.6456298496,
+          312.8614501632,
+          532.904052736,
+          378.7292480256
+        ]
+      },
+      {
+        "category_id": 283,
+        "box": [
+          710.290771456,
+          363.077514624,
+          799.6362304512,
+          449.81433108479996
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1215419,
+    "source": "images/v2/patch23/objects365_v2_01215419.jpg",
+    "sha256": "5b6431c6b8a5b957402370ae3216602e4fd8d53cba5ed3735326221fe0f15875",
+    "width": 4000,
+    "height": 3000,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 2603801066568345332,
+    "lookalike_refs": [
+      {
+        "category_id": 156,
+        "box": [
+          2263.823242,
+          949.4763183,
+          2632.0615236,
+          1327.9433594999998
+        ]
+      },
+      {
+        "category_id": 156,
+        "box": [
+          2186.3315428,
+          666.965088,
+          2581.4096680000002,
+          971.8620606000001
+        ]
+      },
+      {
+        "category_id": 156,
+        "box": [
+          1163.8417968,
+          622.2192384,
+          1470.1035156,
+          902.1140136
+        ]
+      },
+      {
+        "category_id": 105,
+        "box": [
+          2086.5283203999998,
+          545.2309569,
+          2509.8881836,
+          763.0288085999999
+        ]
+      },
+      {
+        "category_id": 105,
+        "box": [
+          2117.2099608,
+          1266.5703126,
+          2666.1577148,
+          1720.0493163
+        ]
+      },
+      {
+        "category_id": 105,
+        "box": [
+          879.8906248000001,
+          792.5898437999999,
+          1117.1928712000001,
+          1275.3071289
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1426896,
+    "source": "images/v2/patch29/objects365_v2_01426896.jpg",
+    "sha256": "2b554c48e8635fff5af2d554acb3a1f345d5dde54a6f44fcefae474ff54684b5",
+    "width": 1024,
+    "height": 768,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 1017035590693488263,
+    "lookalike_refs": [
+      {
+        "category_id": 83,
+        "box": [
+          753.7319335936,
+          0,
+          1000.1856689152,
+          232.1921386752
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1482860,
+    "source": "images/v2/patch30/objects365_v2_01482860.jpg",
+    "sha256": "1432df54bd634fe54158f31239d31e49bcb0db544a0c37ae573a21be2ef81cf5",
+    "width": 1024,
+    "height": 683,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17135380166355609202,
+    "lookalike_refs": [
+      {
+        "category_id": 105,
+        "box": [
+          6.6099853312,
+          14.7548217483,
+          379.3782959104,
+          382.9399414205
+        ]
+      },
+      {
+        "category_id": 105,
+        "box": [
+          322.8519286784,
+          234.7492675688,
+          613.1223144448,
+          476.13195803900004
+        ]
+      },
+      {
+        "category_id": 105,
+        "box": [
+          471.042602496,
+          65.1702270836,
+          848.3941650432,
+          437.9384765333
+        ]
+      },
+      {
+        "category_id": 105,
+        "box": [
+          801.0343017472,
+          393.6340331811,
+          1023.521118208,
+          683
+        ]
+      },
+      {
+        "category_id": 105,
+        "box": [
+          492.741332992,
+          461.13281250619997,
+          890.6289062912,
+          683
+        ]
+      },
+      {
+        "category_id": 105,
+        "box": [
+          179.8394775552,
+          338.804992646,
+          557.1243896832,
+          683
+        ]
+      },
+      {
+        "category_id": 105,
+        "box": [
+          0.3420409856,
+          366.8806152164,
+          233.0672607232,
+          682.8570556812999
+        ]
+      },
+      {
+        "category_id": 105,
+        "box": [
+          0,
+          459.1623535448,
+          94.08105472,
+          683
+        ]
+      },
+      {
+        "category_id": 105,
+        "box": [
+          258.041992192,
+          648.8884277656,
+          476.972900352,
+          683
+        ]
+      },
+      {
+        "category_id": 105,
+        "box": [
+          358.6008300544,
+          107.5609741018,
+          436.9945068544,
+          250.46606442360002
+        ]
+      },
+      {
+        "category_id": 105,
+        "box": [
+          618.4149170176,
+          0.0416259814,
+          919.8795165696,
+          70.8961181745
+        ]
+      },
+      {
+        "category_id": 105,
+        "box": [
+          908.8270263296,
+          0.16357419709999999,
+          1023.678344704,
+          122.7127075035
+        ]
+      },
+      {
+        "category_id": 105,
+        "box": [
+          557.6885986304,
+          430.81054687910006,
+          811.694091776,
+          506.10205076660003
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1511857,
+    "source": "images/v2/patch31/objects365_v2_01511857.jpg",
+    "sha256": "99224f20970466aee6b4448dc39e5730129eecfea711fe6963d7c385454bd8e6",
+    "width": 1024,
+    "height": 768,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 5716540343607423577,
+    "lookalike_refs": [
+      {
+        "category_id": 283,
+        "box": [
+          473.1682128896,
+          8.3143921152,
+          711.6883545088,
+          206.2651367424
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1532212,
+    "source": "images/v2/patch31/objects365_v2_01532212.jpg",
+    "sha256": "c08ca8f1ddcb03e858a6053667970eadd86c9711c60ce57384121d4cd1cbfa65",
+    "width": 500,
+    "height": 500,
+    "category": "grape",
+    "query": "grape",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 18428746526289747188,
+    "lookalike_refs": [
+      {
+        "category_id": 156,
+        "box": [
+          387.03894045,
+          175.46496580000002,
+          454.09051515,
+          246.82702635
+        ]
+      },
+      {
+        "category_id": 156,
+        "box": [
+          271.13543699999997,
+          216.6538086,
+          308.49279785,
+          275.56341555
+        ]
+      },
+      {
+        "category_id": 156,
+        "box": [
+          167.68444825,
+          258.32159425000003,
+          243.83587645,
+          322.4995117
+        ]
+      },
+      {
+        "category_id": 156,
+        "box": [
+          121.70617675000001,
+          174.02813719999997,
+          195.94189455,
+          225.7536621
+        ]
+      },
+      {
+        "category_id": 156,
+        "box": [
+          50.8572998,
+          197.82977295,
+          91.08825685,
+          247.913208
+        ]
+      }
+    ]
+  },
+  {
+    "id": 127016,
+    "source": "images/v1/patch2/objects365_v1_00127016.jpg",
+    "sha256": "d4583afb1dc4b92742d4bcb08b700571be7cd7207a39f3a6168ebdcbbc7e99d0",
+    "width": 768,
+    "height": 512,
+    "category": "hair dryer",
+    "query": "hair dryer",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 6374052176480631009,
+    "lookalike_refs": [
+      {
+        "category_id": 111,
+        "box": [
+          423.4912109568,
+          119.7855835136,
+          580.0688476416001,
+          177.0290527232
+        ]
+      },
+      {
+        "category_id": 111,
+        "box": [
+          0.1882934784,
+          0.2324829184,
+          302.1450195456,
+          76.8483276288
+        ]
+      }
+    ]
+  },
+  {
+    "id": 343882,
+    "source": "images/v1/patch7/objects365_v1_00343882.jpg",
+    "sha256": "5aedc939f73718e559074054d03643d712c48314c033e95801354a9129495ea2",
+    "width": 784,
+    "height": 512,
+    "category": "hair dryer",
+    "query": "hair dryer",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 14223409873985975541,
+    "lookalike_refs": [
+      {
+        "category_id": 32,
+        "box": [
+          670.9188232767999,
+          131.8836669952,
+          724.7263183328,
+          194.9682617344
+        ]
+      }
+    ]
+  },
+  {
+    "id": 463730,
+    "source": "images/v1/patch9/objects365_v1_00463730.jpg",
+    "sha256": "56941a4f0e51f68789502ea51c41bee5fd04275fa033ddd09890259955b47c35",
+    "width": 640,
+    "height": 480,
+    "category": "hair dryer",
+    "query": "hair dryer",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 8103367580012076346,
+    "lookalike_refs": [
+      {
+        "category_id": 32,
+        "box": [
+          274.397582976,
+          65.218749984,
+          333.22436524799997,
+          166.870239264
+        ]
+      }
+    ]
+  },
+  {
+    "id": 464420,
+    "source": "images/v1/patch9/objects365_v1_00464420.jpg",
+    "sha256": "fc46dd56b5c74ed93f5346acb5584618f157571b14bec93546cfa797983e3ca8",
+    "width": 750,
+    "height": 499,
+    "category": "hair dryer",
+    "query": "hair dryer",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17535884391638877388,
+    "lookalike_refs": [
+      {
+        "category_id": 328,
+        "box": [
+          377.830078125,
+          208.2066039966,
+          482.1179199,
+          463.63610842220004
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1442341,
+    "source": "images/v2/patch29/objects365_v2_01442341.jpg",
+    "sha256": "b46f791b1e7aeee2fb5391b86a70c0323c6eb348fdae0874d1da5a42f4785fe0",
+    "width": 500,
+    "height": 375,
+    "category": "hair dryer",
+    "query": "hair dryer",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 13381527772259255685,
+    "lookalike_refs": [
+      {
+        "category_id": 32,
+        "box": [
+          237.9935913,
+          167.52563475,
+          311.2713623,
+          195.54364012500002
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1451519,
+    "source": "images/v2/patch29/objects365_v2_01451519.jpg",
+    "sha256": "c8d9d877f26ee474e892f557c3ecddd5253f14141a59f3359473fbf8c079b865",
+    "width": 771,
+    "height": 1023,
+    "category": "hair dryer",
+    "query": "hair dryer",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17577760504679276796,
+    "lookalike_refs": [
+      {
+        "category_id": 302,
+        "box": [
+          264.94226071739996,
+          282.79345706370003,
+          371.5767822378,
+          328.828369188
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1958443,
+    "source": "images/v2/patch42/objects365_v2_01958443.jpg",
+    "sha256": "eedc9b4b629a9c853d146d4f9d0cf850080cb4164fe1bcb2991fb18b06ea1a6c",
+    "width": 500,
+    "height": 375,
+    "category": "hair dryer",
+    "query": "hair dryer",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17938081810040479212,
+    "lookalike_refs": [
+      {
+        "category_id": 111,
+        "box": [
+          0.46411135000000003,
+          0.16134645,
+          251.2561035,
+          283.50750731249997
+        ]
+      }
+    ]
+  },
+  {
+    "id": 63952,
+    "source": "images/v1/patch1/objects365_v1_00063952.jpg",
+    "sha256": "753c1203c31fdcf6d6f6dd191ba218c597897e22f3919af5773a6db1c7e35cb8",
+    "width": 1109,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones or earphones",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 15056840742517626076,
+    "lookalike_refs": [
+      {
+        "category_id": 8,
+        "box": [
+          149.6622314511,
+          94.5264892416,
+          247.3063964822,
+          160.4163818496
+        ]
+      }
+    ]
+  },
+  {
+    "id": 729185,
+    "source": "images/v1/patch15/objects365_v1_00729185.jpg",
+    "sha256": "99ac45a35cbe9fae10d284744f7badce68aada763c84f8b77fbe97a199f5b8d3",
+    "width": 768,
+    "height": 512,
+    "category": "head phone",
+    "query": "headphones or earphones",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 13943716196698689039,
+    "lookalike_refs": [
+      {
+        "category_id": 42,
+        "box": [
+          66.3649902336,
+          332.0781250048,
+          118.7124023808,
+          390.1017456128
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1141134,
+    "source": "images/v2/patch22/objects365_v2_01141134.jpg",
+    "sha256": "4217e67f4133c1e73b621b9c42813df20012ea35f93bf799a2b556fec21e5c82",
+    "width": 500,
+    "height": 375,
+    "category": "head phone",
+    "query": "headphones or earphones",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 7102847832551367969,
+    "lookalike_refs": [
+      {
+        "category_id": 8,
+        "box": [
+          190.22949219999998,
+          199.6475830125,
+          247.88012695,
+          228.93530272499999
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1535110,
+    "source": "images/v2/patch31/objects365_v2_01535110.jpg",
+    "sha256": "469e8b6b12cbf433ea1deeba71cd6c7971c0d78ab2181cde4702d9d6fc6d4082",
+    "width": 500,
+    "height": 375,
+    "category": "head phone",
+    "query": "headphones or earphones",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 7666507968019795341,
+    "lookalike_refs": [
+      {
+        "category_id": 8,
+        "box": [
+          201.1658325,
+          33.97454835,
+          258.0546875,
+          63.2451477
+        ]
+      },
+      {
+        "category_id": 8,
+        "box": [
+          420.9755249,
+          99.43457032500001,
+          499.9414673,
+          129.1328125125
+        ]
+      }
+    ]
+  },
+  {
+    "id": 157234,
+    "source": "images/v1/patch3/objects365_v1_00157234.jpg",
+    "sha256": "1cb18fe231f3e63298b652830bd79c250d23df2af10d71c2b7bf7144034ed118",
+    "width": 512,
+    "height": 612,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 8085858870358152499,
+    "lookalike_refs": [
+      {
+        "category_id": 83,
+        "box": [
+          267.9476928512,
+          243.4082031252,
+          419.6226806784,
+          404.642517102
+        ]
+      }
+    ]
+  },
+  {
+    "id": 333039,
+    "source": "images/v1/patch7/objects365_v1_00333039.jpg",
+    "sha256": "4776765d8745fd054b7fc23bbdcf12ad372bcf4e6af60aadd696a269b9a8dc04",
+    "width": 683,
+    "height": 512,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17359196095598660034,
+    "lookalike_refs": [
+      {
+        "category_id": 224,
+        "box": [
+          182.4468383472,
+          347.9662475776,
+          506.5142822466,
+          511.3281249792
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1193565,
+    "source": "images/v2/patch23/objects365_v2_01193565.jpg",
+    "sha256": "639f8038200d15b19d895f1a73b012ccb38a279897d89f1a397afb725b46b2e8",
+    "width": 2759,
+    "height": 2071,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 4155063600144501976,
+    "lookalike_refs": [
+      {
+        "category_id": 251,
+        "box": [
+          1767.2407227438,
+          827.038574304,
+          2033.1806640447,
+          969.6806640617
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1430917,
+    "source": "images/v2/patch29/objects365_v2_01430917.jpg",
+    "sha256": "162c86d4382e19a5b24058fd2f5d90039ea5b54f21f80ebc9f216f834ffd5acc",
+    "width": 844,
+    "height": 1024,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 16422776780815748136,
+    "lookalike_refs": [
+      {
+        "category_id": 251,
+        "box": [
+          439.527832034,
+          61.862915072,
+          682.5031738624,
+          326.6975097856
+        ]
+      },
+      {
+        "category_id": 251,
+        "box": [
+          433.9837646652,
+          0,
+          640.1445312336,
+          71.5505371136
+        ]
+      },
+      {
+        "category_id": 251,
+        "box": [
+          600.4445800944,
+          0,
+          801.7073975016,
+          217.2602539008
+        ]
+      },
+      {
+        "category_id": 251,
+        "box": [
+          677.4108886372001,
+          149.9812012032,
+          843.4896240004,
+          350.4210204672
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1483094,
+    "source": "images/v2/patch30/objects365_v2_01483094.jpg",
+    "sha256": "0e2ce95b1b031abc0448411de30f49045972a26a215dcbcd3c66266bd342ddad",
+    "width": 1024,
+    "height": 768,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 7236396680699364532,
+    "lookalike_refs": [
+      {
+        "category_id": 224,
+        "box": [
+          633.58703616,
+          225.45739745280002,
+          883.6959228928,
+          439.42565921280004
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1499074,
+    "source": "images/v2/patch30/objects365_v2_01499074.jpg",
+    "sha256": "4eaff99ada217a1734d55300fad4f8a4292218620b45de2cdea5b530f63fd7a6",
+    "width": 500,
+    "height": 375,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 14028876339404739088,
+    "lookalike_refs": [
+      {
+        "category_id": 83,
+        "box": [
+          251.44921874999997,
+          196.3902588,
+          297.68988035,
+          240.9055175625
+        ]
+      },
+      {
+        "category_id": 83,
+        "box": [
+          242.82220460000002,
+          159.46673583749998,
+          281.1260376,
+          206.0524902375
+        ]
+      },
+      {
+        "category_id": 83,
+        "box": [
+          205.48571775,
+          123.46676636250001,
+          245.5793457,
+          157.367065425
+        ]
+      },
+      {
+        "category_id": 83,
+        "box": [
+          119.10516355,
+          188.00775146249998,
+          158.546875,
+          230.3831176875
+        ]
+      },
+      {
+        "category_id": 83,
+        "box": [
+          39.53570555,
+          178.447204575,
+          76.0706177,
+          212.15618895000003
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1505997,
+    "source": "images/v2/patch31/objects365_v2_01505997.jpg",
+    "sha256": "edeee3145ea0380af90d3c5788ed748f3c7035cabf8c3963929a208d5dd69e12",
+    "width": 1024,
+    "height": 768,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 15191464170333856235,
+    "lookalike_refs": [
+      {
+        "category_id": 251,
+        "box": [
+          4.2069839872,
+          490.00387660800004,
+          269.5897199616,
+          767.9885861376
+        ]
+      },
+      {
+        "category_id": 251,
+        "box": [
+          282.1916935168,
+          534.4814301696,
+          591.3106905088,
+          767.247293568
+        ]
+      },
+      {
+        "category_id": 251,
+        "box": [
+          589.0866318336,
+          515.94911616,
+          881.897192448,
+          765.7647084288
+        ]
+      },
+      {
+        "category_id": 251,
+        "box": [
+          732.1560955904,
+          324.6956360448,
+          1023.4840712192,
+          573.769935744
+        ]
+      },
+      {
+        "category_id": 251,
+        "box": [
+          437.8631308288,
+          338.78019463680005,
+          728.4498138112,
+          575.9938134527999
+        ]
+      },
+      {
+        "category_id": 251,
+        "box": [
+          140.604814848,
+          338.03890206719996,
+          428.967620096,
+          581.9241539328
+        ]
+      },
+      {
+        "category_id": 251,
+        "box": [
+          43.4954896384,
+          187.5565126656,
+          314.0672735232,
+          395.11842908159997
+        ]
+      },
+      {
+        "category_id": 251,
+        "box": [
+          305.1717627904,
+          159.38739548159998,
+          562.4002806784,
+          398.08359936
+        ]
+      },
+      {
+        "category_id": 251,
+        "box": [
+          177.6694427648,
+          25.9547348736,
+          436.3805457408,
+          230.551481088
+        ]
+      },
+      {
+        "category_id": 251,
+        "box": [
+          437.1218382848,
+          17.8005167616,
+          698.7981114368,
+          238.70569919999997
+        ]
+      },
+      {
+        "category_id": 251,
+        "box": [
+          692.1262974976,
+          23.7308572416,
+          953.8025706496,
+          239.4469917696
+        ]
+      },
+      {
+        "category_id": 251,
+        "box": [
+          576.4846582784,
+          175.6958317824,
+          855.210660352,
+          389.1880886784
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1522040,
+    "source": "images/v2/patch31/objects365_v2_01522040.jpg",
+    "sha256": "e1a30ccc12fad0ce718cd43ad1b90598029b9bc035e00967b21476e3fad2c874",
+    "width": 500,
+    "height": 376,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 14883854943685604797,
+    "lookalike_refs": [
+      {
+        "category_id": 83,
+        "box": [
+          200.20336915000001,
+          71.3885192832,
+          269.81488035,
+          220.41589357040002
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1527627,
+    "source": "images/v2/patch31/objects365_v2_01527627.jpg",
+    "sha256": "2cabc5001347eb2dc27f2a6164a0b052a2ae5290a4ecb57dd7229999c576ef50",
+    "width": 768,
+    "height": 1024,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 1672555254542069247,
+    "lookalike_refs": [
+      {
+        "category_id": 224,
+        "box": [
+          362.9030761728,
+          489.0296631296,
+          532.9737548544,
+          654.0559082496
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1944373,
+    "source": "images/v2/patch42/objects365_v2_01944373.jpg",
+    "sha256": "0d8b2b71fec8c114b530cde20b59c1a356dc4396b86fe37aa2e8e9e89caa434f",
+    "width": 768,
+    "height": 1024,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 14071346068568306547,
+    "lookalike_refs": [
+      {
+        "category_id": 299,
+        "box": [
+          221.897644032,
+          436.0594482176,
+          309.35925296640005,
+          533.595214848
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1979218,
+    "source": "images/v2/patch42/objects365_v2_01979218.jpg",
+    "sha256": "84422f0d8d1dcda2cc1b77756694b58fc4555ecceb72f56fe03a0a26c7a67c1e",
+    "width": 683,
+    "height": 1024,
+    "category": "pineapple",
+    "query": "pineapple",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 7604637042598953731,
+    "lookalike_refs": [
+      {
+        "category_id": 299,
+        "box": [
+          284.7539062542,
+          295.6020507648,
+          352.1362304594,
+          363.7962646528
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1171721,
+    "source": "images/v2/patch22/objects365_v2_01171721.jpg",
+    "sha256": "77b9429c96c8b737d347ca4c21878c1b3609aeb1282c650263ba15f92cb10833",
+    "width": 714,
+    "height": 1024,
+    "category": "soccer",
+    "query": "soccer ball",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 10434916700190619454,
+    "lookalike_refs": [
+      {
+        "category_id": 157,
+        "box": [
+          394.37451171300006,
+          795.7940673536,
+          505.812011733,
+          935.4622802944
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1186887,
+    "source": "images/v2/patch23/objects365_v2_01186887.jpg",
+    "sha256": "da7d37b0a13909754186e7eb3e4f1a2a31c4a9273d4ebe45eb23d7c4804ac942",
+    "width": 685,
+    "height": 1024,
+    "category": "soccer",
+    "query": "soccer ball",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 7166558496875279994,
+    "lookalike_refs": [
+      {
+        "category_id": 211,
+        "box": [
+          67.7656249945,
+          71.20996096,
+          137.5514526055,
+          135.2990723072
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1206965,
+    "source": "images/v2/patch23/objects365_v2_01206965.jpg",
+    "sha256": "c749b16827d3007dcef7c9114afd87a861b9043676ee0e30fa57ce87fca67fe5",
+    "width": 1024,
+    "height": 680,
+    "category": "soccer",
+    "query": "soccer ball",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 15461791649040965670,
+    "lookalike_refs": [
+      {
+        "category_id": 157,
+        "box": [
+          129.8907470848,
+          559.410766628,
+          197.1302490112,
+          626.844360356
+        ]
+      },
+      {
+        "category_id": 157,
+        "box": [
+          194.9929199616,
+          560.265625024,
+          263.3862304768,
+          627.376586904
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1217217,
+    "source": "images/v2/patch23/objects365_v2_01217217.jpg",
+    "sha256": "f716b0dee60eb9a9416561c3ae2ccf0732211ef646381fd573b24ecdd796f6b2",
+    "width": 2592,
+    "height": 1728,
+    "category": "soccer",
+    "query": "soccer ball",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 11136163335780297455,
+    "lookalike_refs": [
+      {
+        "category_id": 178,
+        "box": [
+          640.697265504,
+          1162.4812011647998,
+          883.5646971456,
+          1315.2121581888
+        ]
+      },
+      {
+        "category_id": 178,
+        "box": [
+          810.454101552,
+          1186.517578176,
+          1095.8857421184,
+          1461.9340819584
+        ]
+      },
+      {
+        "category_id": 178,
+        "box": [
+          1031.0734863648001,
+          1161.0683593344002,
+          1274.4416504160001,
+          1439.8471680192001
+        ]
+      },
+      {
+        "category_id": 178,
+        "box": [
+          1221.9279784704,
+          1136.6096192064,
+          1359.373779216,
+          1410.8928223104
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1219964,
+    "source": "images/v2/patch23/objects365_v2_01219964.jpg",
+    "sha256": "74666fb30be39d72e22a960f4e9d09f1dc805b408ded2e2ca9afeb6b0eba96fd",
+    "width": 1024,
+    "height": 732,
+    "category": "soccer",
+    "query": "soccer ball",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 15067277790571512838,
+    "lookalike_refs": [
+      {
+        "category_id": 157,
+        "box": [
+          333.2701278208,
+          385.8750796824,
+          649.0327258112,
+          652.929617298
+        ]
+      },
+      {
+        "category_id": 157,
+        "box": [
+          400.4536593408,
+          199.4407798776,
+          670.8673734656,
+          449.69943460679997
+        ]
+      },
+      {
+        "category_id": 157,
+        "box": [
+          618.8001366016,
+          315.332371662,
+          890.8934390784,
+          553.8339084
+        ]
+      },
+      {
+        "category_id": 157,
+        "box": [
+          618.8001366016,
+          41.5594808772,
+          902.6505570304,
+          320.3711364840001
+        ]
+      },
+      {
+        "category_id": 157,
+        "box": [
+          439.0841899008,
+          96.9858943584,
+          632.2368429056,
+          226.31419240800003
+        ]
+      },
+      {
+        "category_id": 157,
+        "box": [
+          93.0890028032,
+          9.647303451600001,
+          381.9781881856,
+          281.74060588919997
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1489728,
+    "source": "images/v2/patch30/objects365_v2_01489728.jpg",
+    "sha256": "7e483f82df43db08914bd7e9d95e06ef8e15f54fe2bc6b3701de734b2cb3a344",
+    "width": 500,
+    "height": 375,
+    "category": "soccer",
+    "query": "soccer ball",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 9684864063807666874,
+    "lookalike_refs": [
+      {
+        "category_id": 157,
+        "box": [
+          288.61383055,
+          302.552551275,
+          331.26428225,
+          343.899291975
+        ]
+      },
+      {
+        "category_id": 157,
+        "box": [
+          0.17770385,
+          326.2168579125,
+          41.20654295,
+          368.73767088750003
+        ]
+      }
+    ]
+  },
+  {
+    "id": 51121,
+    "source": "images/v1/patch1/objects365_v1_00051121.jpg",
+    "sha256": "3f54d2c4b201f9526155d55006ea4a40dbc8e6bcaa0b03c5a953140da742548f",
+    "width": 512,
+    "height": 768,
+    "category": "trash bin can",
+    "query": "trash can",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 3019688921264910615,
+    "lookalike_refs": [
+      {
+        "category_id": 48,
+        "box": [
+          214.6559448064,
+          439.6257324288,
+          293.2567138816,
+          545.4023437824
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1141947,
+    "source": "images/v2/patch22/objects365_v2_01141947.jpg",
+    "sha256": "20d93c950d049ff3ee55c6179b581d800a83deee92128350aaacf190819f9386",
+    "width": 4759,
+    "height": 3177,
+    "category": "trash bin can",
+    "query": "trash can",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 12948854185124271844,
+    "lookalike_refs": [
+      {
+        "category_id": 21,
+        "box": [
+          2781.7309569738,
+          967.4213867118,
+          4424.4814451545,
+          1552.5029296998
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1164503,
+    "source": "images/v2/patch22/objects365_v2_01164503.jpg",
+    "sha256": "c80e09a3f3e307c5b70c3a861db289914ea4c8e5c8eb9a138e2ef80cdae28a12",
+    "width": 1024,
+    "height": 683,
+    "category": "trash bin can",
+    "query": "trash can",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 9576047682749101686,
+    "lookalike_refs": [
+      {
+        "category_id": 53,
+        "box": [
+          0,
+          367.8597412042,
+          182.8371581952,
+          610.5045165711
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1440114,
+    "source": "images/v2/patch29/objects365_v2_01440114.jpg",
+    "sha256": "17116978211ea37bba3ec4854ed47daed0e0505e20ef0183768bc0c9d410c998",
+    "width": 1024,
+    "height": 576,
+    "category": "trash bin can",
+    "query": "trash can",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 9545047713189745178,
+    "lookalike_refs": [
+      {
+        "category_id": 21,
+        "box": [
+          31.0538330112,
+          0.17443848960000002,
+          420.627319296,
+          268.2454833792
+        ]
+      },
+      {
+        "category_id": 21,
+        "box": [
+          405.3498534912,
+          19.2240600768,
+          674.2319336448,
+          283.5228881664
+        ]
+      },
+      {
+        "category_id": 21,
+        "box": [
+          657.4267578368,
+          72.694946304,
+          860.6160888832,
+          291.161621088
+        ]
+      },
+      {
+        "category_id": 21,
+        "box": [
+          849.9218750464,
+          110.888427744,
+          984.3629150208,
+          291.161621088
+        ]
+      },
+      {
+        "category_id": 21,
+        "box": [
+          972.1409911808,
+          135.332214336,
+          1024,
+          292.6893310272
+        ]
+      },
+      {
+        "category_id": 21,
+        "box": [
+          18.8319091712,
+          263.6622925056,
+          423.6827393024,
+          576
+        ]
+      },
+      {
+        "category_id": 21,
+        "box": [
+          409.9331054592,
+          271.3009643712,
+          683.3983154176,
+          553.9327392384
+        ]
+      },
+      {
+        "category_id": 21,
+        "box": [
+          674.2319336448,
+          285.05065916160004,
+          868.2547607552,
+          515.7392577984
+        ]
+      },
+      {
+        "category_id": 21,
+        "box": [
+          862.143798784,
+          285.05065916160004,
+          996.5848388608,
+          482.1289062336
+        ]
+      },
+      {
+        "category_id": 21,
+        "box": [
+          990.473876992,
+          289.6338500928,
+          1023.9543456768,
+          457.68518064
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1485932,
+    "source": "images/v2/patch30/objects365_v2_01485932.jpg",
+    "sha256": "2872cd4c2d7381f83d2a5a0d5be832855e31b458ad44afe9dc233d3a3776d444",
+    "width": 1024,
+    "height": 768,
+    "category": "trash bin can",
+    "query": "trash can",
+    "source_negative": true,
+    "verified_negative": true,
+    "truth": [],
+    "dhash": 17429144759498826096,
+    "lookalike_refs": [
+      {
+        "category_id": 53,
+        "box": [
+          0.053100544,
+          608.166870144,
+          228.9123534848,
+          768
+        ]
+      }
+    ]
+  }
+]

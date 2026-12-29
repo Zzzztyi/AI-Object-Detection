@@ -1,0 +1,7 @@
+{
+  "split": "holdout",
+  "manifest_sha256": "b8f8f6a4f7f7428d9818635629cfa8798752c0ad3876462f72123fda52dc4bad",
+  "policy_sha256": "914d8e8995c002b7eb4705aba0d42b175d1ac0627da8a33da938dabd719e6c5d",
+  "source_audit_sha256": "82e0a5793004872008f7f7792186111fc0866d55d157a0aa13faa0d1aab9c4dd",
+  "draft_sha256": "790400a8633fa179c0c5789b772578e13d48f4ac0f2676f05b69ddbefcab3248"
+}

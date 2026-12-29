@@ -1,0 +1,76 @@
+{
+  "purpose": "Independent optional larger native model exact taxonomy only. Prior 140-photo candidate was rejected because ordinary scene search introduced a new negative hit; its independent X branch recovered 56 references with no verified negative hits, so use it as development evidence only. This narrower method leaves ordinary search and broad results unchanged.",
+  "development_policy_sha256": "b9a15cfac0a5d8a6f02f00eff265f454d58414a4e432e3aeb1762b448b9eb83d",
+  "native_aliases": {
+    "trash can": [
+      "trash bin/can"
+    ],
+    "cutting board": [
+      "cutting/chopping board"
+    ],
+    "soccer ball": [
+      "soccer"
+    ],
+    "gloves": [
+      "glove"
+    ],
+    "grape": [
+      "grapes"
+    ],
+    "pineapple": [
+      "pine apple"
+    ],
+    "hair dryer": [
+      "hair drier"
+    ],
+    "headphones or earphones": [
+      "head phone",
+      "headphones",
+      "earphone",
+      "earphones"
+    ],
+    "earphones": [
+      "earphone"
+    ]
+  },
+  "additional_chinese_names": {
+    "\u5439\u98ce\u673a": "hair dryer",
+    "\u5439\u98a8\u6a5f": "hair dryer",
+    "\u96fb\u5439\u98a8": "hair dryer"
+  },
+  "model": "yolo26x-objv1-150.pt",
+  "threshold": 0.45,
+  "seed": 202612291139,
+  "sampling": {
+    "max_positive_photos_per_source_category": 14,
+    "max_negative_photos_per_query": 12,
+    "patches": [
+      1,
+      2,
+      3,
+      7,
+      9,
+      15,
+      22,
+      23,
+      29,
+      30,
+      31,
+      42
+    ],
+    "exclude_all_prior_draft_ids_hashes_perceptual_duplicates": true,
+    "source_audit_before_inference": true
+  },
+  "gate": {
+    "min_valid_references": 65,
+    "min_verified_negatives": 45,
+    "min_positive_queries": 6,
+    "min_new_matches": 25,
+    "min_gain_queries": 5,
+    "max_lost_matches": 0,
+    "max_new_negative_hits": 0,
+    "min_precision_proxy": 0.75,
+    "min_clear_candidate_fraction": 0.75,
+    "max_clearly_wrong_candidates": 3
+  }
+}

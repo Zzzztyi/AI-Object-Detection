@@ -70,7 +70,7 @@ A live example that highlights a target and enables the optional empty-result de
 python webcam_live.py --find "计算器" --deep-search
 ```
 
-Both interfaces accept one short English query or a curated Chinese name. The parser supports 252 Simplified/Traditional Chinese entries and explicit color-plus-name phrases, for example `黑色梳子` → `black hair comb`. Unsupported Chinese descriptions are rejected rather than silently broadened. Attribute phrases use unconfirmed text candidates, not verified color recognition. Supported input names are **not** a claim of measured detection accuracy for every name.
+Both interfaces accept one short English query or a curated Chinese name. The parser supports 255 Simplified/Traditional Chinese entries and explicit color-plus-name phrases, for example `黑色梳子` → `black hair comb`. Unsupported Chinese descriptions are rejected rather than silently broadened. Attribute phrases use unconfirmed text candidates, not verified color recognition. Supported input names are **not** a claim of measured detection accuracy for every name.
 
 ### Web dashboard
 
@@ -82,7 +82,7 @@ In Everyday mode:
 |---|---|
 | **Higher-accuracy image recheck** | Independent native X predictions on the same image at a fixed 0.45 threshold. |
 | **Find an object in this image** | Exact scene-label matches and optional unconfirmed text-model candidates. |
-| **Also recheck the exact object label with the larger model** | Separate exact-label native X target results; descriptive attributes are not inferred. |
+| **Also recheck the exact object label with the larger model** | Separate exact-label native X target results including supported exact taxonomy spellings (e.g. glove/gloves); descriptive attributes are not inferred. |
 | **Search more deeply only if ordinary target search is empty** | Compare selected exact everyday names against lookalikes using YOLOE-X only when the ordinary text check has completed without a target candidate. |
 
 Same-image native and optional text inference are reused within the current UI session when image, model, inference settings and device are unchanged. Equivalent Chinese and English prompts share the same text result. Changing/removing the image, changing the canonical query, or a failed inference invalidates the appropriate cache. The caches do not store photo bytes or a detection history. Earlier actual dashboard checks reduced native inference calls from 4 to 1. In an actual four-submission calculator search with the deep option enabled, ordinary/deep text passes fell from 8 requested passes to 2 actual passes, with identical target/broad tables and metrics.
@@ -142,10 +142,11 @@ Each recognition comparison below uses its own frozen, audited holdout; the numb
 | Is X a better optional high-detail model than the previous L? | 233 photos, 452 references, 52 categories: **339 → 357** matches (75.0% → 79.0% recall); both had 0/17 assessed-label negative hits. | [Native X inspection](NATIVE_X_BENCHMARK.md) |
 | Do ordinary text candidates recover targets missed by scene filtering? | 129 query-image pairs, 114 photos, 61 references: **27 → 31** matches, unmatched predictions unchanged at 4. | [Target search](TARGET_SEARCH_BENCHMARK.md) |
 | Does an independent larger-model exact-label target review help? | 212 photos, 164 references: **63 → 78** matches; target-absent-query hits 1/95 → 0/95. | [Target detail](TARGET_DETAIL_BENCHMARK.md) |
+| Can exact native taxonomy alignment recover additional results in an independent X review? | 131 photos, 113 reference boxes selected for vocabulary gaps: **0 → 57** matches; 0/60 target-absent hits in both filters. | [Native X exact taxonomy](NATIVE_X_ALIAS_BENCHMARK.md) |
 | Can contrastive deep search recover empty ordinary queries without replacing existing matches? | 217 photos, 157 references: **80 → 100** matches (51.0% → 63.7% recall); 3/85 target-absent-query hits unchanged, no ordinary matches lost. | [Contrastive deep search](CONTRAST_DEEP_SEARCH_BENCHMARK.md) |
 | Can a latest-frame slot reduce stale results? | Controlled 30 FPS/100 ms processing simulation: median result age **334.91 → 102.09 ms**. This measures the simulated queue, not physical webcam speed. | [Latest-frame benchmark](LATEST_FRAME_BENCHMARK.md) |
 
-Functional checks also verified that 252 Chinese names and all 10,584 explicit color/name forms have the intended English prompt behavior. Actual dashboard and recorded-video tests on equivalent Chinese/English queries produced identical results and normal scene counts/CSV. That is input parity, not a recognition-accuracy benchmark.
+Functional checks also verified that 255 Chinese names and all 10,710 explicit color/name forms have the intended English prompt behavior. Actual dashboard and recorded-video tests on equivalent Chinese/English queries produced identical results and normal scene counts/CSV. That is input parity, not a recognition-accuracy benchmark.
 
 The more detailed reports retain the original model configurations, frozen manifests, source image IDs/hashes, evaluation scripts, exclusions and known limitations. Official raw images and pretrained weights are not redistributed. The historical [S versus L recheck](HIGH_ACCURACY_BENCHMARK.md) and [four-class focused pilot](BENCHMARK.md) remain available.
 
@@ -155,7 +156,7 @@ Run the automated software checks:
 python -m unittest discover -s tests -v
 ```
 
-The latest software release passed 57 automated tests of exact-name search, scene preservation, caching and capture behavior, in addition to actual dashboard and recorded-video replay integration checks. Physical Mac-camera acceptance remains a separate step.
+The latest software release passed 58 automated tests of exact-name search, scene preservation, caching and capture behavior, in addition to actual dashboard and recorded-video replay integration checks. Physical Mac-camera acceptance remains a separate step.
 
 ## Project layout
 

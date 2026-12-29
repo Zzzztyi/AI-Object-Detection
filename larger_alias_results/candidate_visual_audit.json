@@ -1,0 +1,358 @@
+{
+  "summary": {
+    "clearly_correct": 63,
+    "ambiguous": 2,
+    "clearly_wrong": 1,
+    "poor_localization": 3
+  },
+  "total": 69,
+  "clear_fraction": 0.9130434782608695,
+  "passed": true,
+  "entries": [
+    {
+      "audit_idx": 0,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 1,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 2,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 3,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 4,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 5,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 6,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 7,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 8,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 9,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 10,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 11,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 12,
+      "status": "ambiguous",
+      "note": "Blurred white item cannot confidently identify glove."
+    },
+    {
+      "audit_idx": 13,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 14,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 15,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 16,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 17,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 18,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 19,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 20,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 21,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 22,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 23,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 24,
+      "status": "ambiguous",
+      "note": "Partly obscured green fruit may be grape but identity/bounds uncertain."
+    },
+    {
+      "audit_idx": 25,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 26,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 27,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 28,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 29,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 30,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 31,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 32,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 33,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 34,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 35,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 36,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 37,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 38,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 39,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 40,
+      "status": "clearly_wrong",
+      "note": "Conservatively count red audio object behind mixer as wrong; cannot confirm headphones."
+    },
+    {
+      "audit_idx": 41,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 42,
+      "status": "poor_localization",
+      "note": "White headphone earcup is visible, but box does not localize whole headset clearly."
+    },
+    {
+      "audit_idx": 43,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 44,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 45,
+      "status": "poor_localization",
+      "note": "Only blurred pineapple body is localized, crown/whole-object localization inadequate; near another candidate."
+    },
+    {
+      "audit_idx": 46,
+      "status": "poor_localization",
+      "note": "Duplicate/partial pineapple body candidate; whole-object localization inadequate."
+    },
+    {
+      "audit_idx": 47,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 48,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 49,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 50,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 51,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 52,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 53,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 54,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 55,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 56,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 57,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 58,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 59,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 60,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 61,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 62,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 63,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 64,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 65,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 66,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 67,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    },
+    {
+      "audit_idx": 68,
+      "status": "clearly_correct",
+      "note": "Visible requested object with usable box."
+    }
+  ]
+}

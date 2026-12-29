@@ -59,6 +59,18 @@ _ALIASES=(
     ('bottle',('bottle','水瓶','瓶子')),
 )
 
+# Additional exact taxonomy spellings for the independent X review only.
+# Ordinary scene matching and text prompts must remain unchanged.
+_LARGER_NATIVE_LABELS = {'cutting board': ('cutting/chopping board',),
+ 'earphones': ('earphone',),
+ 'gloves': ('glove',),
+ 'grape': ('grapes',),
+ 'hair dryer': ('hair drier',),
+ 'headphones or earphones': ('head phone', 'headphones', 'earphone', 'earphones'),
+ 'pineapple': ('pine apple',),
+ 'soccer ball': ('soccer',),
+ 'trash can': ('trash bin/can',)}
+
 def normalise(text:str)->str:
     return ' '.join(unicodedata.normalize('NFKC',text).casefold().split())
 
@@ -99,8 +111,9 @@ def scene_targets(detections:list[Detection],query:TargetQuery,threshold=NATIVE_
 
 def larger_model_targets(detections:list[Detection],query:TargetQuery)->list[TargetEvidence]:
     """Filter independent fixed-threshold review boxes by exact native aliases only."""
+    exact_query=replace(query,aliases=query.aliases|frozenset(_LARGER_NATIVE_LABELS.get(query.prompt,())))
     return [TargetEvidence(e.detection,'Larger-model match (unconfirmed)')
-            for e in scene_targets(detections,query,high_accuracy_settings().confidence)]
+            for e in scene_targets(detections,exact_query,high_accuracy_settings().confidence)]
 
 
 def prompt_settings(query:TargetQuery)->Settings:

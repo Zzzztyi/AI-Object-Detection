@@ -13,7 +13,7 @@ _NAMES={
     '计算器':'calculator','眼镜':'eyeglasses','太阳镜':'sunglasses','墨镜':'sunglasses',
     '鼠标':'computer mouse','键盘':'keyboard','耳机':'headphones or earphones','头戴式耳机':'headphones','入耳式耳机':'earphones',
     '遥控器':'remote control','手表':'wristwatch','腕表':'wristwatch','钥匙':'key','锁':'lock',
-    '梳子':'hair comb','发梳':'hair comb','发刷':'hairbrush','橡皮':'eraser','橡皮擦':'eraser',
+    '梳子':'hair comb','发梳':'hair comb','发刷':'hairbrush','吹风机':'hair dryer','吹風機':'hair dryer','電吹風':'hair dryer','橡皮':'eraser','橡皮擦':'eraser',
     '笔袋':'pencil case','文具盒':'pencil case','订书机':'stapler','地球仪':'globe',
     '平板电脑':'tablet','笔记本电脑':'laptop','电脑':'computer','台式电脑':'desktop computer',
     '显示器':'computer monitor','电视':'television','电脑主机':'computer tower','路由器':'router',
