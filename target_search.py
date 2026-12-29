@@ -6,6 +6,7 @@ never automatically confirmed or inserted into broad scene detections.
 from __future__ import annotations
 from dataclasses import dataclass,replace
 import unicodedata
+from target_translation import translate_target
 from vision_runtime import Detection, Settings, high_accuracy_settings, iou
 
 NATIVE_THRESHOLD=.35
@@ -76,13 +77,17 @@ class TargetEvidence:
 def parse_query(text:str)->TargetQuery:
     if not isinstance(text,str):raise ValueError('Enter a single object name or short English phrase.')
     value=normalise(text)
-    if not value or len(value)>80 or any(ch in text for ch in ',;\n\r'):
+    if not value or len(value)>80 or any(ch in text for ch in ',;\n\r') or any(ch in value for ch in ',;、'):
         raise ValueError('Enter a single object name or short English phrase (up to 80 characters).')
     for prompt,aliases in _ALIASES:
         names=frozenset(normalise(n) for n in aliases)
         if value in names:return TargetQuery(value,prompt,names)
     if any('\u4e00'<=ch<='\u9fff' for ch in value):
-        raise ValueError('For a custom phrase, enter its English object name. Common Chinese names such as 手机 and 眼镜 are supported.')
+        translated=translate_target(value)
+        if translated is None:
+            raise ValueError('Use a supported Chinese object name, a known color plus object name, or a short English phrase. Unsupported descriptions are not simplified.')
+        english=parse_query(translated)
+        return TargetQuery(value,english.prompt,english.aliases)
     if not any(ch.isalpha() for ch in value):
         raise ValueError('Enter an object name rather than only numbers or punctuation.')
     return TargetQuery(value,value,frozenset([value]))

@@ -1,4 +1,5 @@
 import unittest
+from target_translation import _NAMES,_COLORS,translate_target
 from vision_runtime import Detection
 from target_search import parse_query,scene_targets,prompt_settings,add_text_candidates,display_targets,larger_model_targets,deep_prompt_settings,add_deep_candidates,deep_supported
 
@@ -11,6 +12,39 @@ class TargetSearchTests(unittest.TestCase):
         self.assertIn('cell phone',parse_query('phone').aliases)
         self.assertEqual(parse_query('black comb').prompt,'black comb')
         self.assertNotIn('comb',parse_query('black comb').aliases)
+    def test_all_curated_chinese_names_preserve_english_query_semantics(self):
+        self.assertGreaterEqual(len(_NAMES),250)
+        for zh,en in _NAMES.items():
+            with self.subTest(zh=zh):
+                q,ref=parse_query(zh),parse_query(en)
+                self.assertEqual(q.text,zh)
+                self.assertEqual((q.prompt,q.aliases),(ref.prompt,ref.aliases))
+                self.assertEqual(prompt_settings(q),prompt_settings(ref))
+                self.assertEqual(deep_supported(q),deep_supported(ref))
+                if deep_supported(q):self.assertEqual(deep_prompt_settings(q),deep_prompt_settings(ref))
+
+    def test_color_plus_name_never_becomes_unqualified_native_label(self):
+        for zh,noun in _NAMES.items():
+            for color,english in _COLORS.items():
+                expected=' or '.join(f'{english} {part}' for part in noun.split(' or '))
+                for separator in ('','的'):
+                    with self.subTest(zh=zh,color=color,separator=separator):
+                        q=parse_query(color+separator+zh)
+                        self.assertEqual(q.prompt,expected)
+                        self.assertEqual(q.aliases,frozenset([expected]))
+                        self.assertFalse(deep_supported(q))
+                        self.assertEqual(scene_targets([Detection(parse_query(zh).prompt,.99,(0,0,40,40))],q),[])
+        self.assertEqual(parse_query(' 黑色的梳子 ').prompt,'black hair comb')
+        self.assertEqual(parse_query('紅色手機').prompt,'red mobile phone')
+        self.assertEqual(parse_query('黑色笔').prompt,'black pen or black pencil')
+
+    def test_unsupported_chinese_is_not_silently_broadened(self):
+        for text in ('大号梳子','我的手机','带红条的手机','红色和白色的手机','黑色梳子和橡皮','手机，梳子','手机、眼镜','手机；眼镜','蓝色的不认识的东西','白色','用来写字的工具'):
+            with self.subTest(text=text),self.assertRaises(ValueError):parse_query(text)
+        self.assertEqual(parse_query('large black comb').prompt,'large black comb')
+        self.assertEqual(parse_query('a yellow notebook').prompt,'a yellow notebook')
+        self.assertEqual(parse_query('black comb').prompt,'black comb')
+
     def test_invalid_phrases(self):
         for s in ('','foo, bar','a\nb','中文长句','123'):
             with self.subTest(s=s),self.assertRaises(ValueError):parse_query(s)

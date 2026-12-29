@@ -21,13 +21,13 @@ def load_high_accuracy(device):
     return Detector(high_accuracy_settings(),device),threading.Lock()
 
 @st.cache_resource(max_entries=2)
-def load_target(query,device):
-    return Detector(prompt_settings(query),device),threading.Lock()
+def load_target(profile,device):
+    return Detector(profile,device),threading.Lock()
 
 
 @st.cache_resource(max_entries=1)
-def load_deep_target(query,device):
-    return Detector(deep_prompt_settings(query),device),threading.Lock()
+def load_deep_target(profile,device):
+    return Detector(profile,device),threading.Lock()
 
 
 def current_high_accuracy(frame,content,source,device):
@@ -158,9 +158,9 @@ with image_tab:
                     except Exception as exc:
                         st.warning(f"The optional larger-model recheck could not run: {exc}. Original results remain available.")
             with st.expander("Find an object in this image (optional)"):
-                st.markdown("Search the current view without replacing the full scene. Enter an object name or short English phrase. Common Chinese names such as 手机 and 眼镜 also work.")
+                st.markdown("Search the current view without replacing the full scene. Enter one object name, short English phrase, or a supported Chinese name such as 手机、眼镜、黑色梳子.")
                 with st.form("target_search_form"):
-                    target_input=st.text_input("Object to find",placeholder="mobile phone, eyeglasses, hair comb… (one at a time)")
+                    target_input=st.text_input("Object to find",placeholder="手机 / 黑色梳子 / mobile phone (one at a time)")
                     extra=st.checkbox("Also check with a text-prompt detector",value=True,help="One extra model pass. Text candidates may be incorrect; the full scene counts remain unchanged.")
                     deep=st.checkbox("Search more deeply only if ordinary target search is empty",value=False,
                                      help="Requires the ordinary text check. Larger model compares selected exact object names with alternatives only when ordinary search is empty. Custom descriptive phrases still use ordinary search.")
@@ -170,13 +170,15 @@ with image_tab:
                 if submitted:
                     try:
                         q=parse_query(target_input)
+                        if any("\u4e00" <= ch <= "\u9fff" for ch in q.text):
+                            st.caption(f"Chinese query: {q.text} → model prompt: {q.prompt}. Descriptive attributes are not independently verified.")
                         evidence=scene_targets(detections,q)
                         text_completed=False
                         if extra:
                             start=perf_counter()
                             try:
                                 with st.spinner("Checking the requested target…"):
-                                    other,other_lock=load_target(q,device_arg)
+                                    other,other_lock=load_target(prompt_settings(q),device_arg)
                                     with other_lock:additional=other.detect(frame)
                                 evidence=add_text_candidates(evidence,additional,q)
                                 text_completed=True
@@ -191,7 +193,7 @@ with image_tab:
                             try:
                                 start=perf_counter()
                                 with st.spinner("Ordinary target search empty; checking with the deeper text model…"):
-                                    other,other_lock=load_deep_target(q,device_arg)
+                                    other,other_lock=load_deep_target(deep_prompt_settings(q),device_arg)
                                     with other_lock:additional=other.detect(frame)
                                 evidence=add_deep_candidates(evidence,additional,q)
                                 st.caption(f"Deep text check: {len(evidence)} unconfirmed candidate(s), {perf_counter()-start:.2f} s including any initialization.")

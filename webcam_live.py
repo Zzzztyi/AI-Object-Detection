@@ -14,7 +14,7 @@ def parse_args():
     p.add_argument('--source',default='0',help='Camera index or local video path')
     p.add_argument('--confidence',type=float,default=None)
     p.add_argument('--device',choices=['cpu','mps'],default=None)
-    p.add_argument('--find',help='Optional current-view target; Everyday mode only (F checks a paused frame with text model)')
+    p.add_argument('--find',help='Optional current-view target; English or supported Chinese name/color phrase, Everyday mode only (F checks a paused frame with text model)')
     p.add_argument('--deep-search',action='store_true',help='With --find, optionally run the larger text model only when the paused F check returns no targets')
     p.add_argument('--smooth',action='store_true',help='Optional smoothing of high-overlap matches')
     p.add_argument('--latest-frame',action='store_true',help='Camera only: prefer the newest available frame instead of processing a capture backlog')
