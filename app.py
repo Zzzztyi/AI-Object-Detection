@@ -30,12 +30,18 @@ def load_deep_target(profile,device):
     return Detector(profile,device),threading.Lock()
 
 
+@st.cache_resource(max_entries=1)
+def load_expanded(device):
+    from expanded_detection import ExpandedDetector
+    return ExpandedDetector(device),threading.Lock()
+
+
 def clear_target_caches():
     for key in ("_current_text_cache","_current_deep_text_cache","_current_target_context"):
         st.session_state.pop(key,None)
 
 def clear_current_view():
-    for key in ("_current_scene_cache","_current_detail_cache","_current_detail_context"):
+    for key in ("_current_scene_cache","_current_detail_cache","_current_expanded_cache","_current_detail_context"):
         st.session_state.pop(key,None)
     clear_target_caches()
 
@@ -102,7 +108,7 @@ with help_tab:
     st.caption("The browser's camera control is for still snapshots. The desktop live detector reads video continuously.")
     st.caption("For a live camera only, append --latest-frame to prefer the newest frame when inference falls behind. This may skip frames; standard recorded-video mode is unchanged.")
     if mode=="everyday":
-        st.caption('Press P to pause, then D for an optional more accurate full-frame recheck. Press P again to resume the fast detector.')
+        st.caption('Press P to pause, then D for an optional more accurate full-frame recheck or E for the separately prepared extra-category scan. Press P again to resume the fast detector.')
         st.caption('Optional live target highlighting: append --find "手机". Press P to pause, then F for the text-prompt check or D for larger-model exact-label matches. Add --deep-search to enable an optional deeper F check only when ordinary search is empty.')
 
 with image_tab:
@@ -122,6 +128,7 @@ with image_tab:
         detail_context=(hashlib.sha256(uploaded.getvalue()).hexdigest(),source,mode,device_arg)
         if st.session_state.get("_current_detail_context")!=detail_context:
             st.session_state.pop("_current_detail_cache",None)
+            st.session_state.pop("_current_expanded_cache",None)
             clear_target_caches()
             st.session_state["_current_detail_context"]=detail_context
         try:
@@ -177,6 +184,28 @@ with image_tab:
                         if not review:st.info("No objects passed the larger model threshold; objects may still be present.")
                     except Exception as exc:
                         st.warning(f"The optional larger-model recheck could not run: {exc}. Original results remain available.")
+            with st.expander("Extra everyday categories (optional)"):
+                st.caption("Independent, local current-image candidate predictions for additional carefully benchmarked categories. The normal scene and CSV download remain unchanged. Prepare this optional model once before use.")
+                if st.button("Scan extra categories",key="expanded_check"):
+                    start=perf_counter()
+                    try:
+                        from expanded_detection import expanded_settings
+                        extra_profile=expanded_settings()
+                        with st.spinner("Checking additional everyday categories…"):
+                            extra_model,extra_lock=load_expanded(device_arg)
+                            if "_current_expanded_cache" not in st.session_state:
+                                st.session_state["_current_expanded_cache"]=SnapshotCache()
+                            extra_key=snapshot_key(uploaded.getvalue(),source,extra_profile,extra_profile.confidence,device_arg,extra_model)
+                            def infer_expanded():
+                                with extra_lock:return extra_model.detect(frame)
+                            review=st.session_state["_current_expanded_cache"].detect(extra_key,infer_expanded)
+                        st.image(annotate(frame,review),channels="BGR",caption="Independent extra-category detections",width="stretch")
+                        st.dataframe(pd.DataFrame([[d.label,round(d.confidence,3),*d.box] for d in review],columns=["Object","Model score","x1","y1","x2","y2"]),hide_index=True)
+                        st.caption(f"Extra-category scan: {len(review)} detections, {perf_counter()-start:.2f} s including any initialization. A score does not guarantee a correct label.")
+                        if not review:st.info("No extra-category detections passed the fixed threshold.")
+                    except Exception as exc:
+                        st.session_state.pop("_current_expanded_cache",None)
+                        st.warning(f"Optional scan could not run: {exc}. Original results remain available.")
             with st.expander("Find an object in this image (optional)"):
                 st.markdown("Search the current view without replacing the full scene. Enter one object name, short English phrase, or a supported Chinese name such as 手机、眼镜、黑色梳子.")
                 with st.form("target_search_form"):

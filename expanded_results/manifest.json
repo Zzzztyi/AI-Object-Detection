@@ -1,0 +1,4805 @@
+[
+  {
+    "id": "5668ea8d69e43c9a",
+    "source_sha256": "e2fa6e55f3aea172950c7027f7e6e4447fc93ddd866100a80b2888cb88576166",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          274.65728,
+          234.72325999999998,
+          750.6329599999999,
+          590.9906799999999
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/5668ea8d69e43c9a.jpg",
+    "author": "James Bowe",
+    "author_profile": "https://www.flickr.com/people/jamesrbowe/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jamesrbowe/4680285550"
+  },
+  {
+    "id": "fa3174769359fcbb",
+    "source_sha256": "f52e45821daaedb582b0c54df22be35f4161236790209221b60d56a5f77ca2f0",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          102.06208000000001,
+          242.61632,
+          751.26784,
+          747.91936
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/fa3174769359fcbb.jpg",
+    "author": "Shane Becker",
+    "author_profile": "https://www.flickr.com/people/veganstraightedge/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/veganstraightedge/5865340023"
+  },
+  {
+    "id": "526b16692797acc7",
+    "source_sha256": "457fb892e311b4d0fc056512076c1bf52059f260e3c075dbfab6f647c0487ac7",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          151.67488,
+          0.0,
+          915.84512,
+          739.83744
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/526b16692797acc7.jpg",
+    "author": "frankieleon",
+    "author_profile": "https://www.flickr.com/people/armydre2008/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/armydre2008/16263977028/"
+  },
+  {
+    "id": "fadf7ca2cc49d232",
+    "source_sha256": "12414d3d28be94ee3478a506c2c94aa4fc3e19d31921c6fd9cbc0f6b7ec44081",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          275.2,
+          86.35008,
+          748.8,
+          566.86224
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/fadf7ca2cc49d232.jpg",
+    "author": "Sprott Money",
+    "author_profile": "https://www.flickr.com/people/105572614@N04/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/105572614@N04/10304434035/"
+  },
+  {
+    "id": "104ac897c07e8ba3",
+    "source_sha256": "993c49b8051a0b35a15dced6b1dbdd8365cae09d777e6837497e243e9538207c",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          45.056,
+          18.432,
+          190.464,
+          81.92256
+        ],
+        "method": "visually reviewed source bbox"
+      },
+      {
+        "target": "Coin",
+        "box": [
+          65.536,
+          458.74944000000005,
+          446.464,
+          692.22144
+        ],
+        "method": "visually reviewed source bbox"
+      },
+      {
+        "target": "Coin",
+        "box": [
+          626.688,
+          75.77856,
+          811.008,
+          151.54944
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/104ac897c07e8ba3.jpg",
+    "author": "silvmedia.de",
+    "author_profile": "https://www.flickr.com/people/52731864@N04/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/52731864@N04/6013937017"
+  },
+  {
+    "id": "954ff33128a0e6b0",
+    "source_sha256": "da2b80e38e99e0856981ad8d0592ff2bcc5c8c2aeae595aadc6d40ecaa8cf380",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          357.44768,
+          469.32991999999996,
+          716.8,
+          846.6944
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/954ff33128a0e6b0.jpg",
+    "author": "PhoenixVegan",
+    "author_profile": "https://www.flickr.com/people/scheibs/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/scheibs/20914988970"
+  },
+  {
+    "id": "049a256882ff87c7",
+    "source_sha256": "7729f94e925fce0636ad5e8c039010af5654e183e89ce7ec3eadbfe434c47d79",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          101.40672,
+          71.50722,
+          929.24928,
+          875.48538
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/049a256882ff87c7.jpg",
+    "author": "Portable Antiquities Scheme",
+    "author_profile": "https://www.flickr.com/people/finds/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/finds/7460758290"
+  },
+  {
+    "id": "28523ea79d0f2513",
+    "source_sha256": "adf380a62a6c0758a11234b3956e60fdf5221bf928765337c79fbe97e9940279",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          549.76512,
+          277.11744,
+          714.87488,
+          404.4825599999999
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/28523ea79d0f2513.jpg",
+    "author": "Curtis Abert",
+    "author_profile": "https://www.flickr.com/people/76767740@N08/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/76767740@N08/18708779078"
+  },
+  {
+    "id": "b3acf2e15518f962",
+    "source_sha256": "0d9746a0c8b34be9bb239c0a21af43c559fdad604565c41f91274eebc5a8a353",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          73.82016,
+          14.288450000000001,
+          959.70304,
+          895.53431
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/b3acf2e15518f962.jpg",
+    "author": "IvanWalsh.com",
+    "author_profile": "https://www.flickr.com/people/ivanwalsh/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/ivanwalsh/4562374431"
+  },
+  {
+    "id": "148a4c6c90f04d0e",
+    "source_sha256": "1f3ca574cfa2a464549863fe942be50caa7afd809ae4dca1d591a1583c083e55",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          494.48447999999996,
+          371.83488,
+          637.9594199999999,
+          497.92
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/148a4c6c90f04d0e.jpg",
+    "author": "chrstphre \u32db campbell",
+    "author_profile": "https://www.flickr.com/people/chrstphre/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/chrstphre/6807997179"
+  },
+  {
+    "id": "b089ad2e20483e08",
+    "source_sha256": "38d5f0a993c04ffad65a4bc0c5a8de8d98ed9b68a41f06a46923b1f390696801",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          66.56,
+          62.06787,
+          964.48512,
+          906.1300799999999
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/b089ad2e20483e08.jpg",
+    "author": "NTNU Vitenskapsmuseet",
+    "author_profile": "https://www.flickr.com/people/vitenskapsmuseet/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/vitenskapsmuseet/19774165530"
+  },
+  {
+    "id": "5fd80394371d3b89",
+    "source_sha256": "6f9b452ac50324c1461da65dfab7bacfa25c07773bf053e30b44046e182e4787",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          438.38464,
+          58.56256,
+          947.03616,
+          838.27712
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/5fd80394371d3b89.jpg",
+    "author": "Jassim msahri",
+    "author_profile": "https://www.flickr.com/people/61192342@N03/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/61192342@N03/9665499710"
+  },
+  {
+    "id": "09eeb2a46208bb66",
+    "source_sha256": "e1d0811635c83f12fba42caa6814a264d8674019e6235fc46ef679bdc3207ab1",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          606.72,
+          220.394,
+          844.16512,
+          837.36312
+        ],
+        "method": "visually reviewed source bbox"
+      },
+      {
+        "target": "Perfume",
+        "box": [
+          401.408,
+          205.31,
+          609.28,
+          821.24
+        ],
+        "method": "manual localization before inference"
+      },
+      {
+        "target": "Perfume",
+        "box": [
+          840.704,
+          206.986,
+          1024.0,
+          820.402
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/09eeb2a46208bb66.jpg",
+    "author": "Naomi King",
+    "author_profile": "https://www.flickr.com/people/naomi_king/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/naomi_king/7796400432"
+  },
+  {
+    "id": "11a81896b5ae3248",
+    "source_sha256": "a0d401c73dea0ac0e1d7ab19311509146ebe62e8f52706f6ee9ac2b15ced9109",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          601.36448,
+          147.02688,
+          884.36736,
+          815.1364
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/11a81896b5ae3248.jpg",
+    "author": "stellahyc910",
+    "author_profile": "https://www.flickr.com/people/stellahyc/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/stellahyc/9134010988"
+  },
+  {
+    "id": "c84435d9f4615254",
+    "source_sha256": "1d05d516f9b80ab066f599d9aabbdb790041cad16e3e48493782a93d4118c648",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          452.48512,
+          161.98273,
+          1015.68512,
+          635.75096
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/c84435d9f4615254.jpg",
+    "author": "foeoc kannilc",
+    "author_profile": "https://www.flickr.com/people/foeock/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/foeock/7897621624"
+  },
+  {
+    "id": "8ff43a08f9c4c628",
+    "source_sha256": "c68fdc4014b3793a2edfc9944be88efb7e4c85962869cf1c0f16a056da3b8cf5",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          384.63488,
+          206.86847999999998,
+          643.84,
+          710.90432
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/8ff43a08f9c4c628.jpg",
+    "author": "Taylor McBride",
+    "author_profile": "https://www.flickr.com/people/taylor-mcbride/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/taylor-mcbride/7644575334"
+  },
+  {
+    "id": "f17d655308354b53",
+    "source_sha256": "9a8dd30f1c2b99384a6a33e27554cb40a993de38f8ea43eba2d6795c094b9059",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          144.63744,
+          88.96512,
+          700.8,
+          1015.68512
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/f17d655308354b53.jpg",
+    "author": "Falk Lademann",
+    "author_profile": "https://www.flickr.com/people/coreforce/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/coreforce/662864137"
+  },
+  {
+    "id": "bc462ebbe7f1f310",
+    "source_sha256": "8e0783eb5e7f437d104446c709aa7833e1bb3cd4216b8361e2460d7045ef2fb1",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          683.52,
+          238.19039999999998,
+          970.24,
+          586.5136
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/bc462ebbe7f1f310.jpg",
+    "author": "Melissa Marques",
+    "author_profile": "https://www.flickr.com/people/melissamarques/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/melissamarques/5321237460"
+  },
+  {
+    "id": "00a1a15d39f0d676",
+    "source_sha256": "cffeef05fb0de2b344aff3da04dfb40276fe803eb45c725a759cd37ddd383605",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          128.08192,
+          15.351709999999999,
+          792.17664,
+          554.6662000000001
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/00a1a15d39f0d676.jpg",
+    "author": "Easa Shamih",
+    "author_profile": "https://www.flickr.com/people/eeko/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/eeko/3271023241"
+  },
+  {
+    "id": "928340d1c222dfad",
+    "source_sha256": "bb5c6974f88d7b2717129ddf9608ec56f71c8c4534226a91291ac364e920e813",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          243.20256,
+          91.19744,
+          635.99616,
+          931.20512
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/928340d1c222dfad.jpg",
+    "author": "Ali from Riyadh : )",
+    "author_profile": "https://www.flickr.com/people/rainsong/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/rainsong/4294519209"
+  },
+  {
+    "id": "281cc90e0aa61d04",
+    "source_sha256": "3d130c3e8bfcfbbc5a62767a240fc37dcc3ea08711a7dfed86b5db74099cfc87",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          372.48,
+          222.22001,
+          762.24512,
+          518.08253
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/281cc90e0aa61d04.jpg",
+    "author": "Rachel Booth",
+    "author_profile": "https://www.flickr.com/people/mrsrachelsbooth/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/mrsrachelsbooth/9329660682"
+  },
+  {
+    "id": "ab63d89c122f42df",
+    "source_sha256": "0bc799af455bc35b984c454874061950aa8cc42a94b7599b511171bdd97eca3c",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          88.96512,
+          64.07223,
+          848.64,
+          682.35798
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/ab63d89c122f42df.jpg",
+    "author": "Andie712b",
+    "author_profile": "https://www.flickr.com/people/andie712b/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/andie712b/3327810448"
+  },
+  {
+    "id": "3ea9b0972a318bdc",
+    "source_sha256": "4e577e24eee8c133e7629dff6cc682d7ccdcb78f1578ba8bb76944d107dddee1",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          12.8,
+          211.352,
+          389.12,
+          578.97775
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/3ea9b0972a318bdc.jpg",
+    "author": "tiffany terry",
+    "author_profile": "https://www.flickr.com/people/35168673@N03/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/35168673@N03/3333837066"
+  },
+  {
+    "id": "94a6a6aff2712e43",
+    "source_sha256": "dc66417292a6df390b38864b38b2e5f0b6584eaa014f017a52177bd0ed685341",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          202.00448,
+          374.99904,
+          679.99744,
+          735.9974400000001
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/94a6a6aff2712e43.jpg",
+    "author": "Windell Oskay",
+    "author_profile": "https://www.flickr.com/people/oskay/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/oskay/2070471225"
+  },
+  {
+    "id": "23328997e02cd73c",
+    "source_sha256": "02d0367d72cded8c2270ea97b1f623372f63cf8b5a50246b99a2b09c7abc90b6",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          373.76,
+          456.96,
+          753.27488,
+          714.8774400000001
+        ],
+        "method": "visually reviewed source bbox"
+      },
+      {
+        "target": "Sewing machine",
+        "box": [
+          448.512,
+          337.92,
+          665.6,
+          499.2
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/23328997e02cd73c.jpg",
+    "author": "Cambodia4kids.org Beth Kanter",
+    "author_profile": "https://www.flickr.com/people/cambodia4kidsorg/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/cambodia4kidsorg/2113055878"
+  },
+  {
+    "id": "5dfc8f282b32aa3c",
+    "source_sha256": "ec5100dee60deabb303b62749b2fcc62174fdfb8733f75e967db90309463ddd3",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          393.60512,
+          163.2,
+          849.92,
+          668.16
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/5dfc8f282b32aa3c.jpg",
+    "author": "Elin B",
+    "author_profile": "https://www.flickr.com/people/beckmann/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/beckmann/3425641977"
+  },
+  {
+    "id": "5fd7bba6afb942f1",
+    "source_sha256": "714fbfa82d43b0d60a571f5d7d321eba47291bc3a72e7e76f12f8810d75e074e",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          23.552,
+          112.128,
+          901.12,
+          619.008
+        ],
+        "method": "manual localization before inference"
+      },
+      {
+        "target": "Sewing machine",
+        "box": [
+          21.504,
+          151.296,
+          274.432,
+          436.224
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/5fd7bba6afb942f1.jpg",
+    "author": "Sylvia Fredriksson",
+    "author_profile": "https://www.flickr.com/people/sylviafredriksson/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/sylviafredriksson/14604979786"
+  },
+  {
+    "id": "7192db72d78b2307",
+    "source_sha256": "54cce1bc15e48eb6afa15780f06e293d16d0aa6dbfde33be68d5c44aaed342a4",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          213.32992000000002,
+          179.2,
+          1023.04768,
+          826.78784
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/7192db72d78b2307.jpg",
+    "author": "gina pina",
+    "author_profile": "https://www.flickr.com/people/ginapina/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/ginapina/20794226852"
+  },
+  {
+    "id": "67a078f645625218",
+    "source_sha256": "3b5c0996d85f52edf49b70e8ab481d046e61b7a656fac25f8556e12a03677cdf",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          177.92,
+          16.64256,
+          861.44,
+          738.56256
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/67a078f645625218.jpg",
+    "author": "Dvortygirl",
+    "author_profile": "https://www.flickr.com/people/dvortygirl/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/dvortygirl/8314053934"
+  },
+  {
+    "id": "0f33cc32ce393534",
+    "source_sha256": "5e2a2c69b468b34b1e6118330c6a421453a4c63852aebcbcb454eefedfdf037f",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          394.24,
+          356.23914,
+          696.32,
+          533.0746700000001
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/0f33cc32ce393534.jpg",
+    "author": "Jeremy Atkinson",
+    "author_profile": "https://www.flickr.com/people/cloppy/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/cloppy/5005875587/"
+  },
+  {
+    "id": "296b3860f85c66db",
+    "source_sha256": "c03a816d23fcc58a785724e74f3a573667b867690895d83eb34e328f4dcc3d73",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          0.0,
+          70.0075,
+          921.6,
+          659.095
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/296b3860f85c66db.jpg",
+    "author": "Gail",
+    "author_profile": "https://www.flickr.com/people/gail_thepinkpeppercorn/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/gail_thepinkpeppercorn/3623434702"
+  },
+  {
+    "id": "ef397e0a3cf2e91e",
+    "source_sha256": "3b1acfa61db866fe453c7df089d06ffe1ce657a27f42539e6182625bb8eeef7a",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          0.0,
+          132.48,
+          880.00512,
+          620.79744
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/ef397e0a3cf2e91e.jpg",
+    "author": "Jennifer Rafieyan",
+    "author_profile": "https://www.flickr.com/people/jennifer-juniper/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jennifer-juniper/373446582"
+  },
+  {
+    "id": "28115f3ed7112bcc",
+    "source_sha256": "bde6db5f6e4357e3a998a9d244b7f56ddb69cd2b3aa6f233ac4a47bc33d98717",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          29.44,
+          31.981260000000002,
+          962.56,
+          647.30016
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/28115f3ed7112bcc.jpg",
+    "author": "ilovebutter",
+    "author_profile": "https://www.flickr.com/people/jdickert/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jdickert/2320282100"
+  },
+  {
+    "id": "2b810e861b14d7e7",
+    "source_sha256": "9ac7e977edd49f4372971027e828b6f1983581982ce0fc87f4df216ce2e01147",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          53.248,
+          321.52908,
+          1022.976,
+          566.26164
+        ],
+        "method": "visually reviewed source bbox"
+      },
+      {
+        "target": "Frying pan",
+        "box": [
+          468.992,
+          228.805,
+          1024.0,
+          424.143
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/2b810e861b14d7e7.jpg",
+    "author": "waferboard",
+    "author_profile": "https://www.flickr.com/people/waferboard/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/waferboard/4153245628"
+  },
+  {
+    "id": "9b10cc2bb9065fb7",
+    "source_sha256": "16d59b6e4a25dee70f1ad70c27c64df1c29ac4534fb85b59535d038c22848bd5",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          11.52,
+          29.462699999999998,
+          1008.64,
+          619.40994
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/9b10cc2bb9065fb7.jpg",
+    "author": "DaveBleasdale",
+    "author_profile": "https://www.flickr.com/people/sidelong/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/sidelong/7557457"
+  },
+  {
+    "id": "16c0ed1bc1fd575d",
+    "source_sha256": "7cd472f69291f3d0587bf72b6fc6da83acd8d9e9b11839ef3f293f5e8408a6a2",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          184.95744,
+          101.12,
+          767.3625599999999,
+          584.96
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/16c0ed1bc1fd575d.jpg",
+    "author": "Parker Knight",
+    "author_profile": "https://www.flickr.com/people/rocketboom/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/rocketboom/16698269392"
+  },
+  {
+    "id": "d124fa39460aeb7f",
+    "source_sha256": "4974e7d3e4bb53725daf00b317eb8248cfe9e99f7b303e2857091d5feaef5098",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          421.888,
+          376.32,
+          1024.0,
+          721.92
+        ],
+        "method": "manual localization before inference"
+      },
+      {
+        "target": "Frying pan",
+        "box": [
+          0.0,
+          432.384,
+          414.72,
+          737.28
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/d124fa39460aeb7f.jpg",
+    "author": "Parker Knight",
+    "author_profile": "https://www.flickr.com/people/rocketboom/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/rocketboom/20289947373"
+  },
+  {
+    "id": "80750bbd9fff6b69",
+    "source_sha256": "08f504ecc8ea52cec7a0bcc761be7a08ed15b25801011f551d3baa021873f117",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          69.003,
+          207.99488,
+          598.0005,
+          906.00448
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/80750bbd9fff6b69.jpg",
+    "author": "Aaron Headly",
+    "author_profile": "https://www.flickr.com/people/mugland/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/mugland/5081960987"
+  },
+  {
+    "id": "cc2c3c30d95c1bb1",
+    "source_sha256": "97dad75beba0c458194332396b033147602c0efc5eb6643017a7f4d5d6fee0e6",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          430.08,
+          261.12,
+          844.8,
+          506.88
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/cc2c3c30d95c1bb1.jpg",
+    "author": "Colin Mutchler",
+    "author_profile": "https://www.flickr.com/people/activefree/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/activefree/7828278"
+  },
+  {
+    "id": "e34df878a6f0536d",
+    "source_sha256": "ac09d9531c2bdf5b9a6db479726823a408f47b93919b3e8c8db0e58d186084f3",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          30.40256,
+          27.19744,
+          1022.4025600000001,
+          1022.4025600000001
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/e34df878a6f0536d.jpg",
+    "author": "zangefarsicom zangefarsicom",
+    "author_profile": "https://www.flickr.com/people/zangefarsi/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/zangefarsi/14637088550"
+  },
+  {
+    "id": "aaae55420b31096d",
+    "source_sha256": "fde330027312269dee6a9a5749168768e8da1fb62c062c1c0ade0da851d42ac8",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Swim cap",
+        "box": [
+          626.56512,
+          4.487310000000001,
+          758.3948800000001,
+          121.73792000000002
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/aaae55420b31096d.jpg",
+    "author": "Hypnotica Studios Infinite",
+    "author_profile": "https://www.flickr.com/people/stinkiepinkie_infinity/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/stinkiepinkie_infinity/7648056644"
+  },
+  {
+    "id": "fb1499a2796dce2c",
+    "source_sha256": "36898420f2319705825465e033f5c02024e39c1dcf501ced308e9f44c46acd2d",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Swim cap",
+        "box": [
+          608.26493,
+          46.08,
+          758.0883100000001,
+          178.56512
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/fb1499a2796dce2c.jpg",
+    "author": "David",
+    "author_profile": "https://www.flickr.com/people/bootbearwdc/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/bootbearwdc/1462140269"
+  },
+  {
+    "id": "31b9fd96b7701368",
+    "source_sha256": "ef545bd05afaa8315cf88c344f03740bbd30a3d24e9e78661f838e3dea7e1b4f",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Swim cap",
+        "box": [
+          64.0,
+          349.71111999999994,
+          179.83488,
+          493.18096
+        ],
+        "method": "visually reviewed source bbox"
+      },
+      {
+        "target": "Swim cap",
+        "box": [
+          874.88512,
+          347.78844,
+          985.6,
+          441.30245
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/31b9fd96b7701368.jpg",
+    "author": "Seth Goddard",
+    "author_profile": "https://www.flickr.com/people/sethgoddard/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/sethgoddard/3909990102"
+  },
+  {
+    "id": "8addf3f1628546f8",
+    "source_sha256": "bd2999fed0673bd36f4a6041a2bb25220a0d43ef23d79dd488c57961e742dca6",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Swim cap",
+        "box": [
+          201.18448,
+          133.75488,
+          345.98731,
+          277.11488
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/8addf3f1628546f8.jpg",
+    "author": "Ian Robertson",
+    "author_profile": "https://www.flickr.com/people/leith/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/leith/21227642416"
+  },
+  {
+    "id": "1b256ed3b3a49427",
+    "source_sha256": "34eda3cc1b7b06957a7b46f97cd7d2c002b60a55f897daa297fc887b0fa64c8c",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Swim cap",
+        "box": [
+          386.048,
+          51.225,
+          650.24,
+          213.096
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/1b256ed3b3a49427.jpg",
+    "author": "Andr\u00e9s Felipe Morales Duarte",
+    "author_profile": "https://www.flickr.com/people/36776472@N00/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/36776472@N00/17563791342"
+  },
+  {
+    "id": "5ec5bf84c7f63cc1",
+    "source_sha256": "ba1efdd4f986d8d646e4ef7c181eb4cd49906bd6fe80a529d547882d841be4ca",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Swim cap",
+        "box": [
+          453.632,
+          121.86495,
+          587.776,
+          251.92233000000002
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/5ec5bf84c7f63cc1.jpg",
+    "author": "EaglebrookSchool",
+    "author_profile": "https://www.flickr.com/people/eaglebrook/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/eaglebrook/16386808847"
+  },
+  {
+    "id": "1aad4f0a73914dff",
+    "source_sha256": "deb76df17adba74d521e6c903fdff1b61e2eab5db1348d7a7cfc49277b8d43a0",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Swim cap",
+        "box": [
+          462.72512,
+          164.50423999999998,
+          642.56,
+          267.56062
+        ],
+        "method": "visually reviewed source bbox"
+      },
+      {
+        "target": "Swim cap",
+        "box": [
+          613.376,
+          83.334,
+          733.184,
+          183.481
+        ],
+        "method": "manual localization before inference"
+      },
+      {
+        "target": "Swim cap",
+        "box": [
+          253.952,
+          472.957,
+          404.48,
+          560.677
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/1aad4f0a73914dff.jpg",
+    "author": "Prefeitura Municipal Itanha\u00e9m",
+    "author_profile": "https://www.flickr.com/people/governomunicipaldeitanhaem/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/governomunicipaldeitanhaem/6192265443/"
+  },
+  {
+    "id": "252d582ad0bb64d9",
+    "source_sha256": "925203890123df607826c8eb442e68e3023ea4df31c349dd7ccddcfa34dd9b47",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Swim cap",
+        "box": [
+          546.56,
+          285.11834999999996,
+          626.56512,
+          352.39385000000004
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/252d582ad0bb64d9.jpg",
+    "author": "yonolatengo",
+    "author_profile": "https://www.flickr.com/people/yonolatengo/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/yonolatengo/16791141829"
+  },
+  {
+    "id": "a0f2a9da6c404043",
+    "source_sha256": "c6dc7f3bc140d3c88b18ad386ea16e952bfaecf89562cd978fdf08de6807b5b1",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          154.24127999999996,
+          117.76,
+          411.5174400000001,
+          654.08
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/a0f2a9da6c404043.jpg",
+    "author": "Nacho",
+    "author_profile": "https://www.flickr.com/people/gonmi/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/gonmi/8739134892"
+  },
+  {
+    "id": "ffbf7fbe4394e619",
+    "source_sha256": "b904f96bd84e9a79f309ccd755fa543ea0d6e0bc4d5c4d1f1da0ddc789bba4d3",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          430.71488,
+          227.09336,
+          616.96,
+          340.96218
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/ffbf7fbe4394e619.jpg",
+    "author": "Roberto Verzo",
+    "author_profile": "https://www.flickr.com/people/verzo/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/verzo/15240135053"
+  },
+  {
+    "id": "2dcd3bb210218e46",
+    "source_sha256": "4b7e95dfcdaa847f00a1ac4541701436e6e974ffb3302249619518a9bfd6600c",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          577.00352,
+          211.00032000000002,
+          850.9952,
+          594.00192
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/2dcd3bb210218e46.jpg",
+    "author": "Joel Penner",
+    "author_profile": "https://www.flickr.com/people/featheredtar/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/featheredtar/2370008586"
+  },
+  {
+    "id": "06fd6fea3ae3bcbf",
+    "source_sha256": "9cdcc8be8f1f2595c6a84b1102ce24decbbefd32a71ba0b490f43f6cdc91b42f",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          635.51488,
+          267.51744,
+          764.80512,
+          617.6025599999999
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/06fd6fea3ae3bcbf.jpg",
+    "author": "Mr Thinktank",
+    "author_profile": "https://www.flickr.com/people/tahini/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/tahini/4371617989"
+  },
+  {
+    "id": "bb83b338c6b73282",
+    "source_sha256": "e2df135206fd16e6967e52aeb1228322ff95329abb7a7e6c13380cd77b041cf6",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          418.56,
+          40.96547,
+          494.08,
+          222.75785000000002
+        ],
+        "method": "visually reviewed source bbox"
+      },
+      {
+        "target": "Door handle",
+        "box": [
+          519.68,
+          53.76861,
+          591.36,
+          226.59574
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/bb83b338c6b73282.jpg",
+    "author": "andy orin",
+    "author_profile": "https://www.flickr.com/people/mr_skeleton/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/mr_skeleton/5205078673"
+  },
+  {
+    "id": "c1e67b245fa33bdf",
+    "source_sha256": "cf2b9c6803924b0fdff2b087d5b8c7d439bb864b33ef6c5390d817672adb9e4f",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          266.77248,
+          405.954,
+          298.72128000000004,
+          522.73332
+        ],
+        "method": "visually reviewed source bbox"
+      },
+      {
+        "target": "Door handle",
+        "box": [
+          747.52,
+          487.008,
+          806.912,
+          679.212
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/c1e67b245fa33bdf.jpg",
+    "author": "St\u00e9phane Lauzon",
+    "author_profile": "https://www.flickr.com/people/73027440@N00/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/73027440@N00/2472067683"
+  },
+  {
+    "id": "2373053c57bba255",
+    "source_sha256": "9be795153b6e4f7f746cfdf6ac2b49c0caa0bb030c7923eaa306d50abd2f466f",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          167.68,
+          55.0498,
+          355.20512,
+          628.59222
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/2373053c57bba255.jpg",
+    "author": "Chris  Costello",
+    "author_profile": "https://www.flickr.com/people/cacostello/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/cacostello/7257582678"
+  },
+  {
+    "id": "4bd0a6be3ddc1ab6",
+    "source_sha256": "3bec8a84355267c89f2ef56cf2a4318621b76fc13725552fbd826969cb304891",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          524.8,
+          58.055,
+          793.6,
+          314.18
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/4bd0a6be3ddc1ab6.jpg",
+    "author": "Francesco Zaia",
+    "author_profile": "https://www.flickr.com/people/rohypnol/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/rohypnol/8540714287"
+  },
+  {
+    "id": "15cd78f643745353",
+    "source_sha256": "5e51214d3aa976c34399d409b2c7569fb3148a6364c0ba16568982eacb43a1e5",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          726.8864,
+          158.9084,
+          1005.34272,
+          399.3496
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/15cd78f643745353.jpg",
+    "author": "Just a Prairie Boy",
+    "author_profile": "https://www.flickr.com/people/justaprairieboy/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/justaprairieboy/5059971828"
+  },
+  {
+    "id": "d085d5cfdcc7fb51",
+    "source_sha256": "b9c48f6f0b0e68fbed04b7b156c340fcd484818a3cc344f44323e05665c995ed",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          178.56,
+          108.8,
+          547.83744,
+          897.92512
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/d085d5cfdcc7fb51.jpg",
+    "author": "bradhoc",
+    "author_profile": "https://www.flickr.com/people/bradhoc/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/bradhoc/14489138006"
+  },
+  {
+    "id": "4d7e2f7692fc68ff",
+    "source_sha256": "646357b2b6de276b0ff73a2d5d69cb63fc51e0b994e0f056f0eed6ded8aaa6f7",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          266.9993,
+          112.00511999999999,
+          591.99755,
+          537.99936
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/4d7e2f7692fc68ff.jpg",
+    "author": "Dag Terje Filip Endresen",
+    "author_profile": "https://www.flickr.com/people/dag_endresen/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/dag_endresen/4189929891"
+  },
+  {
+    "id": "644b33aed1a9cc2e",
+    "source_sha256": "65b184b90240067e892397696643a226e5adf1864eda3046a8c3b1ac644b80f1",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          286.06461,
+          579.19488,
+          564.44505,
+          808.96
+        ],
+        "method": "visually reviewed source bbox"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/644b33aed1a9cc2e.jpg",
+    "author": "darwin Bell",
+    "author_profile": "https://www.flickr.com/people/darwinbell/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/darwinbell/320010309/"
+  },
+  {
+    "id": "17371d456571567e",
+    "source_sha256": "558bd19b9985433e0c39874dfc90879aa15e065478a0cac9bf90f4382b04a6e6",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Soap dispenser",
+        "box": [
+          796.672,
+          41.942,
+          911.36,
+          225.36
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/17371d456571567e.jpg",
+    "author": "Maegan Tintari",
+    "author_profile": "https://www.flickr.com/people/lovemaegan/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/lovemaegan/4772594248"
+  },
+  {
+    "id": "818d5bad29521116",
+    "source_sha256": "cda97167afe085dd944540bde9fd6851f6f606adf2028f536170b1f41320febc",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Adhesive tape",
+        "box": [
+          171.008,
+          446.055,
+          558.08,
+          681.0
+        ],
+        "method": "manual localization before inference"
+      },
+      {
+        "target": "Adhesive tape",
+        "box": [
+          568.32,
+          497.13,
+          967.68,
+          681.0
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/818d5bad29521116.jpg",
+    "author": "Wanna Be Creative",
+    "author_profile": "https://www.flickr.com/people/ttrimm/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/ttrimm/3305334903"
+  },
+  {
+    "id": "3d631084d819e84f",
+    "source_sha256": "ecd3252b4bc316da5b197b095d0489a1c6f741dbea4e9e31c25041188759d9a4",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Pencil case",
+        "box": [
+          0.0,
+          0.0,
+          1024.0,
+          768.0
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/3d631084d819e84f.jpg",
+    "author": "cherryblossom in japan",
+    "author_profile": "https://www.flickr.com/people/cherryblossom_in_japan/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/cherryblossom_in_japan/373770950"
+  },
+  {
+    "id": "5aac35850120d90e",
+    "source_sha256": "0c463370c702a4d76267b1a655cb5b42f3207593c26b9fb64541356f5e96696a",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Measuring cup",
+        "box": [
+          577.536,
+          218.112,
+          1018.88,
+          605.184
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/5aac35850120d90e.jpg",
+    "author": "Seph Swain",
+    "author_profile": "https://www.flickr.com/people/seph_swain/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/seph_swain/3141159156"
+  },
+  {
+    "id": "28c7083ce0f7608f",
+    "source_sha256": "035e84c1d3c8b47dc24ed4e7667051daa7c79ff5df7d4a5cc57cba731e67fd9b",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Measuring cup",
+        "box": [
+          384.0,
+          0.0,
+          1024.0,
+          663.552
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/28c7083ce0f7608f.jpg",
+    "author": "F_A",
+    "author_profile": "https://www.flickr.com/people/seelensturm/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/seelensturm/3632865036"
+  },
+  {
+    "id": "4f258c5f29c20b05",
+    "source_sha256": "5121aadb2a37d5270c6ef5f3000d1c441eceb42e202f7727fca9de9f51514adc",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Measuring cup",
+        "box": [
+          71.68,
+          157.95,
+          350.208,
+          286.065
+        ],
+        "method": "manual localization before inference"
+      },
+      {
+        "target": "Measuring cup",
+        "box": [
+          628.736,
+          171.99,
+          764.928,
+          331.695
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/4f258c5f29c20b05.jpg",
+    "author": "Wendy Harman",
+    "author_profile": "https://www.flickr.com/people/quirky/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/quirky/477554801"
+  },
+  {
+    "id": "2b571ad464ba6b26",
+    "source_sha256": "37619c8cb7634df605439c3802e13cda2905a318d74a6413ffa567ed53e2595e",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Measuring cup",
+        "box": [
+          88.064,
+          89.088,
+          763.904,
+          685.056
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/2b571ad464ba6b26.jpg",
+    "author": "TDC Digital",
+    "author_profile": "https://www.flickr.com/people/mubboarder/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/mubboarder/5394056021"
+  },
+  {
+    "id": "6019f091e1f72d9a",
+    "source_sha256": "8a440bf52d5228536d90f3c56747f8a6d85143a8727748b6059ee61a2e97f9f2",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Measuring cup",
+        "box": [
+          49.152,
+          31.64,
+          1019.904,
+          783.09
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/6019f091e1f72d9a.jpg",
+    "author": "thedabblist",
+    "author_profile": "https://www.flickr.com/people/64636759@N07/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/64636759@N07/9418038407"
+  },
+  {
+    "id": "17d10f14e4b631a6",
+    "source_sha256": "fb7f891c621e0d2e4ccd501faedd26466d3d411f3c644f3d5ec2990bc85c5b41",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/17d10f14e4b631a6.jpg",
+    "author": "www.GlynLowe.com",
+    "author_profile": "https://www.flickr.com/people/glynlowe/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/glynlowe/14968157159"
+  },
+  {
+    "id": "d5e62b7c3dc0316a",
+    "source_sha256": "3b51b39144899403c9818937cc7afcf39dc6910b8180a792e27b6f1de633aa80",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/d5e62b7c3dc0316a.jpg",
+    "author": "AForestFrolic",
+    "author_profile": "https://www.flickr.com/people/stampinmom/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/stampinmom/8656590556"
+  },
+  {
+    "id": "b052d264b6afa770",
+    "source_sha256": "605ac87022eeda6b2d58f3b155bf2f2194a0920fdd46dddd93bf91f72003977b",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/b052d264b6afa770.jpg",
+    "author": "Jorge Mej\u00eda peralta",
+    "author_profile": "https://www.flickr.com/people/mejiaperalta/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/mejiaperalta/1455499414"
+  },
+  {
+    "id": "346e77999d0470f1",
+    "source_sha256": "fe3396b3441ce633d6e1efb434ad5793020b528b74c434f03824253272546993",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/346e77999d0470f1.jpg",
+    "author": "Rodrigo Paredes",
+    "author_profile": "https://www.flickr.com/people/rodrigoparedes/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/rodrigoparedes/21368907782"
+  },
+  {
+    "id": "000d6e43965b7654",
+    "source_sha256": "2ef6c8a0d554a460d3f1c574414ce6a7b12489d4ba1ee5eaaf44987affc0d229",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/000d6e43965b7654.jpg",
+    "author": "Jeff Hitchcock",
+    "author_profile": "https://www.flickr.com/people/arbron/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/arbron/88849671"
+  },
+  {
+    "id": "d77a2eb930f1c73c",
+    "source_sha256": "00183643a3305656ec92e8f7498af96da86a0f1a760b4ee16afde22cac749915",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/d77a2eb930f1c73c.jpg",
+    "author": "Mark Welsh",
+    "author_profile": "https://www.flickr.com/people/mark_allen_welsh/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/mark_allen_welsh/8520247788/"
+  },
+  {
+    "id": "ad29b89d84261ed7",
+    "source_sha256": "6a32d251b6f8653b40edd4728c2dbd54df8800a97c06144aec311917b5cae98a",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/ad29b89d84261ed7.jpg",
+    "author": "Ian Robertson",
+    "author_profile": "https://www.flickr.com/people/leith/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/leith/4949016447"
+  },
+  {
+    "id": "eb40d277261acd5c",
+    "source_sha256": "356cd6f15bd3c82e1d278f86574053e41d47107cfc6c0f73d02e35c867c97185",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/eb40d277261acd5c.jpg",
+    "author": "Warren Long",
+    "author_profile": "https://www.flickr.com/people/warrenlong/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/warrenlong/5990159837"
+  },
+  {
+    "id": "846c1b22c0cc1469",
+    "source_sha256": "842007d958778f6aa80cfd25daf2d9c0c7ace9b1b6ea2888d85e7cb526921ce6",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/846c1b22c0cc1469.jpg",
+    "author": "Eden, Janine and Jim",
+    "author_profile": "https://www.flickr.com/people/edenpictures/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/edenpictures/9370848256"
+  },
+  {
+    "id": "0e924ceae07dde98",
+    "source_sha256": "6a25e273af9f3f6c7cb971b319a40331f8440b17b7e0dde1b911badcdbef2fc1",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/0e924ceae07dde98.jpg",
+    "author": "John Lester",
+    "author_profile": "https://www.flickr.com/people/pathfinderlinden/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/pathfinderlinden/542951936"
+  },
+  {
+    "id": "d705b9200cb79dcb",
+    "source_sha256": "f27eef0349f6eda1473f3dc04d9b80247c12f7722b2c63b791a878dc987cca2b",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/d705b9200cb79dcb.jpg",
+    "author": "Rui Ornelas",
+    "author_profile": "https://www.flickr.com/people/fotos_dos_ornelas/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/fotos_dos_ornelas/4924467795"
+  },
+  {
+    "id": "7acbfb613dedb612",
+    "source_sha256": "05fd4b9e5c0cf745f8b9599c4f6bd6350a124e82244296fb28ed5c9709d0cc83",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/7acbfb613dedb612.jpg",
+    "author": "Ryan Schreiber",
+    "author_profile": "https://www.flickr.com/people/ryanschreiber/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/ryanschreiber/4696326161"
+  },
+  {
+    "id": "25d6511c342327e0",
+    "source_sha256": "2942d3489678bb501aa2193f035d6e6ab369ae0b618d9af936c68805dedb2dec",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/25d6511c342327e0.jpg",
+    "author": "Windell Oskay",
+    "author_profile": "https://www.flickr.com/people/oskay/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/oskay/8121976212"
+  },
+  {
+    "id": "d62d286e124ee92d",
+    "source_sha256": "e0004492abdb35e44178dcee50f295b2b903fdccdb3d66de86a6e2c40c3bb2e0",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/d62d286e124ee92d.jpg",
+    "author": "Andy Arthur",
+    "author_profile": "https://www.flickr.com/people/andyarthur/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/andyarthur/18578909882"
+  },
+  {
+    "id": "135fb97b6e8984b6",
+    "source_sha256": "ef50a71984f766f85cf89cc0b509c0b3d9728467a1d6cc8e3983bc71f9bbd1ed",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/135fb97b6e8984b6.jpg",
+    "author": "Vernon Chan",
+    "author_profile": "https://www.flickr.com/people/vernieman/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/vernieman/6947068763"
+  },
+  {
+    "id": "114c7f99e546ee2f",
+    "source_sha256": "9436971841b9df5c9a5fa3229f36cc31ccc8d90e7eeb6225aaa0f1a5ba7d3c39",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/114c7f99e546ee2f.jpg",
+    "author": "John Loo",
+    "author_profile": "https://www.flickr.com/people/johnloo/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/johnloo/6774927547"
+  },
+  {
+    "id": "de6fe704db74941d",
+    "source_sha256": "ef06dc02696cb789c22d5acfaf9581995aa6e70092db74db5abbe8a70ddf62cf",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/de6fe704db74941d.jpg",
+    "author": "Didriks",
+    "author_profile": "https://www.flickr.com/people/dinnerseries/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/dinnerseries/9415166753"
+  },
+  {
+    "id": "43f1c979a7beee1a",
+    "source_sha256": "ba5575683aa9a6cccf263528267a8c65ac91f66f172b74a2c2b1560865ca4730",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/43f1c979a7beee1a.jpg",
+    "author": "tiffany terry",
+    "author_profile": "https://www.flickr.com/people/35168673@N03/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/35168673@N03/7112835411"
+  },
+  {
+    "id": "2c754108361746c8",
+    "source_sha256": "1b174b234288a8e4523ecf2182771bd955d9912b65b100537b42a1703beb1137",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/2c754108361746c8.jpg",
+    "author": "Joel Kramer",
+    "author_profile": "https://www.flickr.com/people/75001512@N00/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/75001512@N00/15219321909"
+  },
+  {
+    "id": "18282d17f3fcd87f",
+    "source_sha256": "dc0762218db2ad59bb68f7884681471990477199a1672aa01068ab7a9a569caf",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/18282d17f3fcd87f.jpg",
+    "author": "\u80e4 \u674e",
+    "author_profile": "https://www.flickr.com/people/simon-1123581321/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/simon-1123581321/4743023770"
+  },
+  {
+    "id": "1af3bbec7f47fbc1",
+    "source_sha256": "2480f692a4367ae678d2fa2cea7be128a17609a235733483536dc50a72662a65",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/1af3bbec7f47fbc1.jpg",
+    "author": "Andreas Dantz",
+    "author_profile": "https://www.flickr.com/people/szene/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/szene/9836124446"
+  },
+  {
+    "id": "3c84b2919c5b3e0f",
+    "source_sha256": "b8be55ab1428140b0924ae17135dbe7cf40e7bb9a5072525978d6b74b8a82a0d",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/3c84b2919c5b3e0f.jpg",
+    "author": "Lisa Yarost",
+    "author_profile": "https://www.flickr.com/people/lisa_yarost/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/lisa_yarost/1333478320"
+  },
+  {
+    "id": "0918cc707b20a569",
+    "source_sha256": "a8d725147d08beddcf2585729e3fb5b2fabe6b5cc47dc170c58af85471e6f9a7",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/0918cc707b20a569.jpg",
+    "author": "mattjlc",
+    "author_profile": "https://www.flickr.com/people/baroquem/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/baroquem/3638942108"
+  },
+  {
+    "id": "732122bb75992ac0",
+    "source_sha256": "516b702ba11d1f9f53c08dc2dbe4ff2a7a1dce5bf4be594e1ae2a7d26c5dcdf3",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/732122bb75992ac0.jpg",
+    "author": "Cristian Bortes",
+    "author_profile": "https://www.flickr.com/people/bortescristian/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/bortescristian/8605960410"
+  },
+  {
+    "id": "a1f32e3b54bcfca9",
+    "source_sha256": "d345b42bf405e1055d5c63e1ea47158343a5a5bd387dc500f7b183a0e64da892",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          619.52,
+          270.336,
+          965.632,
+          386.304
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/a1f32e3b54bcfca9.jpg",
+    "author": "Morgan Sherwood",
+    "author_profile": "https://www.flickr.com/people/flawedartist/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/flawedartist/2119738504"
+  },
+  {
+    "id": "22c603acb5571ce7",
+    "source_sha256": "69427d71544e2de96f16ead80369b3abdebb48c0b0f5ac778ebda005578febde",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/22c603acb5571ce7.jpg",
+    "author": "Brian Snelson",
+    "author_profile": "https://www.flickr.com/people/exfordy/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/exfordy/365100730"
+  },
+  {
+    "id": "c706af39fd2bd8bc",
+    "source_sha256": "45b27f495bbc76d754f5db6f6f350956e8a1ea52479312f4c7dbb20a7228f460",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/c706af39fd2bd8bc.jpg",
+    "author": "Dana Mattocks",
+    "author_profile": "https://www.flickr.com/people/steampunkfrankenstein/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/steampunkfrankenstein/14186913996/"
+  },
+  {
+    "id": "6da043b4364f9c2c",
+    "source_sha256": "d7687d063f388e1636f2a5fec897f86e64a244fe0ceec9161aca4ff2d3d77cc6",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/6da043b4364f9c2c.jpg",
+    "author": "Tasha",
+    "author_profile": "https://www.flickr.com/people/teedle/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/teedle/6400873429"
+  },
+  {
+    "id": "e5c5bfbff8a7c4c8",
+    "source_sha256": "64c15c247132c2e6cfec95b4fa694a7ea64a16931d20ae15c69f9c98a342dc64",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/e5c5bfbff8a7c4c8.jpg",
+    "author": "jonny  goldstein",
+    "author_profile": "https://www.flickr.com/people/jonnygoldstein/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jonnygoldstein/2517675838"
+  },
+  {
+    "id": "f67732c20875508e",
+    "source_sha256": "08856eaea15bc55f69e69b1bb2cf6e8ea31d580cb3c58184bc189a9412875952",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/f67732c20875508e.jpg",
+    "author": "jules",
+    "author_profile": "https://www.flickr.com/people/stone-soup/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/stone-soup/4252719381"
+  },
+  {
+    "id": "7b29e3b675f3196b",
+    "source_sha256": "0ee962d55d566ee235e722205e29604f3124135a16c67badd8c1838890addf4f",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/7b29e3b675f3196b.jpg",
+    "author": "gniliep",
+    "author_profile": "https://www.flickr.com/people/lifeofpei/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/lifeofpei/2326349123"
+  },
+  {
+    "id": "0158cc1bde2dbaff",
+    "source_sha256": "ba990569cedd54cf73eade575ee6d2ccdb38c553a606b1abb7d8ec27ea68ea5d",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/0158cc1bde2dbaff.jpg",
+    "author": "Glory Cycles",
+    "author_profile": "https://www.flickr.com/people/glorycycles/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/glorycycles/7980712199"
+  },
+  {
+    "id": "21de369a232f3024",
+    "source_sha256": "a837cc2ed7aa7c2b0f7c973e345ed551fceabbc8daaff63c0a36e1399b4986a9",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          0.0,
+          419.328,
+          309.248,
+          721.92
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/21de369a232f3024.jpg",
+    "author": "thskyt",
+    "author_profile": "https://www.flickr.com/people/thskyt/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/thskyt/3977938531"
+  },
+  {
+    "id": "014ad343fb448e82",
+    "source_sha256": "811c67ed833122cb68958b7facce513b7ba92e77f9c4e54edfdc66d3ec57f7c3",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/014ad343fb448e82.jpg",
+    "author": "PhotoAtelier",
+    "author_profile": "https://www.flickr.com/people/glenbledsoe/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/glenbledsoe/6397637941"
+  },
+  {
+    "id": "ac866b17d466b6d6",
+    "source_sha256": "13331a3d578ddb4fb091871b6af482d0d2cd24f672c156e5fee9be988f0a0587",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/ac866b17d466b6d6.jpg",
+    "author": "Manish Chauhan",
+    "author_profile": "https://www.flickr.com/people/manish_chauhan/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/manish_chauhan/2348275184"
+  },
+  {
+    "id": "f7b9c37e3a7a56a3",
+    "source_sha256": "0bb9c58d285fb56c67847484b77bb08d6d480d37aab5a8744363a6f168854bc4",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/f7b9c37e3a7a56a3.jpg",
+    "author": "Robert Bejil",
+    "author_profile": "https://www.flickr.com/people/robnas/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/robnas/6146061704/"
+  },
+  {
+    "id": "38a74e2eef80c2fa",
+    "source_sha256": "d37670d68bf943fd73e26aec014ebb06fbed93b057c188601099571c2b1bd718",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/38a74e2eef80c2fa.jpg",
+    "author": "Purushottam Patankar",
+    "author_profile": "https://www.flickr.com/people/vegaabhi/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/vegaabhi/15824541186"
+  },
+  {
+    "id": "006756952a6ba5b5",
+    "source_sha256": "2578447ebca582d2569365f1afd81c1ef8f191dea5f411ca5dcf5b897d869043",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Soap dispenser",
+        "box": [
+          405.504,
+          8.879,
+          478.208,
+          150.26
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/006756952a6ba5b5.jpg",
+    "author": "Abigail Batchelder",
+    "author_profile": "https://www.flickr.com/people/abbybatchelder/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/abbybatchelder/4017919173"
+  },
+  {
+    "id": "fd79e15ec1284915",
+    "source_sha256": "f97460fd786dad30a1ed399e84a42c511dc5dea5f4d59fa7c9876b9b1998b06b",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Soap dispenser",
+        "box": [
+          112.012,
+          223.232,
+          323.742,
+          875.52
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/fd79e15ec1284915.jpg",
+    "author": "Jumilla",
+    "author_profile": "https://www.flickr.com/people/jumilla/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jumilla/6395565527"
+  },
+  {
+    "id": "0124e9c50dbe37e9",
+    "source_sha256": "76ccf581b7ca83a95d87869531a13f42ddef66157fc93e4a5c8fecc642408aee",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Soap dispenser",
+        "box": [
+          436.224,
+          45.056,
+          599.808,
+          358.4
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/0124e9c50dbe37e9.jpg",
+    "author": "NOAA Photo Library",
+    "author_profile": "https://www.flickr.com/people/noaaphotolib/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/noaaphotolib/9787708763"
+  },
+  {
+    "id": "58d93f6425d0c6ed",
+    "source_sha256": "9f587afb309e0166abc6d95d05d0ab753ecf354709fdd195306111ad14c00994",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Soap dispenser",
+        "box": [
+          762.88,
+          255.132,
+          977.92,
+          576.612
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/58d93f6425d0c6ed.jpg",
+    "author": "Joel Penner",
+    "author_profile": "https://www.flickr.com/people/featheredtar/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/featheredtar/2779158559"
+  },
+  {
+    "id": "a47a4e48a7cd2554",
+    "source_sha256": "4a024400c198928fbd20e21a3c19317193899c3e498e7934a761fcd12796c5aa",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Adhesive tape",
+        "box": [
+          291.84,
+          0.0,
+          471.04,
+          125.672
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/a47a4e48a7cd2554.jpg",
+    "author": "Kevin Jarrett",
+    "author_profile": "https://www.flickr.com/people/kjarrett/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/kjarrett/15119495918"
+  },
+  {
+    "id": "253c1627edc7f6bb",
+    "source_sha256": "a566c174494ae27944c58edc836969fc033beed43aa2b7ca261a48ae07e4cbec",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Adhesive tape",
+        "box": [
+          343.04,
+          0.0,
+          691.2,
+          275.2
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/253c1627edc7f6bb.jpg",
+    "author": "Dominic Alves",
+    "author_profile": "https://www.flickr.com/people/dominicspics/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/dominicspics/6861302904"
+  },
+  {
+    "id": "d30bdf6a4e6a25c5",
+    "source_sha256": "770fdf9c932494a739cf6a84bbe793b93cab76f0703c89245c2ebb778808e95a",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Adhesive tape",
+        "box": [
+          854.016,
+          300.56,
+          1024.0,
+          494.36
+        ],
+        "method": "manual localization before inference"
+      },
+      {
+        "target": "Adhesive tape",
+        "box": [
+          893.952,
+          411.4,
+          1024.0,
+          619.48
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/d30bdf6a4e6a25c5.jpg",
+    "author": "Tammy Strobel",
+    "author_profile": "https://www.flickr.com/people/rowdykittens/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/rowdykittens/9532464576"
+  },
+  {
+    "id": "4ba85e4b9b76586c",
+    "source_sha256": "3d5d4b570e72f824adcadae849447751eb219b3546e6bee735338405f051970c",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Adhesive tape",
+        "box": [
+          0.0,
+          0.0,
+          321.536,
+          253.44
+        ],
+        "method": "manual localization before inference"
+      },
+      {
+        "target": "Adhesive tape",
+        "box": [
+          0.0,
+          203.52,
+          296.96,
+          503.04
+        ],
+        "method": "manual localization before inference"
+      },
+      {
+        "target": "Adhesive tape",
+        "box": [
+          0.0,
+          522.24,
+          290.816,
+          768.0
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/4ba85e4b9b76586c.jpg",
+    "author": "Mervi Eskelinen",
+    "author_profile": "https://www.flickr.com/people/tasselflower/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/tasselflower/14073391956"
+  },
+  {
+    "id": "710ac0d20d500ffe",
+    "source_sha256": "d222308df9dfcfc2f8bc54fe643acaf054604b451d48942d6f55cc182331d7b6",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Measuring cup",
+        "box": [
+          165.888,
+          587.776,
+          622.08,
+          980.992
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/710ac0d20d500ffe.jpg",
+    "author": "Oliver Hallmann",
+    "author_profile": "https://www.flickr.com/people/ohallmann/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/ohallmann/7243792402/"
+  },
+  {
+    "id": "0993e658e1c596f9",
+    "source_sha256": "324e0c8f1b2c8a0048c69a269ce09213bffa2c5e2dc7a6b78870e4d228b93da1",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Measuring cup",
+        "box": [
+          317.44,
+          0.0,
+          1024.0,
+          750.336
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/0993e658e1c596f9.jpg",
+    "author": "Javier Lastras",
+    "author_profile": "https://www.flickr.com/people/jlastras/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jlastras/3030442500"
+  },
+  {
+    "id": "888d3e49e698f8a5",
+    "source_sha256": "fd7c1647d4b9de12d24aa604a6e196986fd8ac2eea8734d559401503a865f412",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Measuring cup",
+        "box": [
+          199.68,
+          23.222,
+          1024.0,
+          665.242
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/888d3e49e698f8a5.jpg",
+    "author": "Chris Martin",
+    "author_profile": "https://www.flickr.com/people/cjmartin/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/cjmartin/3985707835"
+  },
+  {
+    "id": "6d4673a7026655f2",
+    "source_sha256": "4e741e135d8147dcd6f60386d8c27d48c871decd5c3a229f3efb49717a874c61",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Measuring cup",
+        "box": [
+          640.0,
+          102.15,
+          1014.784,
+          427.668
+        ],
+        "method": "manual localization before inference"
+      },
+      {
+        "target": "Measuring cup",
+        "box": [
+          83.968,
+          335.733,
+          386.048,
+          657.846
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/6d4673a7026655f2.jpg",
+    "author": "Steven Jackson",
+    "author_profile": "https://www.flickr.com/people/jackson3/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jackson3/3208298404"
+  },
+  {
+    "id": "d4b92744e8a1140f",
+    "source_sha256": "83233d0e870d191c2943f0e7cb4099694992ef2b5008aceb6282d350bff04ec5",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Measuring cup",
+        "box": [
+          0.0,
+          0.0,
+          988.16,
+          768.0
+        ],
+        "method": "manual localization before inference"
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/d4b92744e8a1140f.jpg",
+    "author": "digitalprimate",
+    "author_profile": "https://www.flickr.com/people/digitalprimate/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/digitalprimate/566039811"
+  },
+  {
+    "id": "a48a12c738dd107e",
+    "source_sha256": "1d5d135e01511053aa60912a08d47dfb0d172ecfae39326fb7b971c3f12b4aaf",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/a48a12c738dd107e.jpg",
+    "author": "Joachim Rotteveel",
+    "author_profile": "https://www.flickr.com/people/joachimrotteveel/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/joachimrotteveel/6890819621"
+  },
+  {
+    "id": "6547f5f275023c67",
+    "source_sha256": "a1657bde8a6b6bfea4e353b4c3e780f2154ecb8ea6fa2ebdd9687d12ee5e58e4",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/6547f5f275023c67.jpg",
+    "author": "Pulse  Acessorios",
+    "author_profile": "https://www.flickr.com/people/pulseacessorios/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/pulseacessorios/4398195469"
+  },
+  {
+    "id": "59853baaa235da03",
+    "source_sha256": "05f618f76f20d167831e5d4612508fe567803b5999b44042fb624dbad5440fb2",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/59853baaa235da03.jpg",
+    "author": "Soffie Hicks",
+    "author_profile": "https://www.flickr.com/people/ohhbetty/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/ohhbetty/3740391078"
+  },
+  {
+    "id": "72a8444b8a7c57ca",
+    "source_sha256": "1a1562988321debaa9c57c4320bcddf7ace5f02d8ecc9118ba4d6e95fca4c6f1",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/72a8444b8a7c57ca.jpg",
+    "author": "Gavin Schaefer",
+    "author_profile": "https://www.flickr.com/people/uxud/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/uxud/3419988429"
+  },
+  {
+    "id": "3ae2a4b3d00e13b9",
+    "source_sha256": "1b5c58b26c8edbc41d8a022aa90ccab79bff10d1c75f5e3b166e36dea87a8157",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/3ae2a4b3d00e13b9.jpg",
+    "author": "davide vizzini",
+    "author_profile": "https://www.flickr.com/people/limbte/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/limbte/9400454"
+  },
+  {
+    "id": "a14804b921deb033",
+    "source_sha256": "f9dc4107fa10dcc8f566bd4cc5ead81599464410c1ce516992609f05fe176df0",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/a14804b921deb033.jpg",
+    "author": "Emma Jane Hogbin Westby",
+    "author_profile": "https://www.flickr.com/people/emmajane/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/emmajane/1381272644"
+  },
+  {
+    "id": "d20ccdd0513022d0",
+    "source_sha256": "ca34e87b44425237b56bffdea74278043c4eb3007d759d7b8e96ce4ba711dfd9",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/d20ccdd0513022d0.jpg",
+    "author": "Natasha d.H",
+    "author_profile": "https://www.flickr.com/people/boyvsgirlphotography/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/boyvsgirlphotography/5761968010"
+  },
+  {
+    "id": "7f65ac14b8c6a078",
+    "source_sha256": "24099136e2ed1b803af927df2bfeb4a3a3f069d5c7b1566a05f0f2b94eb7abdb",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/7f65ac14b8c6a078.jpg",
+    "author": "Jon Rawlinson",
+    "author_profile": "https://www.flickr.com/people/london/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/london/4962352549"
+  },
+  {
+    "id": "816b669c848ff4a5",
+    "source_sha256": "77e4c28199a0cbf99a4d48fc6f0d24b71f8bbebd2b4a6abf74d975d2f1674107",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/816b669c848ff4a5.jpg",
+    "author": "K. Kendall",
+    "author_profile": "https://www.flickr.com/people/kkendall/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/kkendall/4674180836"
+  },
+  {
+    "id": "d5c3f1cae789f492",
+    "source_sha256": "9ebed8fa4822f0d2e1ef8fd751032af3cdfdd26b673bb13e627b6c2311151066",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/d5c3f1cae789f492.jpg",
+    "author": "Jaguar MENA",
+    "author_profile": "https://www.flickr.com/people/jaguarcarsmena/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jaguarcarsmena/5567425667"
+  },
+  {
+    "id": "b386c3d3802dacc9",
+    "source_sha256": "f9e5a956edd34d6e5c17945e95d585e39c830e27e71cd0cb938bdf94b63eb5e0",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/b386c3d3802dacc9.jpg",
+    "author": "Bernhard Wintersperger",
+    "author_profile": "https://www.flickr.com/people/bwintersperger/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/bwintersperger/14018952232"
+  },
+  {
+    "id": "83529c5a228e24e4",
+    "source_sha256": "013fcf6543583d7c37834b63bfa3e0729ca0884bdbc0ba3626fb83cf0ed2aa66",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/83529c5a228e24e4.jpg",
+    "author": "Glen Edelson",
+    "author_profile": "https://www.flickr.com/people/glenirah/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/glenirah/8877435647"
+  },
+  {
+    "id": "82ad04f54429d0a2",
+    "source_sha256": "d49ae10d0e3b2c816cb382f405c1ed311d883f5fd7109780b3f6b4b98f3407a6",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/82ad04f54429d0a2.jpg",
+    "author": "Ged Carroll",
+    "author_profile": "https://www.flickr.com/people/renaissancechambara/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/renaissancechambara/2355569937"
+  },
+  {
+    "id": "5fb4e982c8086399",
+    "source_sha256": "2506fe619f092926c116117b6429027d0c4c88da510ffd713f17f21e27ce6f5f",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/5fb4e982c8086399.jpg",
+    "author": "*** Fanch The System !!! ***",
+    "author_profile": "https://www.flickr.com/people/manannan_alias_fanch/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/manannan_alias_fanch/4821208684"
+  },
+  {
+    "id": "0b8fcf97824757b3",
+    "source_sha256": "1ea503bb2685212197cadf90668c1fd88fe01625ec4c64d0884d7861a9cb8d21",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/0b8fcf97824757b3.jpg",
+    "author": "Adrian Tombu",
+    "author_profile": "https://www.flickr.com/people/yazuu/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/yazuu/3210897918"
+  },
+  {
+    "id": "afbacb909f04bdb5",
+    "source_sha256": "025465125f31c5f8e003af8174cedb3f7d1fe47ac4996013c7c2aece7ea4cc83",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/afbacb909f04bdb5.jpg",
+    "author": "K\u0101rlis Dambr\u0101ns",
+    "author_profile": "https://www.flickr.com/people/janitors/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/janitors/12285223004"
+  },
+  {
+    "id": "6ae2ea57c4e3c335",
+    "source_sha256": "8fe8a1a538688e046cafe8f6dfb4a0e28aad52d1a7c453bdcb23ef516f9778e6",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/6ae2ea57c4e3c335.jpg",
+    "author": "feli*",
+    "author_profile": "https://www.flickr.com/people/absolut_feli/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/absolut_feli/6941257298"
+  },
+  {
+    "id": "f46072451250f9ae",
+    "source_sha256": "4ee72e2a0cfe929df7ca323869e5ed4b4bd75e3a94c61977005cdfd78a8829f6",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/f46072451250f9ae.jpg",
+    "author": "jakeliefer",
+    "author_profile": "https://www.flickr.com/people/jakeliefer/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jakeliefer/4197780465"
+  },
+  {
+    "id": "7645e59f8d8a7f06",
+    "source_sha256": "555a60e6a94d87bef3f73b4ee3e7e88f425ce321e62ca0195d3e0dd5d2389324",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/7645e59f8d8a7f06.jpg",
+    "author": "Limor",
+    "author_profile": "https://www.flickr.com/people/ladyada/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/ladyada/2340146318"
+  },
+  {
+    "id": "1fbb36deaf39e01e",
+    "source_sha256": "e9e7468aa5381645168ae85f21bb891af5641aa270caa099e8381aad7a4787f2",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/1fbb36deaf39e01e.jpg",
+    "author": "slgckgc",
+    "author_profile": "https://www.flickr.com/people/slgc/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/slgc/4960719364/"
+  },
+  {
+    "id": "073029eeea505bf0",
+    "source_sha256": "cf8c4d76693903a9430ff71211f46edf5c5fcc51772474035c8fbb655521b227",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/073029eeea505bf0.jpg",
+    "author": "John Wright",
+    "author_profile": "https://www.flickr.com/people/dryfish/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/dryfish/1108602174"
+  },
+  {
+    "id": "23cd5401edecf974",
+    "source_sha256": "b6f37a552a603647a714670893db95526d0f3f3339cf89f48cdcf9f138c8e274",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/23cd5401edecf974.jpg",
+    "author": "r. nial bradshaw",
+    "author_profile": "https://www.flickr.com/people/zionfiction/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/zionfiction/8394131428"
+  },
+  {
+    "id": "22bb3097d0c0b214",
+    "source_sha256": "4e9fe7666de11d8df18e20d130ba2b697681f260a53eba07b68125af262589fc",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/22bb3097d0c0b214.jpg",
+    "author": "muffinn",
+    "author_profile": "https://www.flickr.com/people/mwf2005/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/mwf2005/7179690371"
+  },
+  {
+    "id": "48b46519abb845b5",
+    "source_sha256": "9423d38e5e053e9e3cdab3d12e6fc22778ef391b472df4d5e72c6a5c8ceb3a87",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/48b46519abb845b5.jpg",
+    "author": "Akuppa John Wigham",
+    "author_profile": "https://www.flickr.com/people/90664717@N00/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/90664717@N00/6047411368"
+  },
+  {
+    "id": "62cffcbf0ca0338c",
+    "source_sha256": "7c51c54807101b16b4a623ace7802bc3a4747d71068b203de8e4fb024ca71bc7",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/62cffcbf0ca0338c.jpg",
+    "author": "Parker Knight",
+    "author_profile": "https://www.flickr.com/people/rocketboom/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/rocketboom/4164625537"
+  },
+  {
+    "id": "ce526164d937a2a0",
+    "source_sha256": "8c654d15adc403f263ead4cb4ab909d5e29a63aa047cc59ebb3c14aff937ca7b",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/ce526164d937a2a0.jpg",
+    "author": "Tuomas Puikkonen",
+    "author_profile": "https://www.flickr.com/people/darkismus/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/darkismus/4242819542"
+  },
+  {
+    "id": "c88b4e942861371c",
+    "source_sha256": "15b6f2c3cec7a7452eb29108e4bfeab3c4e053b3d73e8126fb70558004a9f4a5",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/c88b4e942861371c.jpg",
+    "author": "Laura Hadden",
+    "author_profile": "https://www.flickr.com/people/raucousrage/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/raucousrage/15095180414"
+  },
+  {
+    "id": "48d2719f1eec2b89",
+    "source_sha256": "4eabfcad90714825d52025957eb4109e9316c3b9fc271a8fc27fafb1dc93ef99",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/48d2719f1eec2b89.jpg",
+    "author": "Gabe Knezek",
+    "author_profile": "https://www.flickr.com/people/gabesk/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/gabesk/3388354666/"
+  },
+  {
+    "id": "96aeef5d886b707c",
+    "source_sha256": "350d54e15f0474653a45601af9c0c036b4be405ff865a739d3ce417ace9b7882",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/96aeef5d886b707c.jpg",
+    "author": "Yi Chen",
+    "author_profile": "https://www.flickr.com/people/yiie/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/yiie/8241933128"
+  },
+  {
+    "id": "0d8233aa91ccbc63",
+    "source_sha256": "57896cab1a9b9b8089a9e823e4ffe8a40c497241b77d8673407b24a439c711bc",
+    "cohort": "Open Images source TRAIN newly reserved exhaustive project holdout",
+    "scope": [
+      "Coin",
+      "Perfume",
+      "Sewing machine",
+      "Frying pan",
+      "Swim cap",
+      "Door handle",
+      "Soap dispenser",
+      "Adhesive tape",
+      "Pencil case",
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/0d8233aa91ccbc63.jpg",
+    "author": "Bytemarks",
+    "author_profile": "https://www.flickr.com/people/bytemarks/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/bytemarks/2636129065"
+  }
+]

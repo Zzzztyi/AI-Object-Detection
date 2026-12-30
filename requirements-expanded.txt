@@ -1,0 +1,5 @@
+# Optional independent current-frame category supplement. Existing vision requirements stay unchanged.
+transformers==4.57.1
+tokenizers==0.22.1
+huggingface-hub==0.34.4
+safetensors==0.8.0

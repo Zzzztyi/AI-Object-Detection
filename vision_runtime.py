@@ -118,7 +118,7 @@ def annotate(frame,detections,*,dashboard=False,mode="",confidence=.25,fps=None,
             lines+=[f"Read-to-result {frame_age_ms:.0f} ms | skipped {skipped}"]
         counts=object_counts(detections)
         lines+=["  ".join(f"{name}: {n}" for name,n in counts.most_common(3))] if counts else ["No objects detected"]
-        if mode=="everyday":lines+=["P pause, D larger-model recheck"]
+        if mode=="everyday":lines+=["P pause, D larger model, E extra categories"]
         lines+=["Q quit  +/- threshold  P pause  S save  T smooth"]
         scale=.47 if w<800 else .59;lh=20 if w<800 else 25
         # Only cover as much of the image as required by text.

@@ -1,0 +1,318 @@
+{
+  "first_scoped": {
+    "full_run": true,
+    "paired": 131,
+    "results": [
+      {
+        "model": "public_everyday",
+        "images": 131,
+        "refs": 108,
+        "matches": 4,
+        "unmatched_proxy": 1,
+        "precision_proxy": 0.8,
+        "recall": 0.037037037037037035,
+        "negative_hits": 0,
+        "negative_scenes": 48,
+        "classes_matched": 1,
+        "classes_3_matches_2_scenes": 1,
+        "per_class": {
+          "Coin": {
+            "refs": 26
+          },
+          "Door handle": {
+            "refs": 7
+          },
+          "Perfume": {
+            "refs": 9
+          },
+          "Sewing machine": {
+            "refs": 12
+          },
+          "Soap dispenser": {
+            "refs": 11
+          },
+          "Swim cap": {
+            "refs": 9
+          },
+          "Pencil case": {
+            "refs": 4
+          },
+          "Adhesive tape": {
+            "refs": 16,
+            "matches": 4,
+            "unmatched": 1
+          },
+          "Frying pan": {
+            "refs": 10
+          },
+          "Measuring cup": {
+            "refs": 4
+          }
+        },
+        "class_scenes": {
+          "Adhesive tape": 4
+        },
+        "offscope_count": 0
+      },
+      {
+        "model": "two_model_supplement",
+        "images": 131,
+        "refs": 108,
+        "matches": 68,
+        "unmatched_proxy": 19,
+        "precision_proxy": 0.7816091954022989,
+        "recall": 0.6296296296296297,
+        "negative_hits": 0,
+        "negative_scenes": 48,
+        "classes_matched": 9,
+        "classes_3_matches_2_scenes": 6,
+        "per_class": {
+          "Coin": {
+            "refs": 26,
+            "unmatched": 3,
+            "matches": 25
+          },
+          "Door handle": {
+            "refs": 7,
+            "matches": 1
+          },
+          "Perfume": {
+            "refs": 9,
+            "matches": 5
+          },
+          "Sewing machine": {
+            "refs": 12,
+            "matches": 12,
+            "unmatched": 1
+          },
+          "Soap dispenser": {
+            "refs": 11,
+            "matches": 5,
+            "unmatched": 2
+          },
+          "Swim cap": {
+            "refs": 9,
+            "matches": 7,
+            "unmatched": 4
+          },
+          "Pencil case": {
+            "refs": 4,
+            "matches": 2
+          },
+          "Adhesive tape": {
+            "refs": 16,
+            "matches": 10,
+            "unmatched": 8
+          },
+          "Frying pan": {
+            "refs": 10,
+            "unmatched": 1
+          },
+          "Measuring cup": {
+            "refs": 4,
+            "matches": 1
+          }
+        },
+        "class_scenes": {
+          "Coin": 9,
+          "Door handle": 1,
+          "Perfume": 5,
+          "Sewing machine": 12,
+          "Swim cap": 6,
+          "Soap dispenser": 5,
+          "Pencil case": 2,
+          "Adhesive tape": 10,
+          "Measuring cup": 1
+        },
+        "offscope_count": 2
+      }
+    ],
+    "manual_review_counts": {
+      "clear_correct": 82,
+      "ambiguous": 4,
+      "poor_localization": 2,
+      "duplicate_reflection": 1
+    },
+    "manual_clear_fraction": 0.9213483146067416,
+    "manual_crossclass_definite": 0,
+    "manual_review_all_accepted": 89,
+    "release_gate_passed": false,
+    "reason": "Scoped precision proxy below predeclared 0.80; 14 of 19 scoped unmatched visually correct unlabeled objects. No tuning afterward."
+  },
+  "new_exhaustive": {
+    "full_run": true,
+    "paired": 148,
+    "results": [
+      {
+        "model": "public_everyday",
+        "images": 148,
+        "refs": 102,
+        "matches": 0,
+        "unmatched_proxy": 0,
+        "precision_proxy": 0.0,
+        "recall": 0.0,
+        "negative_hits": 0,
+        "negative_scenes": 65,
+        "classes_matched": 0,
+        "classes_3_matches_2_scenes": 0,
+        "per_class": {
+          "Coin": {
+            "refs": 13
+          },
+          "Perfume": {
+            "refs": 11
+          },
+          "Sewing machine": {
+            "refs": 12
+          },
+          "Frying pan": {
+            "refs": 14
+          },
+          "Swim cap": {
+            "refs": 11
+          },
+          "Door handle": {
+            "refs": 14
+          },
+          "Soap dispenser": {
+            "refs": 5
+          },
+          "Adhesive tape": {
+            "refs": 9
+          },
+          "Pencil case": {
+            "refs": 1
+          },
+          "Measuring cup": {
+            "refs": 12
+          }
+        },
+        "class_scenes": {},
+        "offscope_count": 0
+      },
+      {
+        "model": "two_model_supplement",
+        "images": 148,
+        "refs": 102,
+        "matches": 61,
+        "unmatched_proxy": 5,
+        "precision_proxy": 0.9242424242424242,
+        "recall": 0.5980392156862745,
+        "negative_hits": 0,
+        "negative_scenes": 65,
+        "classes_matched": 10,
+        "classes_3_matches_2_scenes": 7,
+        "per_class": {
+          "Coin": {
+            "refs": 13,
+            "matches": 12
+          },
+          "Perfume": {
+            "refs": 11,
+            "matches": 9
+          },
+          "Sewing machine": {
+            "refs": 12,
+            "matches": 12,
+            "unmatched": 1
+          },
+          "Frying pan": {
+            "refs": 14,
+            "matches": 2
+          },
+          "Swim cap": {
+            "refs": 11,
+            "matches": 10,
+            "unmatched": 1
+          },
+          "Door handle": {
+            "refs": 14,
+            "matches": 1,
+            "unmatched": 1
+          },
+          "Soap dispenser": {
+            "refs": 5,
+            "matches": 5,
+            "unmatched": 2
+          },
+          "Adhesive tape": {
+            "refs": 9,
+            "matches": 4
+          },
+          "Pencil case": {
+            "refs": 1,
+            "matches": 1
+          },
+          "Measuring cup": {
+            "refs": 12,
+            "matches": 5
+          }
+        },
+        "class_scenes": {
+          "Coin": 10,
+          "Perfume": 7,
+          "Sewing machine": 10,
+          "Frying pan": 2,
+          "Swim cap": 8,
+          "Door handle": 1,
+          "Soap dispenser": 5,
+          "Adhesive tape": 4,
+          "Pencil case": 1,
+          "Measuring cup": 5
+        },
+        "offscope_count": 0
+      }
+    ],
+    "manual_review_counts": {
+      "clear_crossclass_error": 2,
+      "duplicate_poor_localization": 1,
+      "clear_correct": 61,
+      "ambiguous": 1,
+      "poor_localization": 1
+    },
+    "manual_clear_fraction": 0.9242424242424242,
+    "manual_crossclass_definite": 2,
+    "manual_review_all_accepted": 66,
+    "gate_checks": {
+      "sample_size": true,
+      "recall": true,
+      "precision": true,
+      "class_coverage": true,
+      "negatives": true,
+      "manual_clear_fraction": true,
+      "manual_crossclass_error": true,
+      "all_predictions_reviewed": true
+    },
+    "quality_gate_passed": true,
+    "cloud_cpu_latency_seconds": {
+      "median": 10.347793269499562,
+      "p95": 14.12352302799809,
+      "exclude_initialization": true
+    },
+    "coarse_baseline_posthoc": {
+      "matches": 27,
+      "mapping": {
+        "pot/pan": "Frying pan",
+        "cup": "Measuring cup",
+        "liquid soap": "Soap dispenser",
+        "bottle": "Perfume",
+        "hat": "Swim cap"
+      },
+      "note": "Descriptive only, not exact-label promotion gate."
+    }
+  },
+  "integration": {
+    "code_tests_passed": 68,
+    "runtime_parity_photos": 3,
+    "replay_frames": 2,
+    "replay_default_csv_byte_identical": true,
+    "replay_extra_labels": {
+      "coin": 8
+    },
+    "replay_actual_expanded_inferences": 1,
+    "streamlit_original_tables_metrics_warnings_unchanged": true,
+    "streamlit_repeated_requests": 2,
+    "streamlit_actual_expanded_inferences": 1,
+    "physical_mac_tested": false
+  }
+}

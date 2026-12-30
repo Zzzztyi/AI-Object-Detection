@@ -1,0 +1,3284 @@
+[
+  {
+    "id": "77af7dad1a12e417",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "3d77dafc9c69a25ba971767c9c168bc65b4027c59ef0de9f9905459b10d2812e",
+    "scope": [
+      "Adhesive tape"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/rexroof/3243839545",
+    "author": "Rex Roof",
+    "author_profile": "https://www.flickr.com/people/rexroof/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/rexroof/3243839545",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/77af7dad1a12e417.jpg"
+  },
+  {
+    "id": "a1300bd90ba889d4",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "0cc6a8c3f82c43bf279f5bc9504ea0aac0747e83ed858a41b7e065fe075a3056",
+    "scope": [
+      "Adhesive tape"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/textfiles/3343713833",
+    "author": "Jason Scott",
+    "author_profile": "https://www.flickr.com/people/textfiles/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/textfiles/3343713833",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/a1300bd90ba889d4.jpg"
+  },
+  {
+    "id": "dd5e19db06370f2d",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "068c6451943975ca6bbabd92086332de340a3423fad6964222cb7a5846ce9e34",
+    "scope": [
+      "Adhesive tape"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/yto/21566628246",
+    "author": "Tatsuo Yamashita",
+    "author_profile": "https://www.flickr.com/people/yto/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/yto/21566628246",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/dd5e19db06370f2d.jpg"
+  },
+  {
+    "id": "fa1438b975af02f2",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "ebc285813fd84530c84035df785db9fb1c047ee536d993d7309e76e218e8ac7b",
+    "scope": [
+      "Adhesive tape"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/purpleslog/1176761413",
+    "author": "Purple Slog",
+    "author_profile": "https://www.flickr.com/people/purpleslog/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/purpleslog/1176761413",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/fa1438b975af02f2.jpg"
+  },
+  {
+    "id": "0c41a8fe6bf2f06c",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "99aa59dc6029feed366da5cd236f81d9a0d407ef8acd78dd9bee67acaf24e20f",
+    "scope": [
+      "Coin"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          196.34217984,
+          367.1880398,
+          444.03539968,
+          590.82521592
+        ]
+      },
+      {
+        "target": "Coin",
+        "box": [
+          492.36578304,
+          411.0088417,
+          675.11504896,
+          584.7809801
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/ken_mayer/4200762275",
+    "author": "Ken Mayer",
+    "author_profile": "https://www.flickr.com/people/ken_mayer/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/ken_mayer/4200762275",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/0c41a8fe6bf2f06c.jpg"
+  },
+  {
+    "id": "186c758a138a7dc5",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "b1544aefb37cf80f1f82689582b668d496c942ca2751907a91f39b47f319cba4",
+    "scope": [
+      "Coin"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          102.4,
+          20.800000512,
+          833.6,
+          758.4000000000001
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/sylvar/5382399579",
+    "author": "sylvar",
+    "author_profile": "https://www.flickr.com/people/sylvar/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/sylvar/5382399579",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/186c758a138a7dc5.jpg"
+  },
+  {
+    "id": "213fcdac2ed657ab",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "dab62c91fe581c93291d493bae15c2501cd35fd7ab8e2b26980f176cacfcb0ff",
+    "scope": [
+      "Coin"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          49.25049856,
+          28.729166995,
+          1003.4789376,
+          970.63540025
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/pirane/7695696368",
+    "author": "Scheihing Edgardo",
+    "author_profile": "https://www.flickr.com/people/pirane/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/pirane/7695696368",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/213fcdac2ed657ab.jpg"
+  },
+  {
+    "id": "5e815916d1d1c313",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "5c53b0aad4ba27c8fc90cce0568281412fbe8c49ae606ecbfe5f5f651b053770",
+    "scope": [
+      "Coin"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          132.90855424,
+          113.24503044000001,
+          808.02362368,
+          514.8874296
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/vasilisvg/7916040018",
+    "author": "Vasilis",
+    "author_profile": "https://www.flickr.com/people/vasilisvg/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/vasilisvg/7916040018",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/5e815916d1d1c313.jpg"
+  },
+  {
+    "id": "6e2c5f1314e39a0b",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "7dcdcdc8261518f6875bcd6c17bdc36846dea2b2a51097b8e4c90491f5e6db1e",
+    "scope": [
+      "Coin"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          5.5451264,
+          7.3935017984,
+          1009.2130304,
+          1005.5162368
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/striatic/1274094",
+    "author": "hobvias sudoneighm",
+    "author_profile": "https://www.flickr.com/people/striatic/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/striatic/1274094",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/6e2c5f1314e39a0b.jpg"
+  },
+  {
+    "id": "78885c7e71943b80",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "3e3402a9badce3b7543b24fe37aac60fe517b1846ece4dbad0a111a5a982e422",
+    "scope": [
+      "Coin"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          418.9090816,
+          366.7155247,
+          733.86663936,
+          680.5991255
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/jeepersmedia/17058574414",
+    "author": "Mike Mozart",
+    "author_profile": "https://www.flickr.com/people/jeepersmedia/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jeepersmedia/17058574414",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/78885c7e71943b80.jpg"
+  },
+  {
+    "id": "86d5ae6d5fbbf3b7",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "2635f11ea1a5839675d224b6702abc4366aae13be28c2223ad750bd3cdc88770",
+    "scope": [
+      "Coin"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          175.5956736,
+          205.16967424,
+          839.1624704,
+          850.2526976
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/ateabutnoe/14713291645/",
+    "author": "John Johnston",
+    "author_profile": "https://www.flickr.com/people/ateabutnoe/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/ateabutnoe/14713291645/",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/86d5ae6d5fbbf3b7.jpg"
+  },
+  {
+    "id": "a34b2153902f8061",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "0c546d12e5e7039a432d67f956a77381d47637adae10e3a197569850a73aa588",
+    "scope": [
+      "Coin"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          38.815883264,
+          314.2238208,
+          414.03610112,
+          683.89892096
+        ]
+      },
+      {
+        "target": "Coin",
+        "box": [
+          669.1119104,
+          369.67507968,
+          950.0649984,
+          646.93139456
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/brokentrinkets/8144535960",
+    "author": "Ben Becker",
+    "author_profile": "https://www.flickr.com/people/brokentrinkets/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/brokentrinkets/8144535960",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/a34b2153902f8061.jpg"
+  },
+  {
+    "id": "c236f63c7ab0ca76",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "6fef573a1871f38629e40fc5337fa11534fd4bd1dded0b74b011c85fe27f94d3",
+    "scope": [
+      "Coin"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          1.3862815488,
+          0.0,
+          768.0,
+          768.0
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/timmy2s/8326888155",
+    "author": "Tim Simpson",
+    "author_profile": "https://www.flickr.com/people/timmy2s/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/timmy2s/8326888155",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/c236f63c7ab0ca76.jpg"
+  },
+  {
+    "id": "e73fcaf9b6951644",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "a9659fa2a13251bdb29c25d2eb2ceb81c539dd1ad1b807bc347df66a719a0965",
+    "scope": [
+      "Coin"
+    ],
+    "refs": [
+      {
+        "target": "Coin",
+        "box": [
+          79.97768704,
+          426.1121604,
+          209.94142208,
+          557.6635494
+        ]
+      },
+      {
+        "target": "Coin",
+        "box": [
+          87.11855104,
+          61.48598148,
+          221.36680448,
+          193.03738884
+        ]
+      },
+      {
+        "target": "Coin",
+        "box": [
+          94.25941504,
+          255.9532716,
+          225.65132288,
+          390.36448152
+        ]
+      },
+      {
+        "target": "Coin",
+        "box": [
+          251.35844352,
+          264.532716,
+          381.32217856,
+          396.08409276000003
+        ]
+      },
+      {
+        "target": "Coin",
+        "box": [
+          259.92749056,
+          434.69158032,
+          391.3193984,
+          566.24299992
+        ]
+      },
+      {
+        "target": "Coin",
+        "box": [
+          269.92467968,
+          61.48598148,
+          401.31658752,
+          193.03738884
+        ]
+      },
+      {
+        "target": "Coin",
+        "box": [
+          424.16736256,
+          428.9719752,
+          552.70294528,
+          564.8130864
+        ]
+      },
+      {
+        "target": "Coin",
+        "box": [
+          441.3054464,
+          257.383179,
+          575.5537408,
+          393.22429020000004
+        ]
+      },
+      {
+        "target": "Coin",
+        "box": [
+          448.44628992,
+          71.49532716,
+          581.2663296,
+          200.18691360000003
+        ]
+      },
+      {
+        "target": "Coin",
+        "box": [
+          599.83263744,
+          271.68224076,
+          725.51184384,
+          397.51403688000005
+        ]
+      },
+      {
+        "target": "Coin",
+        "box": [
+          606.97351168,
+          443.2710492,
+          734.0808704,
+          573.3925308
+        ]
+      },
+      {
+        "target": "Coin",
+        "box": [
+          612.6862336,
+          65.77570367999999,
+          742.6499072,
+          198.75701844000002
+        ]
+      },
+      {
+        "target": "Coin",
+        "box": [
+          814.0585984,
+          267.39251244,
+          942.59411968,
+          394.6541976
+        ]
+      },
+      {
+        "target": "Coin",
+        "box": [
+          815.4867712,
+          70.06541976,
+          941.1659776,
+          194.467284
+        ]
+      },
+      {
+        "target": "Coin",
+        "box": [
+          815.4867712,
+          437.55138288,
+          944.0223232,
+          567.6729012
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/zric/5443356291",
+    "author": "Huei-Chiang Tsai",
+    "author_profile": "https://www.flickr.com/people/zric/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/zric/5443356291",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/e73fcaf9b6951644.jpg"
+  },
+  {
+    "id": "27f4613410b657f5",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "00a3f0daf77fa417d7c99e644739c1fe5cdf6fd828dced89b14cae3699931002",
+    "scope": [
+      "Coin"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/qubodup/16232755843",
+    "author": "Iwan Gabovitch",
+    "author_profile": "https://www.flickr.com/people/qubodup/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/qubodup/16232755843",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/27f4613410b657f5.jpg"
+  },
+  {
+    "id": "4ebfa52f6d06a18c",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "f670265b02271f121ef2cda246429749ae970d27cddd6bfdc6e53d24cf00a79b",
+    "scope": [
+      "Coin"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/mediacenterleifheitusa/6880646611",
+    "author": "Leifheit International USA",
+    "author_profile": "https://www.flickr.com/people/mediacenterleifheitusa/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/mediacenterleifheitusa/6880646611",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/4ebfa52f6d06a18c.jpg"
+  },
+  {
+    "id": "790eee59b6d73abe",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "ee907feda59fce54162d3253d63971fe0a65ed7ab1f66f3329057516b47f317c",
+    "scope": [
+      "Coin"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/jeanbaptistem/3483143228",
+    "author": "JeanbaptisteM",
+    "author_profile": "https://www.flickr.com/people/jeanbaptistem/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jeanbaptistem/3483143228",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/790eee59b6d73abe.jpg"
+  },
+  {
+    "id": "945f2198ca45373a",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "e5856ffd30fa48544991aca7a05d7d4f7ca4a00bad13896d3e55826705ecfd49",
+    "scope": [
+      "Coin"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/edans/42040287",
+    "author": "Enrique Dans",
+    "author_profile": "https://www.flickr.com/people/edans/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/edans/42040287",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/945f2198ca45373a.jpg"
+  },
+  {
+    "id": "bf7299a64067b5ed",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "cb870589b0a972a26ca69deeeb55dae07f490bc92ed846ee771c85826f6fe9a8",
+    "scope": [
+      "Coin"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/cali4beach/6360401443",
+    "author": "Cali4beach",
+    "author_profile": "https://www.flickr.com/people/cali4beach/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/cali4beach/6360401443",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/bf7299a64067b5ed.jpg"
+  },
+  {
+    "id": "fdebb21ab3e1af71",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "d05683fdcc3e766599acd71ef283824588dde61a08f49728afa081217445a66f",
+    "scope": [
+      "Coin"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/adrianfurby/88548622",
+    "author": "Adrian F",
+    "author_profile": "https://www.flickr.com/people/adrianfurby/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/adrianfurby/88548622",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/fdebb21ab3e1af71.jpg"
+  },
+  {
+    "id": "2fe23b37f393f13e",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "9901a97a227798660d2d814b7e84d1c23427fbc6152dbec31f1ae75088cbc40c",
+    "scope": [
+      "Door handle"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          297.6,
+          510.4,
+          340.79999999999995,
+          731.2
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/documentation/5073148589",
+    "author": "charles roderick",
+    "author_profile": "https://www.flickr.com/people/documentation/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/documentation/5073148589",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/2fe23b37f393f13e.jpg"
+  },
+  {
+    "id": "5db70b51d514586c",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "fdbd84cad22617c81f0882752b73700acb4edd188962daf1b1b14c9d3f3f4893",
+    "scope": [
+      "Door handle"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          170.05053952,
+          639.53789952,
+          251.37905664,
+          726.4115712
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/summonedbyfells/19022218626",
+    "author": "summonedbyfells",
+    "author_profile": "https://www.flickr.com/people/summonedbyfells/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/summonedbyfells/19022218626",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/5db70b51d514586c.jpg"
+  },
+  {
+    "id": "84984fb110316646",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "c96f447ab2efc6b63df2fa197736f3574edcf6d7fad74338a8ac8b404f721364",
+    "scope": [
+      "Door handle"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          52.92494265,
+          48.40177152,
+          123.99558325,
+          176.96898048
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/draxus/3757713613/",
+    "author": "Manuel Mart\u00edn",
+    "author_profile": "https://www.flickr.com/people/draxus/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/draxus/3757713613/",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/84984fb110316646.jpg"
+  },
+  {
+    "id": "b3f7b7437cf89d1a",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "07886340243902da16222314243e153c41986f850fdc95f8ca499218f6f72bf9",
+    "scope": [
+      "Door handle"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          414.72753664,
+          137.40798504,
+          820.4064768,
+          528.4922292
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/powerbooktrance/371470374",
+    "author": "Terry Johnston",
+    "author_profile": "https://www.flickr.com/people/powerbooktrance/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/powerbooktrance/371470374",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/b3f7b7437cf89d1a.jpg"
+  },
+  {
+    "id": "ebe6826459560dfe",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "d89a63dce4f4138861b1160231d395abff7fb8eb4867dc100025ed8a6835048e",
+    "scope": [
+      "Door handle"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          58.9735132,
+          49.914329088,
+          254.03973704999999,
+          155.79321344
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/ywuc2010/16575788958",
+    "author": "Yosuke Watanabe",
+    "author_profile": "https://www.flickr.com/people/ywuc2010/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/ywuc2010/16575788958",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/ebe6826459560dfe.jpg"
+  },
+  {
+    "id": "edd0d41bd3f9e46d",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "13a08a0d4205bba69d007e7db69f5497fc611d0501dead292ee48c34096b0e18",
+    "scope": [
+      "Door handle"
+    ],
+    "refs": [
+      {
+        "target": "Door handle",
+        "box": [
+          404.48751616,
+          296.1552138,
+          605.9794432,
+          479.5609599
+        ]
+      },
+      {
+        "target": "Door handle",
+        "box": [
+          624.0235008,
+          293.148555,
+          799.9529984,
+          449.4944736
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/hepp/6227895788",
+    "author": "erik forsberg",
+    "author_profile": "https://www.flickr.com/people/hepp/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/hepp/6227895788",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/edd0d41bd3f9e46d.jpg"
+  },
+  {
+    "id": "e73a08db2b7335ed",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "09490a2ce6fe4c6a49c4e8697c5ed0a4d4c750e103eff6dc192df80fdf4e87ab",
+    "scope": [
+      "Door handle"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/gesika22/17334953266",
+    "author": "Jessica Fiess-Hill",
+    "author_profile": "https://www.flickr.com/people/gesika22/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/gesika22/17334953266",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/e73a08db2b7335ed.jpg"
+  },
+  {
+    "id": "31b0f5a1250b0125",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "0774bd119a924091101858a68c808f790388be245e53407cc6c0f13e35fc0eef",
+    "scope": [
+      "Frying pan"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/momthebarbarian/77395646",
+    "author": "Mom the Barbarian",
+    "author_profile": "https://www.flickr.com/people/momthebarbarian/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/momthebarbarian/77395646",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/31b0f5a1250b0125.jpg"
+  },
+  {
+    "id": "c381b5899f323c65",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "18c0545f441507e48f136dcf8387bc354c84d976bfe87e27360450540b91348b",
+    "scope": [
+      "Frying pan"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/tolbxela/9109696689",
+    "author": "Tolbxela",
+    "author_profile": "https://www.flickr.com/people/tolbxela/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/tolbxela/9109696689",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/c381b5899f323c65.jpg"
+  },
+  {
+    "id": "c69b51b7e33b0bb8",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "03d8eb2755f3204d971f87176863b6849084d09e3644f22b1901cbd07c01c438",
+    "scope": [
+      "Frying pan"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/7927336@N08/2300841471",
+    "author": "Balamacab",
+    "author_profile": "https://www.flickr.com/people/7927336@N08/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/7927336@N08/2300841471",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/c69b51b7e33b0bb8.jpg"
+  },
+  {
+    "id": "ea551d008e9eb05d",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "696c2766732734fecd1009f1f701e62d181a6f415bd1b1856208c5e927ac5f32",
+    "scope": [
+      "Frying pan"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/map/15841558034",
+    "author": "map",
+    "author_profile": "https://www.flickr.com/people/map/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/map/15841558034",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/ea551d008e9eb05d.jpg"
+  },
+  {
+    "id": "239d60ab92280542",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "efa48e0606b444cccdf25e90302d7a589866f2fcb984c694ce0c6ba09b34433f",
+    "scope": [
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/29819592@N04/3410579980",
+    "author": "Ken",
+    "author_profile": "https://www.flickr.com/people/29819592@N04/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/29819592@N04/3410579980",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/239d60ab92280542.jpg"
+  },
+  {
+    "id": "7e956a04c4e6f886",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "f9c33ee9c50f2b5951af7f99f90cd4c7cfd85b0a9561ec68cfa3b457356440dd",
+    "scope": [
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/euacreditava/7844082872",
+    "author": "C\u00e1ssia Afini",
+    "author_profile": "https://www.flickr.com/people/euacreditava/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/euacreditava/7844082872",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/7e956a04c4e6f886.jpg"
+  },
+  {
+    "id": "972f7e0829f582b5",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "4e57ae127e9c648171d9fee5bbfdacf310c342de22d912d8b14630ecb5f633ac",
+    "scope": [
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/adventurespf/2949805548",
+    "author": "Adventures of Pam &amp; Frank",
+    "author_profile": "https://www.flickr.com/people/adventurespf/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/adventurespf/2949805548",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/972f7e0829f582b5.jpg"
+  },
+  {
+    "id": "b0ce5e06aea3537a",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "7127cb1515d889f816cf2312834e099ca47fe36031c02cc0af12c715ed865b85",
+    "scope": [
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/birsin/13940770423",
+    "author": "birsin",
+    "author_profile": "https://www.flickr.com/people/birsin/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/birsin/13940770423",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/b0ce5e06aea3537a.jpg"
+  },
+  {
+    "id": "b416a47f0601aa8f",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "55b4cb1f9743b78f7bc3cdeb1ac56345353f2b17946975d3b2882ac6019e5f58",
+    "scope": [
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/jorisdevrede/2580115450",
+    "author": "Joris de Vrede",
+    "author_profile": "https://www.flickr.com/people/jorisdevrede/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jorisdevrede/2580115450",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/b416a47f0601aa8f.jpg"
+  },
+  {
+    "id": "da9aeca3cd9c5ce6",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "49f7590c70b9791056cce2be20d6016dd3fd730091b6aed12c32a4050a01d14c",
+    "scope": [
+      "Measuring cup"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/giuseppecirasino/8187064736",
+    "author": "Giuseppe Cirasino",
+    "author_profile": "https://www.flickr.com/people/giuseppecirasino/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/giuseppecirasino/8187064736",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/da9aeca3cd9c5ce6.jpg"
+  },
+  {
+    "id": "289c78ef0351382a",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "c81f142eda79dda3969c5802f5d0c18a462d5ca4e9451ce81365bd5e2f0ceb02",
+    "scope": [
+      "Pencil case"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/yetiphotos/7181251364",
+    "author": "Jason Tessier",
+    "author_profile": "https://www.flickr.com/people/yetiphotos/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/yetiphotos/7181251364",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/289c78ef0351382a.jpg"
+  },
+  {
+    "id": "96b9acebb1844cae",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "e5a6c7ec05d98998ce4326cce742410a0e856903e8d5a5c3dbd341be77f44d1a",
+    "scope": [
+      "Pencil case"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/jenmouse/6426448973",
+    "author": "jenny_belly",
+    "author_profile": "https://www.flickr.com/people/jenmouse/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jenmouse/6426448973",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/96b9acebb1844cae.jpg"
+  },
+  {
+    "id": "992dbd4d2d826a4d",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "f2c0a73eb783d5bcfd56cbf12c74e824ddee4d7318b899289ad1f08fe2b1032f",
+    "scope": [
+      "Pencil case"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/akasped/8446038851",
+    "author": "edward stojakovic",
+    "author_profile": "https://www.flickr.com/people/akasped/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/akasped/8446038851",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/992dbd4d2d826a4d.jpg"
+  },
+  {
+    "id": "a3cb868faa9d3433",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "17b55b349993f40c379bb5ca5b662bb5d72f4044a0d08a6c61abde789af6f59d",
+    "scope": [
+      "Pencil case"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/fairtradedesigns/8499150198",
+    "author": "Stephanie  King",
+    "author_profile": "https://www.flickr.com/people/fairtradedesigns/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/fairtradedesigns/8499150198",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/a3cb868faa9d3433.jpg"
+  },
+  {
+    "id": "05301478fba1240e",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "131a9c5f095610b4e532a26435fe83eceda5a47cae801d3466e9fc6c7b8caaff",
+    "scope": [
+      "Perfume"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          33.270759424,
+          92.41876992,
+          604.4187648,
+          820.6787072
+        ]
+      },
+      {
+        "target": "Perfume",
+        "box": [
+          530.4837632,
+          219.9566848,
+          1024.0,
+          998.12274176
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/spilt-milk/8011071858",
+    "author": "yoppy",
+    "author_profile": "https://www.flickr.com/people/spilt-milk/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/spilt-milk/8011071858",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/05301478fba1240e.jpg"
+  },
+  {
+    "id": "21c2a835e19e2a3a",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "979d4e3e820b601064cc85930c2c4e24503c634e5fb083beb1db95cc9f1e32c2",
+    "scope": [
+      "Perfume"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          202.752,
+          34.816,
+          796.672,
+          989.184
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/bbaunach/495086150",
+    "author": "Brandon Baunach",
+    "author_profile": "https://www.flickr.com/people/bbaunach/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/bbaunach/495086150",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/21c2a835e19e2a3a.jpg"
+  },
+  {
+    "id": "32ae143c7a93bb50",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "c57d143134119dbb796ac59ab5116688fdf8d2a2734e73d483326e7be6371643",
+    "scope": [
+      "Perfume"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          367.82671872,
+          316.07220224,
+          659.8700544,
+          792.9530368
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/mein-halle/5912868508",
+    "author": "Hallenser",
+    "author_profile": "https://www.flickr.com/people/mein-halle/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/mein-halle/5912868508",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/32ae143c7a93bb50.jpg"
+  },
+  {
+    "id": "94d07b55d812a109",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "80771701cfbbc0c214c1a28b30d7809a098c3e196fe73ca5bf8b1b131778f389",
+    "scope": [
+      "Perfume"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          75.6070668,
+          166.38108672,
+          322.0860821,
+          983.1610368
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/31094950@N02/2945039423",
+    "author": "e9ine",
+    "author_profile": "https://www.flickr.com/people/31094950@N02/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/31094950@N02/2945039423",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/94d07b55d812a109.jpg"
+  },
+  {
+    "id": "a87da10a38581415",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "ab03549570ffe149232ce70a1d5e2526910e168864ca6d5021e0b2906c8e0781",
+    "scope": [
+      "Perfume"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          34.11003284,
+          51.2,
+          489.4789702,
+          994.9867008
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/92753474@N03/8431615114",
+    "author": "ozalee.fr",
+    "author_profile": "https://www.flickr.com/people/92753474@N03/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/92753474@N03/8431615114",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/a87da10a38581415.jpg"
+  },
+  {
+    "id": "dd81bed01c7206fb",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "07342daa2e424e0ddf048e322ce717d96225d93730bafb5ff9d75eea8f9e499c",
+    "scope": [
+      "Perfume"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          35.300000000000004,
+          549.61321984,
+          319.23478752,
+          1024.0
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/johnvk/6501941429",
+    "author": "Jhon",
+    "author_profile": "https://www.flickr.com/people/johnvk/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/johnvk/6501941429",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/dd81bed01c7206fb.jpg"
+  },
+  {
+    "id": "e501936a5ba491a9",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "aa1686821837e0c8bfa85f91a642dd6d93359bbdaf2e9a906eaf8198b4b4954a",
+    "scope": [
+      "Perfume"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          60.9720668,
+          223.43991296,
+          369.418998,
+          868.667392
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/exclusive-distribution/9451416700",
+    "author": "Exclusive Distribution",
+    "author_profile": "https://www.flickr.com/people/exclusive-distribution/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/exclusive-distribution/9451416700",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/e501936a5ba491a9.jpg"
+  },
+  {
+    "id": "e533616190f56f43",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "374093fe577377e93af851716e03abf9d27deb4da94b65bcc132395b2567c1fc",
+    "scope": [
+      "Perfume"
+    ],
+    "refs": [
+      {
+        "target": "Perfume",
+        "box": [
+          12.288,
+          36.864,
+          989.184,
+          1005.568
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/23062599@N05/2508639493",
+    "author": "Gonna Fly Now",
+    "author_profile": "https://www.flickr.com/people/23062599@N05/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/23062599@N05/2508639493",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/e533616190f56f43.jpg"
+  },
+  {
+    "id": "193b1c641b7d904a",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "f941562a3aa9aa8ed61e0d2d9cc2f3d2577f1b1b60e30eee3b2206e1c2046574",
+    "scope": [
+      "Perfume"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/danhogbenspics/8318883471",
+    "author": "Disco-Dan",
+    "author_profile": "https://www.flickr.com/people/danhogbenspics/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/danhogbenspics/8318883471",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/193b1c641b7d904a.jpg"
+  },
+  {
+    "id": "2500be2324c7ea57",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "ad6696677a1e404154ae610e0322750f2c24d09759e9fd4d964f0ce590019aea",
+    "scope": [
+      "Perfume"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/pratpr/10290745543",
+    "author": "Prat PR",
+    "author_profile": "https://www.flickr.com/people/pratpr/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/pratpr/10290745543",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/2500be2324c7ea57.jpg"
+  },
+  {
+    "id": "758de2f0c9fda72a",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "f57d8450db8f98d9f55817b6870481aa4b6ae8e33d62a49994df225c70478b19",
+    "scope": [
+      "Perfume"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/seannaber/3953232214",
+    "author": "Sean Naber",
+    "author_profile": "https://www.flickr.com/people/seannaber/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/seannaber/3953232214",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/758de2f0c9fda72a.jpg"
+  },
+  {
+    "id": "c979b9467c298b5b",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "8214365667154618b6e1d4cc76d67065e6e091967c10c2e06cb8337202ed404e",
+    "scope": [
+      "Perfume"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/97930879@N02/9447131721",
+    "author": "tommy japan",
+    "author_profile": "https://www.flickr.com/people/97930879@N02/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/97930879@N02/9447131721",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/c979b9467c298b5b.jpg"
+  },
+  {
+    "id": "fcc399bd2419c518",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "777d4d4bfab4a416e1330a38b33d13ee900cb5d4c7fc28eb47211ab8d4e1a429",
+    "scope": [
+      "Perfume"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/11304375@N07/2740005025/",
+    "author": "Image Editor",
+    "author_profile": "https://www.flickr.com/people/11304375@N07/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/11304375@N07/2740005025/",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/fcc399bd2419c518.jpg"
+  },
+  {
+    "id": "01586b20eb69c4ba",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "8f9eba2f505c0d2bff011c63787f877848e5606eb4f725b3302f1503c4bcecee",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          169.6,
+          78.39999743999999,
+          787.2,
+          553.60002048
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/cliffbeckwith/894394457",
+    "author": "Cliff Beckwith",
+    "author_profile": "https://www.flickr.com/people/cliffbeckwith/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/cliffbeckwith/894394457",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/01586b20eb69c4ba.jpg"
+  },
+  {
+    "id": "3e26808c215a294a",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "63fb2358713961c9a2aa746ad0486a97619b00039662a83e5cdf5fdaf4c977f5",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          104.0,
+          8.000000256,
+          740.8,
+          459.19999487999996
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/knitgirl63/3685284465",
+    "author": "cakersandco",
+    "author_profile": "https://www.flickr.com/people/knitgirl63/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/knitgirl63/3685284465",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/3e26808c215a294a.jpg"
+  },
+  {
+    "id": "4a27cf8f21f0230f",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "4a37afe84de7147afd27415ef4b6852e16932e21dca2f8e96a5acdb913ab4bc5",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          20.332130304,
+          158.9602816,
+          1012.90973184,
+          913.097472
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/blacren/6318131853",
+    "author": "Blacren",
+    "author_profile": "https://www.flickr.com/people/blacren/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/blacren/6318131853",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/4a27cf8f21f0230f.jpg"
+  },
+  {
+    "id": "63f4033a72ca1220",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "ce4e4d94b06c6b6b4c187b314b406f46af1eb49ce21ca2bbaf4111546fef6447",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          80.0,
+          33.599999999999994,
+          900.8,
+          721.60002048
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/shiky_s/5065059039",
+    "author": "KnittedShiky",
+    "author_profile": "https://www.flickr.com/people/shiky_s/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/shiky_s/5065059039",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/63f4033a72ca1220.jpg"
+  },
+  {
+    "id": "668d87b0b225112b",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "99d28a7baf04402a58b485b44544e8efd66748a7dc6988dce85b3fb0e8a2e32f",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          125.88905472,
+          1.534782578,
+          1024.0,
+          706.0
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/lacatholique/6281723598",
+    "author": "Leslie Seaton",
+    "author_profile": "https://www.flickr.com/people/lacatholique/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/lacatholique/6281723598",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/668d87b0b225112b.jpg"
+  },
+  {
+    "id": "acba74873759fb56",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "c4edac603135b1c454f81f8d33d354aaeac6be39ba3a7ef524bfc181fc9a9123",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          225.6,
+          177.60000000000002,
+          851.2,
+          656.0000256
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/osseous/17488857980",
+    "author": "osseous",
+    "author_profile": "https://www.flickr.com/people/osseous/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/osseous/17488857980",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/acba74873759fb56.jpg"
+  },
+  {
+    "id": "b69a91af79e9445a",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "99993fc1f84ea42d5f0544404a2326ac97a8e2dfd450a5c247dc1935fcd3d92f",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          12.337348608,
+          52.471858909999995,
+          1002.4096768,
+          689.85064398
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/57412095@N05/9037618269",
+    "author": "A Yee",
+    "author_profile": "https://www.flickr.com/people/57412095@N05/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/57412095@N05/9037618269",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/b69a91af79e9445a.jpg"
+  },
+  {
+    "id": "c215884ac5cfa5d2",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "1c392569a9d80a466934e54d274b3b2ce08cde4147c3b74194bb462051e1eeac",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          33.270759424,
+          53.60288768,
+          963.0035968,
+          787.4079744
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/angryjuliemonday/6409288333",
+    "author": "AngryJulieMonday",
+    "author_profile": "https://www.flickr.com/people/angryjuliemonday/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/angryjuliemonday/6409288333",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/c215884ac5cfa5d2.jpg"
+  },
+  {
+    "id": "c48aabba8ed101e3",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "763a4b989545521fee09b7a2949264f66e22452b3b04e254ef4501dfb0b0096c",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          163.90014976,
+          0.0,
+          963.85314816,
+          677.0
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/baylors/5356662711",
+    "author": "Mark Baylor",
+    "author_profile": "https://www.flickr.com/people/baylors/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/baylors/5356662711",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/c48aabba8ed101e3.jpg"
+  },
+  {
+    "id": "e152232db1200bac",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "d772fcf01ee06a444dc43ad08e3ad710515daa97984d237670ddd66b27286770",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          0.0,
+          87.83222952,
+          426.54061568,
+          537.59381956
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/aslakr/14619781",
+    "author": "Aslak Raanes",
+    "author_profile": "https://www.flickr.com/people/aslakr/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/aslakr/14619781",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/e152232db1200bac.jpg"
+  },
+  {
+    "id": "eed07754ec9b4e06",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "6be0d2db04310e4c0bacb3f4e5b4479745d8cc6fbb665859551d05ff49ae7ace",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          33.6,
+          27.199999488,
+          947.2,
+          768.0
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/kllech/5434049818",
+    "author": "kelly",
+    "author_profile": "https://www.flickr.com/people/kllech/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/kllech/5434049818",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/eed07754ec9b4e06.jpg"
+  },
+  {
+    "id": "efdb679308bfe8a2",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "68659a8e18edec1d42e3054a431b15f6a9f8dead8c7bf2a370031a8b04089224",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [
+      {
+        "target": "Sewing machine",
+        "box": [
+          0.0,
+          33.253011875,
+          813.3802496,
+          569.45783375
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/viajor/15399306527",
+    "author": "Jorge Brazil",
+    "author_profile": "https://www.flickr.com/people/viajor/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/viajor/15399306527",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/efdb679308bfe8a2.jpg"
+  },
+  {
+    "id": "0a5491015b4ba5c4",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "cc8b09956fbef8635ff6557bba0b8f3762be32c6d5929f34a466da4a021e7413",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/31348560@N05/2952230589",
+    "author": "astonbreak",
+    "author_profile": "https://www.flickr.com/people/31348560@N05/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/31348560@N05/2952230589",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/0a5491015b4ba5c4.jpg"
+  },
+  {
+    "id": "1d3702a4e1d99fc1",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "c37a9dbc705c2d3f8460b08f3334df4936ca421dc601bca720fc34274449aeef",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/superkas83/3453839281",
+    "author": "Kiko Alario Salom",
+    "author_profile": "https://www.flickr.com/people/superkas83/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/superkas83/3453839281",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/1d3702a4e1d99fc1.jpg"
+  },
+  {
+    "id": "3b58510112844464",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "2b60bdc1e43862ec0d9a3ad008eff88b43b7b766ef97b7e62dfc4fbbf1f1d516",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/spilt-milk/6526512463",
+    "author": "yoppy",
+    "author_profile": "https://www.flickr.com/people/spilt-milk/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/spilt-milk/6526512463",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/3b58510112844464.jpg"
+  },
+  {
+    "id": "57c36e26c8309c74",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "74a58a808bff08e69f129c484582ca4a0d4d2ca7e7d8af09c50ed6a0146e492a",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/feelingmyage/6808923867",
+    "author": "Feeling My Age",
+    "author_profile": "https://www.flickr.com/people/feelingmyage/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/feelingmyage/6808923867",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/57c36e26c8309c74.jpg"
+  },
+  {
+    "id": "9185f5179784f98e",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "afb9e28f0b1af83804f09e3a5747a5c7f5c3a8ea27304d92a20047a9ced39114",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/39718079@N00/190029239",
+    "author": "David Blaine",
+    "author_profile": "https://www.flickr.com/people/39718079@N00/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/39718079@N00/190029239",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/9185f5179784f98e.jpg"
+  },
+  {
+    "id": "91f8268c7025b37c",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "00f006b96e353ad40f6130b0dd881e88ebbbc84103e9231a4a208d524211b0fd",
+    "scope": [
+      "Sewing machine"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/jenniferpoole/5379051320",
+    "author": "Jenny Poole",
+    "author_profile": "https://www.flickr.com/people/jenniferpoole/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jenniferpoole/5379051320",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/91f8268c7025b37c.jpg"
+  },
+  {
+    "id": "01495549e1f4fd2e",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "11d54e6aaf93d81cda9903992ace4ddfe8a69a4a9ba036857aec03cf0a645480",
+    "scope": [
+      "Soap dispenser"
+    ],
+    "refs": [
+      {
+        "target": "Soap dispenser",
+        "box": [
+          206.39999999999998,
+          28.8,
+          526.39997952,
+          952.0
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/grannieskitchen/5139689159",
+    "author": "Grannies Kitchen",
+    "author_profile": "https://www.flickr.com/people/grannieskitchen/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/grannieskitchen/5139689159",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/01495549e1f4fd2e.jpg"
+  },
+  {
+    "id": "3cf987ac62a42adf",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "bbe68e841ec0e253ad01749ddc33bef2e733d1b33127fa72798ab3c2adb856c1",
+    "scope": [
+      "Soap dispenser"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/zipckr/4565831622",
+    "author": "Pietro Zanarini",
+    "author_profile": "https://www.flickr.com/people/zipckr/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/zipckr/4565831622",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/3cf987ac62a42adf.jpg"
+  },
+  {
+    "id": "7a4766280be1622e",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "6756b823aa35c4f440624fd1eb623cc314b87c577420cee04a5597d66a23740b",
+    "scope": [
+      "Soap dispenser"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/derekgavey/5256125261",
+    "author": "Derek Gavey",
+    "author_profile": "https://www.flickr.com/people/derekgavey/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/derekgavey/5256125261",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/7a4766280be1622e.jpg"
+  },
+  {
+    "id": "7e916b79a9f1f130",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "5dfca55e5bfca4038b60bb8a56216cddcc4f508ce0262fee8d6586bd6bbc9e6d",
+    "scope": [
+      "Soap dispenser"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/110216824@N04/11134105605",
+    "author": "ozonebuy",
+    "author_profile": "https://www.flickr.com/people/110216824@N04/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/110216824@N04/11134105605",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/7e916b79a9f1f130.jpg"
+  },
+  {
+    "id": "9c02a6e2c2a4f4f7",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "f6b98804fa26d771fece3eca8c869b54ac646782bc32a1bd8557b1295385cd18",
+    "scope": [
+      "Soap dispenser"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/estilopropio/5000557453",
+    "author": "S\u00edndrome feliz",
+    "author_profile": "https://www.flickr.com/people/estilopropio/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/estilopropio/5000557453",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/9c02a6e2c2a4f4f7.jpg"
+  },
+  {
+    "id": "a0b2add739394b46",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "cb4ad73a57ecc3fbac89b34461253528cb9d1fa4c547ef72ca3beaba92cd2019",
+    "scope": [
+      "Soap dispenser"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/ashleymackinnon/8348141751",
+    "author": "Ashley MacKinnon MacKinnon",
+    "author_profile": "https://www.flickr.com/people/ashleymackinnon/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/ashleymackinnon/8348141751",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/a0b2add739394b46.jpg"
+  },
+  {
+    "id": "f1c3ddf771de18ea",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "05aafe0750d55c4ea75cfb221d8c63ba18dbb591e68467fb41fe3c5b78259c9f",
+    "scope": [
+      "Soap dispenser"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/hotel365/6880460926",
+    "author": "Sealy Leung",
+    "author_profile": "https://www.flickr.com/people/hotel365/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/hotel365/6880460926",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/f1c3ddf771de18ea.jpg"
+  },
+  {
+    "id": "01386fe56054ef61",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "f092e03c9af7f26dfaaa6aad000302dcf251809d1d10698ce6fbd0b76c97bd9f",
+    "scope": [
+      "Swim cap"
+    ],
+    "refs": [
+      {
+        "target": "Swim cap",
+        "box": [
+          188.512512,
+          84.49557501,
+          380.041216,
+          288.19027116
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/atsumida/1330083954",
+    "author": "andresumida",
+    "author_profile": "https://www.flickr.com/people/atsumida/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/atsumida/1330083954",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/01386fe56054ef61.jpg"
+  },
+  {
+    "id": "0eb5966d523ad12d",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "5e5f174f1a9886cb31e075883ad510b3ed384647d592254ea5f00df6df424da0",
+    "scope": [
+      "Swim cap"
+    ],
+    "refs": [
+      {
+        "target": "Swim cap",
+        "box": [
+          503.1836531,
+          0.0,
+          683.0,
+          108.74336256
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/stinkiepinkie_infinity/9423137099",
+    "author": "Hypnotica Studios Infinite",
+    "author_profile": "https://www.flickr.com/people/stinkiepinkie_infinity/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/stinkiepinkie_infinity/9423137099",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/0eb5966d523ad12d.jpg"
+  },
+  {
+    "id": "3b08c6349cae9d39",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "f5f2218b24c437b10914395f547e261e8f5c1ba5fd4fd24c076886f21cc30bca",
+    "scope": [
+      "Swim cap"
+    ],
+    "refs": [
+      {
+        "target": "Swim cap",
+        "box": [
+          282.4306688,
+          120.88495545,
+          495.38643968,
+          324.87832076
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/troy_williams/18081958055",
+    "author": "troy_williams",
+    "author_profile": "https://www.flickr.com/people/troy_williams/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/troy_williams/18081958055",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/3b08c6349cae9d39.jpg"
+  },
+  {
+    "id": "5849def869d70a7f",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "03db6ed49a0a462e2062a8dc107e2d44b5c14ecf4a707c918212031d87ffbf71",
+    "scope": [
+      "Swim cap"
+    ],
+    "refs": [
+      {
+        "target": "Swim cap",
+        "box": [
+          670.1176832,
+          288.63858713999997,
+          850.8235776,
+          466.03102920000003
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/prefvotuporanga/16006869593",
+    "author": "ASCOM Prefeitura de Votuporanga",
+    "author_profile": "https://www.flickr.com/people/prefvotuporanga/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/prefvotuporanga/16006869593",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/5849def869d70a7f.jpg"
+  },
+  {
+    "id": "70b5c729686aa098",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "bd34b6e802acc3d12060b2fd570dc6ef58e3c627307c6fb8a8274ea864b409d6",
+    "scope": [
+      "Swim cap"
+    ],
+    "refs": [
+      {
+        "target": "Swim cap",
+        "box": [
+          302.21664256,
+          261.95219155,
+          401.88382208,
+          388.91060050000004
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/governomunicipaldeitanhaem/6388672331",
+    "author": "Prefeitura Municipal Itanha\u00e9m",
+    "author_profile": "https://www.flickr.com/people/governomunicipaldeitanhaem/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/governomunicipaldeitanhaem/6388672331",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/70b5c729686aa098.jpg"
+  },
+  {
+    "id": "7d2d19ddfa5cadec",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "29e4b73b9b200aae6ef8cbbe4c121d50f478d7cd0e5bbb0002e9aed2930c349b",
+    "scope": [
+      "Swim cap"
+    ],
+    "refs": [
+      {
+        "target": "Swim cap",
+        "box": [
+          185.1534594,
+          31.071239168,
+          341.92574598,
+          175.62005504
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/usaghumphreys/9342054504",
+    "author": "USAG- Humphreys",
+    "author_profile": "https://www.flickr.com/people/usaghumphreys/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/usaghumphreys/9342054504",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/7d2d19ddfa5cadec.jpg"
+  },
+  {
+    "id": "8da44c7b01f0e936",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "1a1f15d6ef4ce04697b8db3b6243462af4277169c7eb01144705340da7730c6b",
+    "scope": [
+      "Swim cap"
+    ],
+    "refs": [
+      {
+        "target": "Swim cap",
+        "box": [
+          449.24792832,
+          192.8571425,
+          566.1949952,
+          281.428563
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/eredivisietriathlon/9654600702",
+    "author": "Eredivisie Triathlon",
+    "author_profile": "https://www.flickr.com/people/eredivisietriathlon/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/eredivisietriathlon/9654600702",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/8da44c7b01f0e936.jpg"
+  },
+  {
+    "id": "b73b8197942722ee",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "67f57399299656e65bb98aeb3fa0a880cd9b6808175d95f0333434fe75680930",
+    "scope": [
+      "Swim cap"
+    ],
+    "refs": [
+      {
+        "target": "Swim cap",
+        "box": [
+          111.81858122999999,
+          175.1976448,
+          200.97123374,
+          259.77581568
+        ]
+      },
+      {
+        "target": "Swim cap",
+        "box": [
+          376.25442768,
+          105.72271616,
+          459.36281705,
+          170.66667008
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/leith/9823658553",
+    "author": "Ian Robertson",
+    "author_profile": "https://www.flickr.com/people/leith/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/leith/9823658553",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/b73b8197942722ee.jpg"
+  },
+  {
+    "id": "5ef4f69ff8de48a8",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "832a1a6f606b5d5765a3feebeaed60e6e1f7204e6517768aad539a9aea652426",
+    "scope": [
+      "Swim cap"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/jakesmome/1611231262",
+    "author": "vicki watkins",
+    "author_profile": "https://www.flickr.com/people/jakesmome/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jakesmome/1611231262",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/5ef4f69ff8de48a8.jpg"
+  },
+  {
+    "id": "735572908446bf90",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "943e4de9e6e5687284759e6cf09ebea7c0ed891a301d9138cca0889ca49fd7e9",
+    "scope": [
+      "Swim cap"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/ichihara-hanpu/8134728632/",
+    "author": "musume miyuki",
+    "author_profile": "https://www.flickr.com/people/ichihara-hanpu/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/ichihara-hanpu/8134728632/",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/735572908446bf90.jpg"
+  },
+  {
+    "id": "cbe5cc7c7d466f47",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "19251c0c5ca7d788cfdfd5bb44169d214c4541203b9e415682851ab105e7c18b",
+    "scope": [
+      "Swim cap"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/glenbledsoe/7036843457",
+    "author": "PhotoAtelier",
+    "author_profile": "https://www.flickr.com/people/glenbledsoe/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/glenbledsoe/7036843457",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/cbe5cc7c7d466f47.jpg"
+  },
+  {
+    "id": "f251155c82dcceb4",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "c13c85d217da92dc4bf08a6fe3eb55a06494b6b0f573747188a04803ee70a214",
+    "scope": [
+      "Swim cap"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/shurav/4760228802",
+    "author": "Shura",
+    "author_profile": "https://www.flickr.com/people/shurav/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/shurav/4760228802",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/f251155c82dcceb4.jpg"
+  },
+  {
+    "id": "f4729c27f6bc9eac",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "272bfa09b49f28e790796553d249f90e8ab2d98203aa2bec9120a88b24bfa61e",
+    "scope": [
+      "Swim cap"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/paddling/10270988546",
+    "author": "Ollie Harding",
+    "author_profile": "https://www.flickr.com/people/paddling/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/paddling/10270988546",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/f4729c27f6bc9eac.jpg"
+  },
+  {
+    "id": "fb636f34511d4488",
+    "cohort": "official Open Images TEST",
+    "source_sha256": "ec11615f74c92001e966a6a5c2d62af46cbefc84ddb4bcd8cec504f48bb8f64e",
+    "scope": [
+      "Swim cap"
+    ],
+    "refs": [],
+    "negative": true,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/acglab/5216158925/",
+    "author": "J",
+    "author_profile": "https://www.flickr.com/people/acglab/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/acglab/5216158925/",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/test/fb636f34511d4488.jpg"
+  },
+  {
+    "id": "1392c3eeb9a0c2f4",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "4a7b385f2c3aa7e0ece4971a6db61431a8c604f0842c41297aaf80c7eb9bba40",
+    "scope": [
+      "Soap dispenser"
+    ],
+    "refs": [
+      {
+        "target": "Soap dispenser",
+        "box": [
+          213.92948199999998,
+          275.84,
+          433.62400299999996,
+          1003.52
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/wastes/13286477223",
+    "author": "Charlotta Wasteson",
+    "author_profile": "https://www.flickr.com/people/wastes/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/wastes/13286477223",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/1392c3eeb9a0c2f4.jpg"
+  },
+  {
+    "id": "dd7e0436a3c841af",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "9bdc3be769d8ae6cbfd44c4e02efd1fcc77e8eedc69649f42371d34ffd75574c",
+    "scope": [
+      "Soap dispenser"
+    ],
+    "refs": [
+      {
+        "target": "Soap dispenser",
+        "box": [
+          204.800256,
+          2.132992,
+          520.533504,
+          644.267008
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/morikenstyle/3910228620",
+    "author": "kenji mori",
+    "author_profile": "https://www.flickr.com/people/morikenstyle/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/morikenstyle/3910228620",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/dd7e0436a3c841af.jpg"
+  },
+  {
+    "id": "22b5c6828f0691d5",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "ca1f8e538537e3a4a67cd3c4dd61633d0f729e557eb2ce9449f7180ac141363c",
+    "scope": [
+      "Soap dispenser"
+    ],
+    "refs": [
+      {
+        "target": "Soap dispenser",
+        "box": [
+          97.28,
+          14.735384999999999,
+          505.6,
+          925.1389350000001
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/jeepersmedia/15173136549",
+    "author": "Mike Mozart",
+    "author_profile": "https://www.flickr.com/people/jeepersmedia/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jeepersmedia/15173136549",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/22b5c6828f0691d5.jpg"
+  },
+  {
+    "id": "8756ed6b7023e749",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "6e7ffc8106f25f77d8abcb98beff6a208042fdf45954048921642e0965fc899e",
+    "scope": [
+      "Soap dispenser"
+    ],
+    "refs": [
+      {
+        "target": "Soap dispenser",
+        "box": [
+          151.272448,
+          104.68564400000001,
+          398.222336,
+          599.68222
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/54031665@N00/4429528424",
+    "author": "Gislane Lima",
+    "author_profile": "https://www.flickr.com/people/54031665@N00/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/54031665@N00/4429528424",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/8756ed6b7023e749.jpg"
+  },
+  {
+    "id": "5dfa7ce459053c44",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "7fa5f99834157feee6f6dc9f415f3adb9c4eb4d03441e0dc60716a38a2d73014",
+    "scope": [
+      "Soap dispenser"
+    ],
+    "refs": [
+      {
+        "target": "Soap dispenser",
+        "box": [
+          110.59032400000001,
+          25.90208,
+          458.777449,
+          992.917504
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/70251312@N00/7297851682",
+    "author": "Wystan",
+    "author_profile": "https://www.flickr.com/people/70251312@N00/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/70251312@N00/7297851682",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/5dfa7ce459053c44.jpg"
+  },
+  {
+    "id": "2013d6feca48fa0d",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "019b5c6662a0eb3c176c3a2e9f063463cf2598383079f2c8f2c951af8690a68f",
+    "scope": [
+      "Soap dispenser"
+    ],
+    "refs": [
+      {
+        "target": "Soap dispenser",
+        "box": [
+          77.735658,
+          39.801856,
+          325.405682,
+          969.723904
+        ]
+      },
+      {
+        "target": "Soap dispenser",
+        "box": [
+          285.633348,
+          23.519232,
+          544.150208,
+          991.434752
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/39908901@N06/6881947596",
+    "author": "m01229",
+    "author_profile": "https://www.flickr.com/people/39908901@N06/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/39908901@N06/6881947596",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/2013d6feca48fa0d.jpg"
+  },
+  {
+    "id": "6e802da58942b93f",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "d30468838ac6c91f365ab13ef1507af61a1114ebf75ba8462ecf85e78aedcc00",
+    "scope": [
+      "Soap dispenser"
+    ],
+    "refs": [
+      {
+        "target": "Soap dispenser",
+        "box": [
+          340.48,
+          62.720256000000006,
+          650.24,
+          701.439744
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/apotekhjartat/15534233042",
+    "author": "Apotek Hjartat",
+    "author_profile": "https://www.flickr.com/people/apotekhjartat/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/apotekhjartat/15534233042",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/6e802da58942b93f.jpg"
+  },
+  {
+    "id": "1e6a61b6fcad32df",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "ce11f42602b9826b27d13d28c78b0e43d99f521c10bca51ea9731eb61026689c",
+    "scope": [
+      "Soap dispenser"
+    ],
+    "refs": [
+      {
+        "target": "Soap dispenser",
+        "box": [
+          173.487173,
+          103.68,
+          528.784001,
+          709.12
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/craftscotland/15408685651",
+    "author": "Craft Scotland",
+    "author_profile": "https://www.flickr.com/people/craftscotland/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/craftscotland/15408685651",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/1e6a61b6fcad32df.jpg"
+  },
+  {
+    "id": "cbe0386846c45dff",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "6eee63c0f4372c0baf68a270000b732a43064656b28bd21ecacc84abf0cc4dab",
+    "scope": [
+      "Soap dispenser"
+    ],
+    "refs": [
+      {
+        "target": "Soap dispenser",
+        "box": [
+          713.007104,
+          163.081216,
+          1005.036544,
+          999.348224
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/cristinacards/21035297385",
+    "author": "Cristina&#x27;s Cards - Brazil",
+    "author_profile": "https://www.flickr.com/people/cristinacards/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/cristinacards/21035297385",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/cbe0386846c45dff.jpg"
+  },
+  {
+    "id": "0ce0e62b1239f284",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "7c41784b89222bd48e69ceea4a1042fc0c750becf1186a8afe993f1cb51bb0b5",
+    "scope": [
+      "Pencil case"
+    ],
+    "refs": [
+      {
+        "target": "Pencil case",
+        "box": [
+          43.52,
+          32.64,
+          849.28,
+          618.24
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/8312543@N07/3390835526",
+    "author": "Patricia Harold",
+    "author_profile": "https://www.flickr.com/people/8312543@N07/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/8312543@N07/3390835526",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/0ce0e62b1239f284.jpg"
+  },
+  {
+    "id": "04e32389cf2a3fb2",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "7552751dfb0ecf2cccaf5599d3628d271f3fb69dee3faaa7597f577f28924b64",
+    "scope": [
+      "Pencil case"
+    ],
+    "refs": [
+      {
+        "target": "Pencil case",
+        "box": [
+          44.8,
+          307.858308,
+          782.08,
+          576.673524
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/oh_debby/8298896775",
+    "author": "Debby \u2602",
+    "author_profile": "https://www.flickr.com/people/oh_debby/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/oh_debby/8298896775",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/04e32389cf2a3fb2.jpg"
+  },
+  {
+    "id": "3dca452248af6c06",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "9b8aa464ef6de9b3e7009079fcc006553cd52dab48037c13c7f4284d3b7d2daf",
+    "scope": [
+      "Pencil case"
+    ],
+    "refs": [
+      {
+        "target": "Pencil case",
+        "box": [
+          37.236736,
+          216.901632,
+          953.250816,
+          915.083264
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/keykalou/18204915475",
+    "author": "Michelle",
+    "author_profile": "https://www.flickr.com/people/keykalou/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/keykalou/18204915475",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/3dca452248af6c06.jpg"
+  },
+  {
+    "id": "0bb15281fec40c04",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "5446ae525b61c161bdc78ca3cfa4397ab2206fddd9c421c111b33d29b608b09a",
+    "scope": [
+      "Pencil case"
+    ],
+    "refs": [
+      {
+        "target": "Pencil case",
+        "box": [
+          0.0,
+          25.606845000000003,
+          945.92,
+          651.6904949999999
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/jeepersmedia/12665422093",
+    "author": "Mike Mozart",
+    "author_profile": "https://www.flickr.com/people/jeepersmedia/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jeepersmedia/12665422093",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/0bb15281fec40c04.jpg"
+  },
+  {
+    "id": "08c5e23d10c422ac",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "fd9bac45176ae7067900a7942fdefed1ec720697451faf0ddf9518c34ca0f1cd",
+    "scope": [
+      "Adhesive tape"
+    ],
+    "refs": [
+      {
+        "target": "Adhesive tape",
+        "box": [
+          36.48,
+          485.29206,
+          234.88,
+          677.359968
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/opencity2012/7609970356",
+    "author": "Open City",
+    "author_profile": "https://www.flickr.com/people/opencity2012/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/opencity2012/7609970356",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/08c5e23d10c422ac.jpg"
+  },
+  {
+    "id": "90a58bb45bb51742",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "cb27cafb213774ef6f6f9671205f3510b4ec8f4c5acf78354c1890fc387458f0",
+    "scope": [
+      "Adhesive tape"
+    ],
+    "refs": [
+      {
+        "target": "Adhesive tape",
+        "box": [
+          370.23690600000003,
+          389.2736,
+          882.430605,
+          928.119808
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/45131642@N00/5832624487",
+    "author": "Phil Parker",
+    "author_profile": "https://www.flickr.com/people/45131642@N00/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/45131642@N00/5832624487",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/90a58bb45bb51742.jpg"
+  },
+  {
+    "id": "e31fd53e57754f5d",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "486f22de168bdd08a3ca6904c53fb9e1f23a288746e4497337931c061e17da6d",
+    "scope": [
+      "Adhesive tape"
+    ],
+    "refs": [
+      {
+        "target": "Adhesive tape",
+        "box": [
+          204.8,
+          106.49625600000002,
+          530.432,
+          299.007744
+        ]
+      },
+      {
+        "target": "Adhesive tape",
+        "box": [
+          212.992,
+          382.97625600000003,
+          526.336,
+          575.487744
+        ]
+      },
+      {
+        "target": "Adhesive tape",
+        "box": [
+          225.28,
+          253.95225599999998,
+          538.624,
+          438.272256
+        ]
+      },
+      {
+        "target": "Adhesive tape",
+        "box": [
+          530.432,
+          217.088256,
+          876.544,
+          428.031744
+        ]
+      },
+      {
+        "target": "Adhesive tape",
+        "box": [
+          538.624,
+          391.167744,
+          874.496,
+          575.487744
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/sabrinaeras/887689235",
+    "author": "Sabrina Eras",
+    "author_profile": "https://www.flickr.com/people/sabrinaeras/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/sabrinaeras/887689235",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/e31fd53e57754f5d.jpg"
+  },
+  {
+    "id": "032435d126bc3a8b",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "c25d37dc12899a47ca00dab24467e766ee77d59af24c306caf0c1d7adf953bf6",
+    "scope": [
+      "Adhesive tape"
+    ],
+    "refs": [
+      {
+        "target": "Adhesive tape",
+        "box": [
+          275.2,
+          642.560192,
+          623.36,
+          874.240032
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/carlislehvac/8782940151",
+    "author": "CARLISLE HVAC",
+    "author_profile": "https://www.flickr.com/people/carlislehvac/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/carlislehvac/8782940151",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/032435d126bc3a8b.jpg"
+  },
+  {
+    "id": "8c571fb91eef31b4",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "1d6ca7c6743d0536b8aa2d10d5fb2e9011c4bfd09ec9b0dfe678e1ca881de537",
+    "scope": [
+      "Adhesive tape"
+    ],
+    "refs": [
+      {
+        "target": "Adhesive tape",
+        "box": [
+          112.0,
+          545.919744,
+          254.72,
+          639.999744
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/netdiva/3853371821",
+    "author": "Amy",
+    "author_profile": "https://www.flickr.com/people/netdiva/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/netdiva/3853371821",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/8c571fb91eef31b4.jpg"
+  },
+  {
+    "id": "cd35c572868ceab0",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "3307c448fd32b1f3430399a307e2c2fe4f185e099370a7b2a4f1897d570ef723",
+    "scope": [
+      "Adhesive tape"
+    ],
+    "refs": [
+      {
+        "target": "Adhesive tape",
+        "box": [
+          149.12,
+          192.73104,
+          566.4,
+          604.44452
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/nhuhoai/5137243739",
+    "author": "Nhu-Hoai Vo",
+    "author_profile": "https://www.flickr.com/people/nhuhoai/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/nhuhoai/5137243739",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/cd35c572868ceab0.jpg"
+  },
+  {
+    "id": "ae8fbbe3e1a25b99",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "9b9f110832832f9368d058f0147cffc8f26c6204390a8de1ee1e7651e89e8be1",
+    "scope": [
+      "Adhesive tape"
+    ],
+    "refs": [
+      {
+        "target": "Adhesive tape",
+        "box": [
+          681.378816,
+          449.838156,
+          901.635072,
+          574.864486
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/eclecticproducts/3149789958",
+    "author": "eclecticproducts",
+    "author_profile": "https://www.flickr.com/people/eclecticproducts/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/eclecticproducts/3149789958",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/ae8fbbe3e1a25b99.jpg"
+  },
+  {
+    "id": "42afae1859ed1587",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "e4a9348dae1c11204f1ba881f37c472ceb5056c08065e935ad9a4978ce96e5e7",
+    "scope": [
+      "Adhesive tape"
+    ],
+    "refs": [
+      {
+        "target": "Adhesive tape",
+        "box": [
+          788.48,
+          111.35968,
+          908.8,
+          212.47985599999998
+        ]
+      },
+      {
+        "target": "Adhesive tape",
+        "box": [
+          897.28,
+          280.32009600000004,
+          1006.08,
+          407.679904
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/29047966@N05/16449743719",
+    "author": "taz + belly",
+    "author_profile": "https://www.flickr.com/people/29047966@N05/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/29047966@N05/16449743719",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/42afae1859ed1587.jpg"
+  },
+  {
+    "id": "26655d1ea335ba73",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "abaa43e6073662c139aa67315fec93410e4fbb6caa6e7e80aa87dde8269350ee",
+    "scope": [
+      "Adhesive tape"
+    ],
+    "refs": [
+      {
+        "target": "Adhesive tape",
+        "box": [
+          28.164871,
+          749.44,
+          366.144006,
+          902.4
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/proflowers/15328935183",
+    "author": "ProFlowers",
+    "author_profile": "https://www.flickr.com/people/proflowers/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/proflowers/15328935183",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/26655d1ea335ba73.jpg"
+  },
+  {
+    "id": "f45d0518a427df9e",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "ce60c8712f5ac0a65d47a12b4ec3146ebd4cc2e462fe6eed01e3fd3ae15c02bd",
+    "scope": [
+      "Adhesive tape"
+    ],
+    "refs": [
+      {
+        "target": "Adhesive tape",
+        "box": [
+          263.04,
+          79.35974399999999,
+          635.52,
+          419.199744
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/stoic1/2244092389",
+    "author": "Richard Lewis",
+    "author_profile": "https://www.flickr.com/people/stoic1/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/stoic1/2244092389",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/f45d0518a427df9e.jpg"
+  },
+  {
+    "id": "039ba10b54da4cdc",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "2ca9f688336009b8825eedf75bb8ef5cb24fb98bf014bdb130fb92aa1062444f",
+    "scope": [
+      "Adhesive tape"
+    ],
+    "refs": [
+      {
+        "target": "Adhesive tape",
+        "box": [
+          713.6,
+          238.19176,
+          923.52,
+          427.72135999999995
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/rch850/4433912459",
+    "author": "rch850",
+    "author_profile": "https://www.flickr.com/people/rch850/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/rch850/4433912459",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/039ba10b54da4cdc.jpg"
+  },
+  {
+    "id": "033018c20bd5aa7a",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "6972dc7a33cac04ae686cda21fd414101492771510ef875fb85baf1591c1e85c",
+    "scope": [
+      "Frying pan"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          0.0,
+          0.0,
+          1022.999552,
+          858.99982
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/70253321@N00/8303547372",
+    "author": "fugzu",
+    "author_profile": "https://www.flickr.com/people/70253321@N00/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/70253321@N00/8303547372",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/033018c20bd5aa7a.jpg"
+  },
+  {
+    "id": "4f49fd3a915cc605",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "19d0576735c27d948a7fe0c3440fdf0ddd5b45ff7a5b53485133c00c329841fc",
+    "scope": [
+      "Frying pan"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          0.0,
+          0.0,
+          1023.36,
+          682.359346
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/42dreams/2452058411",
+    "author": "Melissa Wiese",
+    "author_profile": "https://www.flickr.com/people/42dreams/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/42dreams/2452058411",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/4f49fd3a915cc605.jpg"
+  },
+  {
+    "id": "3fa7efec3af39179",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "e0c3b0d21dbf47bc122911e164a8118e50e3b1b40561e350c66b94b20541d38c",
+    "scope": [
+      "Frying pan"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          35.84,
+          26.240256000000002,
+          931.2,
+          724.479744
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/75001512@N00/1394227356",
+    "author": "Joel Kramer",
+    "author_profile": "https://www.flickr.com/people/75001512@N00/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/75001512@N00/1394227356",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/3fa7efec3af39179.jpg"
+  },
+  {
+    "id": "054decb236ddd9d6",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "2088d7f0400160233fb3b239339e70fd2734fa2aedbf26e48cd7310fc99e0acf",
+    "scope": [
+      "Frying pan"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          418.300928,
+          491.921408,
+          726.1696,
+          756.287488
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/jyaire/8299622901",
+    "author": "Jyaire",
+    "author_profile": "https://www.flickr.com/people/jyaire/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jyaire/8299622901",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/054decb236ddd9d6.jpg"
+  },
+  {
+    "id": "295e417565c58adc",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "c2085ac4c1ff07b864012ed0da23f70b9b8a0454ee703dbff7b33e18e92dd96f",
+    "scope": [
+      "Frying pan"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          0.0,
+          88.679424,
+          480.208896,
+          409.934848
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/26026157@N02/8463692891",
+    "author": "naka hide",
+    "author_profile": "https://www.flickr.com/people/26026157@N02/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/26026157@N02/8463692891",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/295e417565c58adc.jpg"
+  },
+  {
+    "id": "295f7eda0fd0b6c4",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "2c97d5e8068416d56be3bbc91c7331783225991698473754828d347b278cc0bb",
+    "scope": [
+      "Frying pan"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          74.24,
+          62.697624,
+          1022.72,
+          623.140672
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/andrea_nguyen/6372878527",
+    "author": "Andrea Nguyen",
+    "author_profile": "https://www.flickr.com/people/andrea_nguyen/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/andrea_nguyen/6372878527",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/295f7eda0fd0b6c4.jpg"
+  },
+  {
+    "id": "c9a2b5395e5c9806",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "8fa00702c036746e6aa3102c64d174cc883ca0c81f111f8fcd60006b49b31086",
+    "scope": [
+      "Frying pan"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          103.04,
+          24.96,
+          938.88,
+          695.04
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/izik/5964518043",
+    "author": "Isaac Wedin",
+    "author_profile": "https://www.flickr.com/people/izik/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/izik/5964518043",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/c9a2b5395e5c9806.jpg"
+  },
+  {
+    "id": "18a6604be6ef2161",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "b729a72cfd5670f9de3afc4fdb1b20cdf4a918cd9bfb8ab4d62d714d31d63a17",
+    "scope": [
+      "Frying pan"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          310.4,
+          204.159744,
+          732.16,
+          767.360256
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/86058027@N08/8024650910",
+    "author": "SteakEat",
+    "author_profile": "https://www.flickr.com/people/86058027@N08/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/86058027@N08/8024650910",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/18a6604be6ef2161.jpg"
+  },
+  {
+    "id": "f5072e62b7327815",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "71c7b6ef2057046b13813cf5e9c53a6b23eb97f2971600d4baf8d75227f0e78a",
+    "scope": [
+      "Frying pan"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          184.052736,
+          11.712512,
+          803.137536,
+          537.09824
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/dags1974/9309830388",
+    "author": "Diego",
+    "author_profile": "https://www.flickr.com/people/dags1974/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/dags1974/9309830388",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/f5072e62b7327815.jpg"
+  },
+  {
+    "id": "2df1d667a4094363",
+    "cohort": "Open Images source TRAIN reserved, never trained/evaluated",
+    "source_sha256": "6f76c718f227fa33066172b6a0ba8b32a4509bd589e581bc6d31e2dea9a8e8d9",
+    "scope": [
+      "Frying pan"
+    ],
+    "refs": [
+      {
+        "target": "Frying pan",
+        "box": [
+          5.12,
+          0.0,
+          1023.36,
+          680.3598599999999
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/zenjiro/14742344341",
+    "author": "zenjiro",
+    "author_profile": "https://www.flickr.com/people/zenjiro/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/zenjiro/14742344341",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/2df1d667a4094363.jpg"
+  },
+  {
+    "id": "3a740936b0fbe842",
+    "cohort": "Open Images source TRAIN reserved, manually localized",
+    "source_sha256": "54420bacbeb66d55153054ea91291162d5f0b97d6006850fac19bae8cc769717",
+    "scope": [
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Measuring cup",
+        "box": [
+          141,
+          64,
+          916,
+          647
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/johnloo/3266230804",
+    "author": "John Loo",
+    "author_profile": "https://www.flickr.com/people/johnloo/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/johnloo/3266230804",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/3a740936b0fbe842.jpg"
+  },
+  {
+    "id": "401b3b02c3caf193",
+    "cohort": "Open Images source TRAIN reserved, manually localized",
+    "source_sha256": "ba23c50be01b83f40d29729d112910d591096368ac17f83402570c9820f5686e",
+    "scope": [
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Measuring cup",
+        "box": [
+          61,
+          290,
+          664,
+          802
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/educadies/11028914484",
+    "author": "Elena Sainz",
+    "author_profile": "https://www.flickr.com/people/educadies/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/educadies/11028914484",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/401b3b02c3caf193.jpg"
+  },
+  {
+    "id": "06aaf9639bbe04b0",
+    "cohort": "Open Images source TRAIN reserved, manually localized",
+    "source_sha256": "f10fecf44b494a5e1c7901842199b42a244275c91b2ff09c826688337723a711",
+    "scope": [
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Measuring cup",
+        "box": [
+          372,
+          14,
+          676,
+          329
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/rhosoi/3397646630",
+    "author": "Ryosuke Hosoi",
+    "author_profile": "https://www.flickr.com/people/rhosoi/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/rhosoi/3397646630",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/06aaf9639bbe04b0.jpg"
+  },
+  {
+    "id": "d8c80bd5ccb8e1e1",
+    "cohort": "Open Images source TRAIN reserved, manually localized",
+    "source_sha256": "9075b484a03f8f7a4d4e739e7ed9a679f3b39cb25db616e8523c4da076bcfbf5",
+    "scope": [
+      "Measuring cup"
+    ],
+    "refs": [
+      {
+        "target": "Measuring cup",
+        "box": [
+          145,
+          0,
+          1004,
+          629
+        ]
+      }
+    ],
+    "negative": false,
+    "partial_reference": false,
+    "source_landing": "https://www.flickr.com/photos/jodiepedia/389073594",
+    "author": "Jodiepedia",
+    "author_profile": "https://www.flickr.com/people/jodiepedia/",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_landing_url": "https://www.flickr.com/photos/jodiepedia/389073594",
+    "official_url": "https://open-images-dataset.s3.amazonaws.com/train/d8c80bd5ccb8e1e1.jpg"
+  }
+]

@@ -9,6 +9,7 @@ from target_search import parse_query,scene_targets,prompt_settings,add_text_can
 from latest_frame import LatestFrameReader
 from snapshot_cache import SnapshotCache,snapshot_key
 from live_metrics import LiveMetrics,write_metrics
+# Expanded detector is lazy: no transformers or secondary weights in the ordinary loop.
 def parse_args():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--mode',choices=list(MODES),default='everyday')
@@ -82,9 +83,9 @@ def main():
         if not capture.isOpened():
             capture.release();raise RuntimeError('Cannot open source. Check camera permissions or video path.')
     smooth=a.smooth;smoother=BoxSmoother();fps_window=deque(maxlen=20)
-    writer=log=None;frames=0;paused=False;view=None;frame=None;dets=[];text_model=None;deep_model=None;detail_model=None;check_open=False;detail_open=False
+    writer=log=None;frames=0;paused=False;view=None;frame=None;dets=[];text_model=None;deep_model=None;detail_model=None;expanded_model=None;check_open=False;detail_open=False;expanded_open=False
     source_sequence=0;skipped=0;frame_age_ms=None
-    review_caches={name:SnapshotCache() for name in ("native_x","text_s","text_x")}
+    review_caches={name:SnapshotCache() for name in ("native_x","text_s","text_x","expanded")}
     def clear_reviews():
         for cache in review_caches.values():cache.clear()
     def paused_predictions(slot,model,profile):
@@ -93,8 +94,9 @@ def main():
         return review_caches[slot].detect(key,lambda:model.detect(frame))
     check_window="AI Vision | Paused-frame target check"
     detail_window="AI Vision | Paused-frame larger-model recheck"
+    expanded_window="AI Vision | Paused-frame extra categories"
     def close_check():
-        nonlocal check_open,detail_open
+        nonlocal check_open,detail_open,expanded_open
         if check_open:
             try:cv2.destroyWindow(check_window)
             except cv2.error:pass
@@ -103,6 +105,10 @@ def main():
             try:cv2.destroyWindow(detail_window)
             except cv2.error:pass
             detail_open=False
+        if expanded_open:
+            try:cv2.destroyWindow(expanded_window)
+            except cv2.error:pass
+            expanded_open=False
     try:
         if a.csv:
             a.csv.parent.mkdir(parents=True,exist_ok=True)
@@ -166,6 +172,20 @@ def main():
                         cv2.imshow(detail_window,detail);detail_open=True
                         print(f'Larger-model recheck: {len(review)} independent predictions in {perf_counter()-start:.2f}s including any cache lookup; original scene and export unchanged.',flush=True)
                     except Exception as exc:print(f'Optional larger-model recheck could not run: {exc}. Broad scene remains available.',flush=True)
+            elif key==ord('e') and a.mode=='everyday':
+                if not paused:print('Pause the current frame with P before the optional extra-category scan.',flush=True)
+                else:
+                    try:
+                        start=perf_counter()
+                        from expanded_detection import ExpandedDetector,expanded_settings
+                        if expanded_model is None:expanded_model=ExpandedDetector(a.device)
+                        extra_profile=expanded_settings()
+                        review=paused_predictions("expanded",expanded_model,extra_profile)
+                        detail=annotate(frame,review,dashboard=True,mode='extra categories',confidence=extra_profile.confidence,paused=True)
+                        close_check()
+                        cv2.imshow(expanded_window,detail);expanded_open=True
+                        print(f'Extra-category scan: {len(review)} independent predictions in {perf_counter()-start:.2f}s including any initialization or cache lookup; original scene and export unchanged.',flush=True)
+                    except Exception as exc:print(f'Optional extra-category scan could not run: {exc}. Broad scene remains available.',flush=True)
             elif key==ord('f') and a.target is not None:
                 if not paused:print('Pause the current frame with P before checking the target.',flush=True)
                 else:

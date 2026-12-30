@@ -1,6 +1,6 @@
 # AI Object Detection
 
-A local computer-vision application for real-time webcam video and images. It combines a fast pretrained everyday-object detector with **on-demand high-detail inspection** and **text-directed search** inside the current camera view.
+A local computer-vision application for real-time webcam video and images. It combines a fast pretrained everyday-object detector with **on-demand high-detail inspection**, **extra-category review**, and **text-directed search** inside the current camera view.
 
 Built with Python, Ultralytics YOLO/YOLOE, OpenCV and Streamlit. The project evaluates pretrained models and designs the inference workflow; it does not claim to train a new foundation model.
 
@@ -9,6 +9,7 @@ Built with Python, Ultralytics YOLO/YOLOE, OpenCV and Streamlit. The project eva
 - **Fast everyday recognition:** YOLO26s Objects365 is the benchmark-selected general-purpose default (365 named classes; independently evaluated coverage is smaller).
 - **Inspect when needed:** run the larger YOLO26x model on the same image or paused frame, keeping normal live inference fast.
 - **Search by object name:** retain scene matches and optionally check a text prompt with YOLOE-S. If ordinary search is empty, a supported exact target can trigger YOLOE-X with competing lookalike prompts. Results stay separate and unconfirmed.
+- **Expand specific categories on demand:** a pinned two-model detector + semantic crop verifier checks ten specific category names on the paused frame; seven have stronger held-out coverage. [Independent benchmark and limitations](EXPANDED_CATEGORIES_BENCHMARK.md).
 - **Keep the camera responsive:** an optional latest-only capture slot avoids processing a backlog of stale delivered frames. Recorded-video export retains its standard all-frame behavior.
 
 ```mermaid
@@ -18,6 +19,8 @@ flowchart TD
     A --> D[Current image / paused frame]
     D --> E[Optional native X recheck]
     D --> F[Optional text-directed search]
+    D --> L[Optional extra-category detector + crop verifier]
+    L --> J
     B --> F
     F --> G{Ordinary target result empty?}
     G -->|No| H[Keep ordinary target results]
@@ -56,6 +59,17 @@ python webcam_live.py
 
 The first use may download official pretrained weights. For Apple Silicon, request the Apple GPU with `--device mps` or use `--device cpu` if that backend is unsupported. Grant camera access in your operating system if needed. Physical Mac webcam speed has not yet been verified by the project's cloud evaluation.
 
+### Optional extra-category review
+
+The everyday detector and its ordinary dependencies stay unchanged. To enable the separate two-model review, run once in your existing activated environment:
+
+```bash
+python -m pip install -r requirements-expanded.txt
+python expanded_detection.py --prepare
+```
+
+This downloads roughly 2.44 GB of official weights (plus processor files) and verifies pinned file hashes. Start the camera as usual, press **P** to pause and **E** to check the current frame. In the dashboard, use **Scan extra categories**. Results stay in a separate review window/table, not in the normal scene counts or CSV. The optional branch runs on CPU even if ordinary inference uses Apple MPS; initial loading and each new review can take several seconds. The same paused view is cached. [See the benchmark and limitations](EXPANDED_CATEGORIES_BENCHMARK.md).
+
 ### Text-directed recognition
 
 Install the additional encoder dependency for open-vocabulary or text-prompt checks:
@@ -80,6 +94,7 @@ In Everyday mode:
 
 | Optional control | What it does |
 |---|---|
+| **Scan extra categories** | Optional independently verified extra-category current-image check; prepare its two models first. |
 | **Higher-accuracy image recheck** | Independent native X predictions on the same image at a fixed 0.45 threshold. |
 | **Find an object in this image** | Exact scene-label matches and optional unconfirmed text-model candidates. |
 | **Also recheck the exact object label with the larger model** | Separate exact-label native X target results including supported exact taxonomy spellings (e.g. glove/gloves); descriptive attributes are not inferred. |
@@ -96,10 +111,11 @@ Same-image native and optional text inference are reused within the current UI s
 | P | Pause or resume the current frame |
 | F | When paused with `--find`, run the optional text search; `--deep-search` enables the conditional fallback |
 | D | When paused in Everyday mode, run the independent larger-model review |
+| E | When paused in Everyday mode, run the optional extra-category review (prepare models first) |
 | S | Save a requested frame |
 | T | Toggle optional same-label box smoothing |
 
-The normal live loop runs only the broad detector. Optional F/D review windows close on resume; repeated checks of the same paused frame reuse fixed-profile predictions and recompute the current scene matches. Every resume/new pause clears the optional review cache. In an actual six-frame recorded-video replay, five F presses resulted in two ordinary text and two conditional deep passes, and four D presses resulted in two native X passes across two distinct pauses. Repeated review images and standard CSV results were unchanged. This measures inference calls, not physical Mac latency. The first D review may download YOLO26x (about 115 MiB), and the first deep F check may download YOLOE-X (about 164 MiB). The confidence display represents a model score, not a calibrated correctness probability.
+The normal live loop runs only the broad detector. Optional F/D/E review windows close on resume; repeated checks of the same paused frame reuse fixed-profile predictions and recompute the current scene matches. Every resume/new pause clears the optional review cache. In an actual six-frame recorded-video replay, five F presses resulted in two ordinary text and two conditional deep passes, and four D presses resulted in two native X passes across two distinct pauses. Repeated review images and standard CSV results were unchanged. This measures inference calls, not physical Mac latency. The first D review may download YOLO26x (about 115 MiB), and the first deep F check may download YOLOE-X (about 164 MiB). The confidence display represents a model score, not a calibrated correctness probability.
 
 For a live camera where capture outpaces inference:
 

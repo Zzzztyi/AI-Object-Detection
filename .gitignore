@@ -42,3 +42,6 @@ everyday_results/unmatched_audit/
 !everyday_results/holdout_*_perclass.csv
 !everyday_audit_exclusions.csv
 !everyday_results/replay_summary.csv
+
+# Optional official weights remain local.
+.expanded_models/

@@ -1,0 +1,201 @@
+{
+  "model_repo": "openmmlab-community/mm_grounding_dino_base_all",
+  "revision": "b32293f50a56f7218d9f73ff940ffb9eba84d63c",
+  "license": "apache-2.0",
+  "files": {
+    "config.json": {
+      "size": 2701,
+      "sha256": "3e48e01f93f7d94b3b5301e19da35ef6b4a2b6f5c10a3c14d8e39bb72ec92291"
+    },
+    "preprocessor_config.json": {
+      "size": 511,
+      "sha256": "c17fd68afb1f124bfb87a494d409925eec4201b3487c8a694dde64d9ce7109a3"
+    },
+    "special_tokens_map.json": {
+      "size": 125,
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+    },
+    "tokenizer_config.json": {
+      "size": 1319,
+      "sha256": "03070b03f452696da3d89489fa8a4e53730ab74ed2ae466d53923ab5376ce7b5"
+    },
+    "vocab.txt": {
+      "size": 231508,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+    },
+    "model.safetensors": {
+      "size": 936057092,
+      "sha256": "29add3682812ffcb4de41248fdfb03bbefff99ac9171f28ef780c02c04131378"
+    }
+  },
+  "transformers": "4.57.1",
+  "size": {
+    "shortest_edge": 480,
+    "longest_edge": 800
+  },
+  "targets": {
+    "coin": "Coin",
+    "perfume bottle": "Perfume",
+    "sewing machine": "Sewing machine",
+    "frying pan": "Frying pan",
+    "swimming cap": "Swim cap",
+    "door handle": "Door handle",
+    "soap dispenser": "Soap dispenser",
+    "adhesive tape": "Adhesive tape",
+    "pencil case": "Pencil case",
+    "measuring cup": "Measuring cup"
+  },
+  "confusers": [
+    "watch",
+    "bottle cap",
+    "medal",
+    "bottle",
+    "shampoo bottle",
+    "printer",
+    "computer keyboard",
+    "cooking pot",
+    "wok",
+    "hat",
+    "helmet",
+    "door",
+    "cabinet",
+    "drawer",
+    "hand sanitizer",
+    "ribbon",
+    "tape measure",
+    "wallet",
+    "mobile phone",
+    "book",
+    "cup",
+    "bowl"
+  ],
+  "conflict_iou": 0.8,
+  "thresholds": {
+    "Coin": 0.2,
+    "Perfume": 0.2,
+    "Sewing machine": 0.2,
+    "Frying pan": 0.2,
+    "Swim cap": 0.2,
+    "Door handle": 0.2,
+    "Soap dispenser": 0.2,
+    "Adhesive tape": 0.2,
+    "Pencil case": 0.2,
+    "Measuring cup": 0.2
+  },
+  "direct_thresholds": {
+    "Adhesive tape": 0.65,
+    "Coin": 0.5,
+    "Pencil case": 0.3,
+    "Perfume": 0.5,
+    "Sewing machine": 0.45,
+    "Soap dispenser": 0.35,
+    "Swim cap": 0.4
+  },
+  "semantic_model_repo": "google/siglip2-base-patch16-224",
+  "semantic_revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+  "semantic_files": {
+    "config.json": {
+      "size": 253,
+      "sha256": "fe8b5fe6d5734360678fd71c11c21e1ea3364bd8598d34295d9206335973ffd7"
+    },
+    "preprocessor_config.json": {
+      "size": 394,
+      "sha256": "9b36b57ebaf20f09bf4c22100ccc21877ea6bfe5aead0c00c59f8af8ccefacfc"
+    },
+    "special_tokens_map.json": {
+      "size": 636,
+      "sha256": "baec30ea10906f16adb8c18af7a34023002c1746542612b8b41c9f09e1351351"
+    },
+    "tokenizer.json": {
+      "size": 34363039,
+      "sha256": "cb9140fae3ac5122c972d37adf83e1248471a38147ad76f8215c8872c6fd8322"
+    },
+    "tokenizer.model": {
+      "size": 4241003,
+      "sha256": "61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2"
+    },
+    "tokenizer_config.json": {
+      "size": 47164,
+      "sha256": "14afe629fe4959b9e0d51e1852b8d9f7ad074f90a1a7125a4fcdd17f06e78fc8"
+    },
+    "model.safetensors": {
+      "size": 1500800904,
+      "sha256": "612923381c76ec5a9bed335d1c48827e3f2e506ac31b044b63b2031fadee6a0b"
+    }
+  },
+  "semantic_targets": {
+    "badminton shuttlecock": "Shuttlecock",
+    "hair comb": "Comb",
+    "hairbrush": "Hairbrush",
+    "rubber eraser": "Eraser",
+    "wire paper clip": "Paper clip",
+    "desk stapler": "Stapler",
+    "lipstick": "Lipstick",
+    "wok": "Wok",
+    "spatula": "Spatula",
+    "soup ladle": "Ladle",
+    "paper envelope": "Envelope",
+    "bottle opener": "Bottle opener",
+    "wire whisk": "Whisk",
+    "digital clock": "Digital clock",
+    "swimming goggles": "Goggles",
+    "pencil sharpener": "Pencil sharpener",
+    "mixing bowl": "Mixing bowl",
+    "coin": "Coin",
+    "perfume bottle": "Perfume",
+    "sewing machine": "Sewing machine",
+    "frying pan": "Frying pan",
+    "swimming cap": "Swim cap",
+    "door handle": "Door handle",
+    "liquid soap dispenser": "Soap dispenser",
+    "adhesive tape": "Adhesive tape",
+    "pencil case": "Pencil case",
+    "measuring cup": "Measuring cup"
+  },
+  "semantic_confusers": [
+    "badminton racket",
+    "soccer ball",
+    "american football",
+    "tennis ball",
+    "pencil",
+    "pen",
+    "scissors",
+    "hair dryer",
+    "toothbrush",
+    "paintbrush",
+    "hair accessory",
+    "rubber band",
+    "binder clip",
+    "staple remover",
+    "mobile phone",
+    "book",
+    "bottle cap",
+    "ribbon",
+    "ruler",
+    "sunglasses",
+    "watch",
+    "medal",
+    "water bottle",
+    "shampoo bottle",
+    "printer",
+    "keyboard",
+    "cooking pot",
+    "bowl",
+    "cup",
+    "hat",
+    "helmet",
+    "door",
+    "cabinet",
+    "drawer",
+    "hand sanitizer",
+    "wallet",
+    "skimmer",
+    "serving spoon",
+    "fork",
+    "kitchen spoon",
+    "tool",
+    "office supplies"
+  ],
+  "semantic_margin_threshold": 0.04,
+  "semantic_view_rule": "min"
+}
