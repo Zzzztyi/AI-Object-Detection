@@ -57,7 +57,15 @@ Or start the continuous live webcam detector:
 python webcam_live.py
 ```
 
-The first use may download official pretrained weights. For Apple Silicon, request the Apple GPU with `--device mps` or use `--device cpu` if that backend is unsupported. Grant camera access in your operating system if needed. Physical Mac webcam speed has not yet been verified by the project's cloud evaluation.
+On Apple Silicon, the same camera command can use the Apple GPU:
+
+```bash
+python webcam_live.py --device mps
+```
+
+To update an existing clean checkout, close the running app and run `git pull --ff-only` in the project directory; reactivate the existing virtual environment before starting it again. You do not need to recreate the environment or download the entire repository.
+
+The first use may download official pretrained weights. Use `--device cpu` if the Apple GPU backend is unsupported. Grant camera access in your operating system if needed. Physical Mac webcam speed has not yet been verified by the project's cloud evaluation.
 
 ### Optional extra-category review
 
@@ -69,6 +77,8 @@ python expanded_detection.py --prepare
 ```
 
 This downloads roughly 2.44 GB of official weights (plus processor files) and verifies pinned file hashes. Start the camera as usual, press **P** to pause and **E** to check the current frame. In the dashboard, use **Scan extra categories**. Results stay in a separate review window/table, not in the normal scene counts or CSV. The optional branch runs on CPU even if ordinary inference uses Apple MPS; initial loading and each new review can take several seconds. The same paused view is cached. [See the benchmark and limitations](EXPANDED_CATEGORIES_BENCHMARK.md).
+
+The supplemental vocabulary is coin, perfume, sewing machine, frying pan, swim cap, door handle, soap dispenser, adhesive tape, pencil case and measuring cup. Seven met the stronger per-category coverage criterion in the independent evaluation. This is an optional inspection, not an expansion of the continuously running detector's vocabulary.
 
 ### Text-directed recognition
 
@@ -160,6 +170,7 @@ Each recognition comparison below uses its own frozen, audited holdout; the numb
 | Does an independent larger-model exact-label target review help? | 212 photos, 164 references: **63 → 78** matches; target-absent-query hits 1/95 → 0/95. | [Target detail](TARGET_DETAIL_BENCHMARK.md) |
 | Can exact native taxonomy alignment recover additional results in an independent X review? | 131 photos, 113 reference boxes selected for vocabulary gaps: **0 → 57** matches; 0/60 target-absent hits in both filters. | [Native X exact taxonomy](NATIVE_X_ALIAS_BENCHMARK.md) |
 | Can contrastive deep search recover empty ordinary queries without replacing existing matches? | 217 photos, 157 references: **80 → 100** matches (51.0% → 63.7% recall); 3/85 target-absent-query hits unchanged, no ordinary matches lost. | [Contrastive deep search](CONTRAST_DEEP_SEARCH_BENCHMARK.md) |
+| Does separate category review recognize additional exact everyday labels? | 148 audited photos, 102 references: **0 → 61** exact-label matches, 61/66 clear correct proposals, 0/65 verified full-scope negative hits. Seven categories met the stronger coverage criterion; broad-label matches are assessed separately. | [Extra-category benchmark](EXPANDED_CATEGORIES_BENCHMARK.md) |
 | Can a latest-frame slot reduce stale results? | Controlled 30 FPS/100 ms processing simulation: median result age **334.91 → 102.09 ms**. This measures the simulated queue, not physical webcam speed. | [Latest-frame benchmark](LATEST_FRAME_BENCHMARK.md) |
 
 Functional checks also verified that 255 Chinese names and all 10,710 explicit color/name forms have the intended English prompt behavior. Actual dashboard and recorded-video tests on equivalent Chinese/English queries produced identical results and normal scene counts/CSV. That is input parity, not a recognition-accuracy benchmark.
@@ -172,7 +183,7 @@ Run the automated software checks:
 python -m unittest discover -s tests -v
 ```
 
-The latest software release passed 58 automated tests of exact-name search, scene preservation, caching and capture behavior, in addition to actual dashboard and recorded-video replay integration checks. Physical Mac-camera acceptance remains a separate step.
+The latest software release passed 68 automated tests of exact-name search, scene preservation, optional category review, caching and capture behavior, in addition to actual dashboard and recorded-video replay integration checks. Physical Mac-camera acceptance remains a separate step.
 
 ## Project layout
 
@@ -181,6 +192,7 @@ The latest software release passed 58 automated tests of exact-name search, scen
 | `app.py` | Streamlit still-image dashboard |
 | `webcam_live.py` | Live/recorded-video runtime, overlays and exports |
 | `vision_runtime.py` | Common detector profiles, boxes, annotation and smoothing |
+| `expanded_detection.py`, `expanded_profile.json` | Optional pinned two-model category review and its verified configuration |
 | `target_search.py`, `target_translation.py` | Exact aliases, text prompts, conservative candidate fusion and bounded bilingual input |
 | `latest_frame.py`, `snapshot_cache.py`, `live_metrics.py` | Camera freshness, current-image reuse and opt-in performance measurements |
 | `tests/`, `benchmark_*.py`, `*_results/` | Software tests and reproducible evaluation evidence |
@@ -207,8 +219,8 @@ python detect.py --source bus.jpg --conf 0.25
 
 ## Limitations and credit
 
-This is a local research/portfolio application built on pretrained detector weights. The custom benchmarks assess a subset of source labels with incomplete source annotations: unmatched boxes are a precision **proxy**, and not every such box is a confirmed false positive. Unknown overlap with original model pretraining data cannot be ruled out.
+This is a local research/portfolio application built on pretrained detector weights. The custom benchmarks assess a subset of object categories; several use incomplete source annotations, while the expanded-category report also includes a fully audited cohort within its ten-category scope. Unmatched boxes are a precision **proxy**, and not every such box is a confirmed false positive. Unknown overlap with original model pretraining data cannot be ruled out.
 
-Small objects, occlusion, lighting, unusual objects, semantically similar objects and descriptive attributes remain difficult. In particular, this project has not established reliable comb, eraser or key recognition. An empty result means no candidate passed the check, not that the object is absent. The default 365-name vocabulary is not measured accuracy for all 365 categories.
+Small objects, occlusion, lighting, unusual objects, semantically similar objects and descriptive attributes remain difficult. In particular, this project has not established reliable comb, eraser, badminton shuttlecock or key recognition. An empty result means no candidate passed the check, not that the object is absent. The default 365-name vocabulary is not measured accuracy for all 365 categories.
 
 Object detection is powered by [Ultralytics YOLO](https://github.com/ultralytics/ultralytics), licensed under AGPL-3.0. Evaluation uses original [Objects365](https://www.objects365.org/) source material under the dataset's applicable terms.
